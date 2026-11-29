@@ -1,0 +1,32 @@
+{
+  "n": 90,
+  "title": "Peser un trou noir sur un seul spectre",
+  "subtitle": "Le raccourci qui permet d'estimer la masse de milliers de trous noirs sans attendre l'écho",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Le prix de l'écho",
+      "body": "La cartographie par réverbération (jour 89) donne la distance entre le trou noir et le gaz qui l'entoure, mais elle coûte cher. Il faut observer le même quasar (jour 75) des dizaines de fois, pendant des mois, parfois des années, pour suivre les variations d'éclat (jour 81) du disque d'accrétion et attendre que les raies y répondent. Pour un seul objet, l'effort est acceptable. Pour les centaines de milliers de quasars que recensent les relevés du ciel (jour 65), il est hors de portée."
+    },
+    {
+      "h": "Plus la source brille, plus le gaz est loin",
+      "body": "En comparant quelques dizaines de quasars mesurés par l'écho, les astronomes ont constaté une régularité : plus le disque d'accrétion a une luminosité (jour 41) élevée, plus le gaz qui produit les raies élargies se trouve loin du centre. La raison est simple : un disque plus puissant chauffe et repousse son environnement plus loin, si bien que la zone où ce gaz peut subsister s'éloigne. On appelle relation rayon-luminosité ce lien entre la puissance de la source et la taille de la région de gaz. Une fois étalonnée (jour 45), elle permet de déduire la distance du gaz de la seule luminosité, sans aucun suivi dans le temps."
+    },
+    {
+      "h": "Un spectre, une masse",
+      "body": "Le raccourci devient alors possible : un unique spectre suffit. Il donne la luminosité, donc la distance du gaz par la relation, et la largeur de la raie, donc sa vitesse (jour 88). La règle des orbites fait le reste. Cette estimation à une seule époque, c'est-à-dire tirée d'une seule observation, a fourni la masse de centaines de milliers de trous noirs. Elle est moins précise que l'écho : l'incertitude atteint couramment un facteur deux ou trois sur un objet donné. Et elle repose sur un pari — que les quasars lointains obéissent à la même relation que les proches qui ont servi à l'établir."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Relation rayon-luminosité",
+      "def": "Lien constaté entre la luminosité d'un disque d'accrétion et la distance à laquelle se trouve le gaz qui produit ses raies élargies : plus la source est puissante, plus ce gaz est loin."
+    },
+    {
+      "term": "Estimation à une seule époque",
+      "def": "Mesure de la masse d'un trou noir tirée d'un seul spectre, en combinant la largeur d'une raie et la relation rayon-luminosité, sans suivre l'objet dans le temps."
+    }
+  ],
+  "recap": "Parce que la distance du gaz suit la luminosité de la source, un seul spectre suffit à estimer la masse d'un trou noir — au prix d'une précision moindre et d'un étalonnage fait sur les quasars proches.",
+  "next": "Demain — ce que donne ce raccourci appliqué aux « petits points rouges » de Webb, et pourquoi le résultat fait débat."
+}

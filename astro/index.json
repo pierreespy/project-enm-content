@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28",
-  "count": 89,
+  "updated": "2026-11-29",
+  "count": 90,
   "lessons": [
     {
       "n": 1,
@@ -770,6 +770,15 @@
       "title": "Peser un trou noir par la largeur d'une raie",
       "terms": [
         "Cartographie par réverbération"
+      ]
+    },
+    {
+      "n": 90,
+      "file": "astro/lessons/090-le-raccourci-rayon-luminosite.json",
+      "title": "Peser un trou noir sur un seul spectre",
+      "terms": [
+        "Relation rayon-luminosité",
+        "Estimation à une seule époque"
       ]
     }
   ]

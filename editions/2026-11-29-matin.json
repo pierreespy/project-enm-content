@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Empoisonnement d'Enea à Dax : Maylis Daubon condamnée en appel à trente ans de réclusion criminelle, assortis d'une période de sûreté",
+    "dek": "La cour d'assises d'appel des Pyrénées-Atlantiques, à Pau, a confirmé jeudi soir la peine prononcée en première instance et requise par l'avocat général contre la mère, reconnue coupable de l'empoisonnement de sa fille aînée, morte en 2019 ; elle est en revanche acquittée de l'empoisonnement de sa cadette et de la complicité de tentative de meurtre de son ex-mari, et dispose de cinq jours francs pour former un pourvoi en cassation.",
+    "source": "Cour d'assises des Pyrénées-Atlantiques (appel), 26 nov. 2026 · franceinfo",
+    "url": "https://www.franceinfo.fr/faits-divers/justice-proces/maylis-daubon-condamnee-en-appel-a-30-ans-de-reclusion-avec-une-periode-de-surete-pour-l-empoisonnement-de-sa-fille-dans-les-landes_8302083.html"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Plafond de la sécurité sociale 2027 : l'arrêté publié au Journal officiel du 28 novembre fixe le PMSS à 4 075 € par mois",
+      "summary": "Le texte confirme la revalorisation de 1,74 % annoncée par le BOSS en octobre : à compter des périodes d'emploi du 1er janvier 2027, le plafond annuel passe à 48 900 € et la valeur journalière à 224 €, avec des effets en chaîne sur les cotisations plafonnées, les indemnités journalières, l'invalidité et la retraite.",
+      "source": "JORF du 28 nov. 2026 · Kohen Avocats",
+      "url": "https://kohenavocats.com/plafond-securite-sociale-2027-pmss-journal-officiel-indemnites-invalidite-retraite/",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Ports de Calais et de Boulogne : la mise à disposition gratuite d'installations aux services de police de l'État est conforme à la Constitution (Cons. const., 27 nov. 2026, n° 2026-1238 QPC)",
+      "summary": "Saisi par la Société d'exploitation des ports du détroit d'une QPC renvoyée par le Conseil d'État sur l'article L. 5314-9 du code des transports, le Conseil écarte les griefs tirés de l'égalité devant les charges publiques et de la libre administration, en relevant que l'obligation ne vise que les ports dont le domaine a été transféré gratuitement et les seuls biens nécessaires aux services de l'État, missions qui ne sont pas étrangères aux compétences portuaires transférées.",
+      "source": "Cons. const., 27 nov. 2026, n° 2026-1238 QPC",
+      "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261238QPC.htm",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« Présidentielle 2027 : Marine Le Pen souhaiterait contraindre les journalistes à respecter le secret de l'instruction » : le Club des juristes revient sur la proposition",
+      "summary": "La candidate entend faire cesser le « recel de violation du secret de l'enquête et de l'instruction » par les médias, alors que l'article 11 du code de procédure pénale ne lie que les personnes qui concourent à la procédure et que la Cour européenne protège de longue date les journalistes poursuivis pour recel au titre de l'article 10 de la Convention.",
+      "source": "Le Club des juristes, « En bref », 27 nov. 2026",
+      "url": "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-marine-le-pen-souhaiterait-contraindre-les-journalistes-a-respecter-le-secret-de-linstruction-18734/",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "29 novembre 1947 : l'Assemblée générale des Nations unies adopte la résolution 181 (II) recommandant le partage de la Palestine",
+      "summary": "Votée par 33 voix contre 13 et 10 abstentions, la recommandation prévoyait un État juif, un État arabe et un régime international pour Jérusalem, liés par une union économique ; acceptée par l'Agence juive et rejetée par les États arabes, elle ne fut jamais appliquée et déboucha sur la guerre de 1947-1949.",
+      "source": "ONU, résolution 181 (II) du 29 nov. 1947",
+      "url": "https://www.un.org/unispal/?p=185393",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Facturation électronique : à six mois de l'échéance, les cabinets d'avocats doivent choisir leur plateforme agréée et sécuriser le secret professionnel",
+      "summary": "Logiciel métier compatible, choix d'une plateforme agréée, données transmises à l'administration et articulation avec le secret des honoraires : Dalloz actualité dresse la liste des chantiers à ouvrir dès maintenant pour aborder la réforme sans rupture de facturation.",
+      "source": "Dalloz actualité, édition du 27 nov. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/facturation-electronique-un-defi-pour-profession-d-avocat",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Mobilisation : environ 44 500 manifestants en France samedi contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+      "summary": "Dont 12 500 à Paris, où deux cortèges ont défilé : une participation en nette baisse par rapport aux week-ends précédents, au lendemain de la Journée internationale pour l'élimination de la violence à l'égard des femmes.",
+      "source": "franceinfo, 28 nov. 2026",
+      "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Infraction de conséquence",
+    "subtitle": "Droit pénal général · Art. 321-1, 321-4, 321-6 et 324-1 du Code pénal",
+    "defShort": "Infraction dont l'existence suppose qu'une autre infraction, dite « d'origine », ait été préalablement commise : elle ne réprime pas l'acte initial, mais le fait d'en profiter ou d'en dissimuler le produit — le recel et le blanchiment en sont les archétypes.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "L'infraction de conséquence (ou « infraction de référence ») emprunte une condition préalable à une autre infraction : on ne recèle qu'une chose provenant d'un crime ou d'un délit (art. 321-1), on ne blanchit que le produit d'une infraction (art. 324-1), on ne peut être poursuivi pour non-justification de ressources qu'en relation avec des personnes se livrant à des infractions (art. 321-6). Elle se distingue de la complicité : le receleur n'aide pas à commettre l'infraction d'origine, il intervient après, sur son résultat."
+      },
+      {
+        "h": "Fondement",
+        "body": "Le régime repose sur l'autonomie de l'infraction de conséquence. Il suffit que l'infraction d'origine soit établie dans ses éléments constitutifs : peu importe que son auteur soit inconnu, non poursuivi, décédé, amnistié ou protégé par une immunité familiale. Le juge doit en revanche caractériser cette infraction préalable, et la connaissance qu'en avait le prévenu — non dans tous ses détails, mais quant à l'origine frauduleuse. Le lien demeure dans la peine : selon l'article 321-4, le receleur encourt les peines plus sévères de l'infraction d'origine lorsqu'il en connaissait la nature."
+      },
+      {
+        "h": "Cas visés",
+        "body": "Le recel de violation du secret de l'instruction ou du secret professionnel est la forme la plus discutée : le journaliste, non tenu par l'article 11 du code de procédure pénale, peut être poursuivi pour avoir détenu des pièces issues de cette violation, sous le contrôle de la CEDH (Fressoz et Roire c. France, 21 janv. 1999 ; Dupuis c. France, 7 juin 2007). Autre trait du régime : l'auteur de l'infraction d'origine ne peut, en principe, être receleur de sa propre chose, alors que l'auto-blanchiment est admis (Cass. crim., 25 juin 2008, n° 08-80.261)."
+      },
+      {
+        "h": "Portée",
+        "body": "La qualification présente un intérêt procédural décisif. Le recel étant une infraction continue, sa prescription ne court qu'à compter de la cessation de la détention, ce qui permet d'atteindre le profit d'une infraction d'origine elle-même prescrite. Le blanchiment, infraction instantanée, se renouvelle à chaque opération. C'est ce qui fait des infractions de conséquence l'outil privilégié de la lutte contre la criminalité économique et de la saisie des avoirs."
+      }
+    ],
+    "seeAlso": "Voir aussi — recel (art. 321-1 C. pén.) · blanchiment (art. 324-1) · infraction continue · infraction-obstacle · immunité familiale (art. 311-12)"
+  },
+  "date": "2026-11-29",
+  "dateShort": "29 nov.",
+  "slot": "matin"
+}

@@ -1,8 +1,23 @@
 {
-  "updated": "2026-11-28",
-  "updatedSlot": "midi",
-  "count": 32,
+  "updated": "2026-11-29",
+  "updatedSlot": "matin",
+  "count": 31,
   "editions": [
+    {
+      "date": "2026-11-29",
+      "slot": "matin",
+      "file": "editions/2026-11-29-matin.json",
+      "essentiel": "Empoisonnement d'Enea à Dax : Maylis Daubon condamnée en appel à trente ans de réclusion criminelle, assortis d'une période de sûreté",
+      "term": "Infraction de conséquence",
+      "rubriques": [
+        "Plafond de la sécurité sociale 2027 : l'arrêté publié au Journal officiel du 28 novembre fixe le PMSS à 4 075 € par mois",
+        "Ports de Calais et de Boulogne : la mise à disposition gratuite d'installations aux services de police de l'État est conforme à la Constitution (Cons. const., 27 nov. 2026, n° 2026-1238 QPC)",
+        "« Présidentielle 2027 : Marine Le Pen souhaiterait contraindre les journalistes à respecter le secret de l'instruction » : le Club des juristes revient sur la proposition",
+        "29 novembre 1947 : l'Assemblée générale des Nations unies adopte la résolution 181 (II) recommandant le partage de la Palestine",
+        "Facturation électronique : à six mois de l'échéance, les cabinets d'avocats doivent choisir leur plateforme agréée et sécuriser le secret professionnel",
+        "Mobilisation : environ 44 500 manifestants en France samedi contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur"
+      ]
+    },
     {
       "date": "2026-11-28",
       "slot": "midi",
@@ -451,36 +466,6 @@
         "14 novembre 1913 : Marcel Proust publie à compte d'auteur « Du côté de chez Swann »",
         "Condamné par la cour d'assises : dix jours pour faire appel, comme le tireur d'Amnéville après sa peine de 14 ans",
         "Onze ans après les attentats du 13-Novembre, la France rend hommage aux victimes"
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "slot": "midi",
-      "file": "editions/2026-11-13-midi.json",
-      "essentiel": "Justice pénale des mineurs : le Conseil constitutionnel valide, sous réserve, le renvoi au parquet du délit qui s'avère être un crime",
-      "term": "Fongibilité asymétrique",
-      "rubriques": [
-        "Évaluation environnementale : le décret n° 2026-1039 du 10 novembre 2026 oblige l'autorité compétente à vérifier l'actualité de l'étude d'impact",
-        "Cass. soc., 4 nov. 2026, n° 25-17.982 : entre régime conventionnel et décision unilatérale, la prévoyance la plus favorable se compare globalement, tous risques confondus",
-        "Atteintes à l'environnement : l'étude du Conseil d'État remise le 12 novembre 2026 propose de refondre l'échelle des sanctions",
-        "13 novembre 1002 : le massacre de la Saint-Brice, ordonné par Æthelred contre les Danois d'Angleterre",
-        "Haie à moins de deux mètres de la route : le riverain s'expose à des poursuites pour homicide involontaire (Cass. crim., 3 nov. 2026)",
-        "Fnac Darty : EP Group de Daniel Křetínský devient actionnaire de contrôle avec 69,3 % du capital"
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "slot": "matin",
-      "file": "editions/2026-11-13-matin.json",
-      "essentiel": "Intégrité publique : le Gouvernement dépose deux projets de loi qui font de la HATVP une « Haute Autorité pour l'intégrité publique »",
-      "term": "Faute civile démontrée dans la limite des faits de la poursuite",
-      "rubriques": [
-        "Stocks stratégiques de gazole : l'arrêté du 10 novembre 2026 fixe le contenu des bilans dus par les bénéficiaires de la cession à prix coûtant",
-        "Cass. com., 4 nov. 2026, n° 25-17.110 : pacte Dutreil et société à activité mixte, la prépondérance s'apprécie par un faisceau d'indices au jour de la transmission",
-        "Avenir d'Eurojust : le Sénat soutient l'agence mais conteste la réforme de sa gouvernance proposée par la Commission",
-        "13 novembre 1907 : près de Lisieux, Paul Cornu s'élève à 1,50 m à bord du premier hélicoptère piloté",
-        "Partie civile aux assises : obtenir réparation malgré l'acquittement pour assassinat (Cass. crim., 12 nov. 2026, n° 25-86.538)",
-        "Crise fourragère : Annie Genevard demande aux chambres d'agriculture un recensement des besoins, territoire par territoire"
       ]
     }
   ]
