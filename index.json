@@ -1,8 +1,23 @@
 {
   "updated": "2026-11-29",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-11-29",
+      "slot": "midi",
+      "file": "editions/2026-11-29-midi.json",
+      "essentiel": "Procès des 47 Français transférés de Syrie : la justice irakienne condamne sept nouveaux jihadistes à la perpétuité, dont Quentin Le Brun",
+      "term": "Pacte de quota litis",
+      "rubriques": [
+        "Renseignement sur la criminalité organisée : le décret n° 2026-1089 du 26 novembre 2026 inscrit au code de la sécurité intérieure un fichier autorisé par un décret… non publié",
+        "Avocat dessaisi avant la juridiction de renvoi : pas d'honoraire de résultat sur une décision irrévocable obtenue sans lui (Cass. 2e civ., 26 nov. 2026)",
+        "« Hébergement d'urgence : départements, métropoles et CCAS peuvent-ils se retourner contre l'État ? » : le cabinet Landot met à jour son étude au 18 novembre 2026",
+        "29 novembre 1781 : l'équipage du négrier Zong commence à jeter des captifs africains par-dessus bord, un massacre devenu affaire d'assurance",
+        "Djihadistes français condamnés en Irak : peuvent-ils être rejugés en France pour les mêmes faits, ou y purger leur peine ?",
+        "Budget européen 2028-2034 : le Conseil européen extraordinaire se sépare sans accord, rendez-vous les 17 et 18 décembre"
+      ]
+    },
     {
       "date": "2026-11-29",
       "slot": "matin",
