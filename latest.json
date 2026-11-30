@@ -1,95 +1,95 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Plus de 700 armes et 168 kg de munitions et d'explosifs chez un particulier de l'Oise : le « collectionneur » mis en examen et placé en détention provisoire",
-    "dek": "Interpellé à Hanvoile et placé en garde à vue à la brigade de recherches de Beauvais, l'homme a été présenté samedi à un juge d'instruction, qui l'a mis en examen notamment pour détention d'armes des catégories A, B et C ; le juge des libertés et de la détention l'a placé en détention provisoire, comme le requérait le parquet de Beauvais. Il conteste tout projet criminel et se présente comme collectionneur ; l'enquête doit désormais établir la provenance de l'arsenal et sa destination éventuelle.",
-    "source": "Parquet de Beauvais · franceinfo, 29 nov. 2026",
-    "url": "https://www.franceinfo.fr/faits-divers/plus-de-700-armes-et-pieces-d-armes-decouvertes-dans-l-oise-chez-un-particulier-mis-en-examen-et-place-en-detention-provisoire_8304666.html"
+    "title": "Apologie du terrorisme : l'eurodéputée LFI Rima Hassan condamnée à six mois d'emprisonnement avec sursis, le tribunal écartant la peine d'inéligibilité",
+    "dek": "Le tribunal correctionnel de Paris l'a reconnue coupable d'apologie publique d'un acte de terrorisme commise au moyen d'un service de communication en ligne, pour avoir relayé sur X — message depuis supprimé — une citation de Kozo Okamoto, auteur de l'attentat de l'aéroport de Lod en 1972 ; le parquet avait requis dix mois avec sursis et deux ans d'inéligibilité. Les juges ont écarté cette peine complémentaire, en principe obligatoire, en relevant que les propos ne relevaient pas de son activité de parlementaire européenne ; la défense se dit « consternée » par la déclaration de culpabilité.",
+    "source": "Tribunal correctionnel de Paris · franceinfo, 30 nov. 2026",
+    "url": "https://www.franceinfo.fr/faits-divers/l-eurodeputee-de-la-france-insoumise-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-sans-peine-d-ineligibilite_8306607.html"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Micro-crèches : le décret n° 2026-1101 du 25 novembre 2026 prolonge la dérogation de qualification des personnels, mais la subordonne à l'engagement d'une VAE",
-      "summary": "Publié au Journal officiel du 28 novembre, le texte tire les conséquences de l'annulation partielle, par le Conseil d'État le 27 mai 2026, du décret du 1er avril 2025 qui supprimait la dérogation : les structures de douze places au plus peuvent conserver des professionnels non diplômés, à condition que ceux-ci s'engagent dans une validation des acquis de l'expérience, faute de quoi la dérogation tombe.",
-      "source": "JORF du 28 nov. 2026 · Jurismétiers",
-      "url": "https://jurismetiers.fr/micro-creche-deux-ans-de-repit-mais-une-vae-obligatoire-j-o/",
+      "title": "Épargne réglementée : un arrêté du 13 novembre 2026, publié au Journal officiel du 29 novembre, retouche le dispositif de contrôle de la multi-détention à compter du 1er décembre",
+      "summary": "Le texte modifie l'arrêté du 2 juin 2026 relatif au contrôle de la détention de produits d'épargne réglementée de même catégorie, qui organise les vérifications que les établissements de crédit doivent mener avant l'extension, en juillet 2027, du contrôle automatique « anti-doublons » du Livret A au LEP, au LDDS et aux autres livrets réglementés.",
+      "source": "JORF n° 0279 du 29 nov. 2026 · Légifrance",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160117",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Licenciement sans cause réelle et sérieuse : le salarié contraint de céder ses parts de FCPE peut être indemnisé de la perte de chance de percevoir des dividendes (Cass. soc., 14 oct. 2026, n° 25-17.262)",
-      "summary": "La chambre sociale casse l'arrêt qui avait rejeté la demande au motif que la cession avait été régulière et consentie : dès lors que le salarié ne pouvait conserver ses parts après la rupture, c'est le licenciement injustifié lui-même qui l'a privé de la chance de toucher les dividendes, préjudice distinct de celui que répare l'indemnité du barème.",
-      "source": "Open Lefebvre Dalloz, 27 nov. 2026",
-      "url": "https://open.lefebvre-dalloz.fr/actualites/droit-social/licenciement-abusif-salarie-ayant-ceder-parts-sociales-indemnise_f0c74fbfb-3fdd-45d0-9d41-6121bdaf49e0",
+      "title": "Gérant de SARL et contrefaçon de marque : le délit intentionnel de contrefaçon constitue nécessairement une faute séparable des fonctions engageant sa responsabilité personnelle (Cass. com., 7 oct. 2026)",
+      "summary": "La chambre commerciale casse l'arrêt qui avait refusé de condamner le dirigeant sur ses biens propres : dès lors que les actes de contrefaçon caractérisent une infraction pénale intentionnelle, ils sont séparables des fonctions sociales, tout comme le refus délibéré d'exécuter une décision ordonnant la production de pièces, faute intentionnelle d'une particulière gravité.",
+      "source": "Open Lefebvre Dalloz, 30 nov. 2026",
+      "url": "https://open.lefebvre-dalloz.fr/actualites/droit-affaires/delit-intentionnel-contrefacon-constitue-forcement-faute-separable-fonctions-gerant_f1b917782-5d10-41d5-87f6-724f07ef04e8",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« L'affaire Temu : le contrôle des obligations d'évaluation et d'atténuation des risques systémiques » : le Club des juristes décrypte la nouvelle offensive de la Commission",
-      "summary": "Six mois après l'amende de 200 millions d'euros infligée en mai pour une auto-évaluation des risques jugée insincère, la Commission reproche à la plateforme de lutter insuffisamment contre la vente de produits illicites : Julie Charpenet montre comment le DSA transforme une obligation procédurale d'analyse des risques en un véritable contrôle de résultat des mesures d'atténuation.",
-      "source": "Le Club des juristes, 27 nov. 2026",
-      "url": "https://www.leclubdesjuristes.com/societe/numerique/laffaire-temu-le-controle-des-obligations-devaluation-et-dattenuation-des-risques-systemiques-18729/",
+      "title": "« Affaire Rouillan : large définition de l'apologie du terrorisme et proportionnalité de la sanction » : le blog Landot revient sur le dialogue entre la CEDH et la chambre criminelle",
+      "summary": "Utile pour lire le jugement Hassan, l'étude montre comment, après la condamnation de la France par Strasbourg pour une peine d'emprisonnement jugée disproportionnée, le juge pénal conserve une définition extensive du délit de l'article 421-2-5 du code pénal mais doit désormais motiver strictement la sévérité de la sanction au regard de la liberté d'expression.",
+      "source": "Blog Landot & associés, 2026",
+      "url": "https://blog.landot-avocats.net/2026/02/15/affaire-rouillan-large-definition-de-lapologie-du-terrorisme-et-proportionnalite-de-la-sanction-video-article-et-dessin/amp/",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "30 novembre 1786 : le grand-duc Pierre-Léopold promulgue en Toscane le premier code pénal moderne qui abolit la peine de mort",
-      "summary": "Inspirée de Beccaria, la « Leopoldina » supprime la peine capitale, la torture et la confiscation générale des biens, et ordonne la destruction des instruments d'exécution — aucune n'avait d'ailleurs eu lieu depuis 1769. La Toscane célèbre chaque 30 novembre cette fête régionale, devenue la Journée internationale des « Villes pour la vie ».",
-      "source": "RTBF · Code léopoldin du 30 nov. 1786",
-      "url": "https://www.rtbf.be/article/la-toscane-premiere-region-d-europe-a-avoir-aboli-la-peine-de-mort-10887989",
+      "title": "30 novembre 1900 : Oscar Wilde meurt à Paris, cinq ans après sa condamnation à deux ans de travaux forcés pour « grave indécence »",
+      "summary": "Condamné en 1895 sur le fondement de l'amendement Labouchere de 1885, qui réprimait les relations homosexuelles entre hommes, l'écrivain sort brisé de la prison de Reading et s'éteint ruiné dans un hôtel de la rue des Beaux-Arts ; il sera gracié à titre posthume en 2017 par la loi dite « Alan Turing ».",
+      "source": "Wikipédia · Oscar Wilde",
+      "url": "https://fr.wikipedia.org/wiki/Oscar_Wilde",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Détention provisoire suivie d'un non-lieu, d'une relaxe ou d'un acquittement : comment obtenir la réparation intégrale du préjudice (art. 149 et s. CPP)",
-      "summary": "La requête est portée devant le premier président de la cour d'appel dans les six mois de la décision devenue définitive, à condition que la personne ait été informée de ce droit ; elle couvre le préjudice moral comme le préjudice matériel (perte d'emploi, de revenus, frais de défense), et la décision peut être déférée à la Commission nationale de réparation des détentions, près la Cour de cassation.",
-      "source": "Kohen Avocats, nov. 2026",
-      "url": "https://kohenavocats.com/affaire-kaas-andre-kaas-trois-ans-detention-provisoire-non-lieu-indemnisation-accuse-a-tort/",
+      "title": "Financement libyen : si la cour d'appel condamne Nicolas Sarkozy cet après-midi, un pourvoi en cassation suspendra-t-il la peine ?",
+      "summary": "Par principe, le délai et l'exercice du pourvoi suspendent l'exécution de l'arrêt pénal (art. 569 CPP), hors condamnations civiles ; mais un mandat de dépôt décerné par la cour d'appel continue de produire ses effets nonobstant le pourvoi, si bien que tout dépendra des modalités de la peine qu'elle prononcera — le parquet général ayant requis sept ans d'emprisonnement.",
+      "source": "franceinfo, 30 nov. 2026",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Rugby : le XV de France renverse l'Afrique du Sud à Twickenham (40-34) et remporte le premier Championnat des nations",
-      "summary": "Menés après une pénalité de Mannie Libbok à la 79e minute, les Bleus ont inscrit leur quatrième essai sur la dernière action, après la sirène, deux semaines après avoir déjà battu les champions du monde au Stade de France.",
-      "source": "franceinfo, 29 nov. 2026",
-      "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/direct-france-afrique-du-sud-qui-remportera-le-premier-championnat-des-nations-suivez-la-finale-avec-nous_8302800.html",
+      "title": "Espagne : le Parti populaire d'Alberto Núñez Feijóo remporte les législatives anticipées et atteint la majorité absolue avec Vox",
+      "summary": "Avec environ 132 sièges pour le PP et 52 pour Vox, la droite et l'extrême droite dépassent largement le seuil de 176 députés au Congrès, au terme d'un scrutin marqué par une participation record de plus de 78 %, qui met fin à huit ans de gouvernement socialiste.",
+      "source": "France 24, 30 nov. 2026",
+      "url": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Saisine in rem",
-    "subtitle": "Procédure pénale · Art. 80, 80-1 et 388 du Code de procédure pénale",
-    "defShort": "Principe selon lequel le juge d'instruction est saisi des faits visés par le réquisitoire ou la plainte avec constitution de partie civile, et non des personnes ni de la qualification retenue : il instruit sur ces faits, à l'égard de quiconque y a participé, mais ne peut s'en saisir d'autres de sa propre initiative.",
+    "term": "Coaction indirecte",
+    "subtitle": "Droit international pénal · Art. 25, § 3, a) du Statut de Rome",
+    "defShort": "Mode de responsabilité propre au droit de la Cour pénale internationale, par lequel est tenu pour auteur principal — et non pour complice — celui qui, de concert avec d'autres, commet le crime « par l'intermédiaire » de personnes qu'il contrôle, typiquement à travers un appareil de pouvoir hiérarchisé. C'est le chef d'imputation retenu contre Rodrigo Duterte, dont le procès s'est ouvert ce lundi à La Haye.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "Le juge d'instruction ne se saisit pas lui-même : il « ne peut informer qu'en vertu d'un réquisitoire du procureur de la République » (art. 80, al. 1er) ou d'une plainte avec constitution de partie civile. Cette saisine est réelle (in rem) et non personnelle (in personam) : elle porte sur des faits matériels, déterminés par les pièces jointes au réquisitoire autant que par son libellé. Le réquisitoire peut d'ailleurs être pris « contre personne non dénommée » — la saisine n'en est pas moins complète."
+        "body": "L'article 25, § 3, a) du Statut de Rome vise celui qui commet un crime « individuellement, conjointement avec une autre personne ou par l'intermédiaire d'une autre personne ». La Cour a combiné les deux dernières hypothèses pour forger la coaction indirecte : plusieurs dirigeants se répartissent le contrôle d'un plan commun, et chacun le met en œuvre au moyen de l'organisation qu'il commande. Les exécutants peuvent être eux-mêmes pleinement responsables ; le dirigeant n'en est pas moins auteur, et non simple instigateur."
       },
       {
-        "h": "Ce qu'elle permet",
-        "body": "Parce qu'il est saisi des faits, le juge peut mettre en examen toute personne contre laquelle existent des indices graves ou concordants d'avoir participé à leur commission (art. 80-1), y compris une personne non visée par le parquet, sans réquisitoire nominatif. Il n'est pas davantage lié par la qualification juridique proposée : il lui appartient de restituer aux faits leur exacte qualification, et la chambre de l'instruction comme la juridiction de jugement pourront encore la modifier."
+        "h": "Fondement doctrinal",
+        "body": "La notion repose sur la théorie du « contrôle sur le crime » (Tatherrschaft) et, plus précisément, sur la « domination par un appareil organisé de pouvoir » (Organisationsherrschaft) élaborée par Claus Roxin à partir du procès Eichmann. Est auteur celui qui décide si et comment l'infraction sera commise. L'appareil doit être hiérarchique et suffisamment vaste pour que les exécutants soient interchangeables : si l'un refuse, un autre exécute, de sorte que l'ordre est obéi de façon quasi automatique."
       },
       {
-        "h": "Ce qu'elle interdit",
-        "body": "Le revers est strict : lorsque des faits non visés au réquisitoire sont portés à sa connaissance, le juge « doit immédiatement communiquer au procureur de la République les plaintes ou les procès-verbaux qui les constatent » (art. 80, al. 3). Il ne peut instruire sur ces faits nouveaux qu'en vertu d'un réquisitoire supplétif ; à défaut, les actes accomplis sont entachés de nullité. La jurisprudence ne l'autorise qu'à des vérifications sommaires, destinées à apprécier la vraisemblance des faits, sans actes coercitifs ni investigations approfondies."
+        "h": "Jurisprudence de la CPI",
+        "body": "Consacrée par la décision de confirmation des charges dans l'affaire Katanga et Ngudjolo (30 sept. 2008), après la théorie du contrôle conjoint posée dans Lubanga, la notion s'est révélée fragile à l'épreuve du procès : Ngudjolo a été acquitté (2012) et Katanga n'a été condamné (2014) qu'après requalification en contribution à un crime commis par un groupe agissant de concert (art. 25, § 3, d), selon la norme 55 du Règlement de la Cour. La critique doctrinale lui reproche d'importer une construction nationale allemande dans un texte qui ne la nomme pas."
       },
       {
         "h": "Portée",
-        "body": "La distinction conditionne tout le contentieux des nullités : un acte d'enquête qui « déborde » la saisine — perquisition orientée vers d'autres faits, interception conservée pour une autre infraction — est irrégulier, même si la découverte incidente d'une infraction nouvelle reste valable à titre de simple renseignement transmis au parquet. Elle se distingue de la saisine de la juridiction de jugement, qui est à la fois in rem et in personam (art. 388) : le tribunal ne peut juger que les faits et les personnes visés par l'acte de renvoi."
+        "body": "L'enjeu est de qualifier exactement le rôle du dirigeant qui n'a jamais tenu l'arme : la coaction indirecte en fait l'auteur principal du crime, ce qui pèse sur la peine et sur le récit judiciaire. Le droit pénal français ignore cette catégorie : il ne connaît que l'auteur et le complice (art. 121-4 et 121-7 C. pén.), le donneur d'ordres étant en principe complice par provocation ou instructions. La différence importe pour les juridictions françaises exerçant une compétence universelle, qui doivent retranscrire ces modes de participation dans les catégories internes."
       }
     ],
-    "seeAlso": "Voir aussi — réquisitoire supplétif (art. 80, al. 3 CPP) · réquisitoire contre X · requalification · découverte incidente · principe de séparation des fonctions de poursuite et d'instruction"
+    "seeAlso": "Voir aussi — responsabilité du supérieur hiérarchique (art. 28 Statut de Rome) · entreprise criminelle commune (TPIY) · complicité par instructions (art. 121-7, al. 2 C. pén.) · auteur intellectuel · norme 55 du Règlement de la CPI (requalification)"
   },
   "date": "2026-11-30",
   "dateShort": "30 nov.",
-  "slot": "matin",
+  "slot": "midi",
   "astro": {
     "n": 91,
     "title": "Les petits points rouges sur la balance",
