@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Plus de 700 armes et 168 kg de munitions et d'explosifs chez un particulier de l'Oise : le « collectionneur » mis en examen et placé en détention provisoire",
+    "dek": "Interpellé à Hanvoile et placé en garde à vue à la brigade de recherches de Beauvais, l'homme a été présenté samedi à un juge d'instruction, qui l'a mis en examen notamment pour détention d'armes des catégories A, B et C ; le juge des libertés et de la détention l'a placé en détention provisoire, comme le requérait le parquet de Beauvais. Il conteste tout projet criminel et se présente comme collectionneur ; l'enquête doit désormais établir la provenance de l'arsenal et sa destination éventuelle.",
+    "source": "Parquet de Beauvais · franceinfo, 29 nov. 2026",
+    "url": "https://www.franceinfo.fr/faits-divers/plus-de-700-armes-et-pieces-d-armes-decouvertes-dans-l-oise-chez-un-particulier-mis-en-examen-et-place-en-detention-provisoire_8304666.html"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Micro-crèches : le décret n° 2026-1101 du 25 novembre 2026 prolonge la dérogation de qualification des personnels, mais la subordonne à l'engagement d'une VAE",
+      "summary": "Publié au Journal officiel du 28 novembre, le texte tire les conséquences de l'annulation partielle, par le Conseil d'État le 27 mai 2026, du décret du 1er avril 2025 qui supprimait la dérogation : les structures de douze places au plus peuvent conserver des professionnels non diplômés, à condition que ceux-ci s'engagent dans une validation des acquis de l'expérience, faute de quoi la dérogation tombe.",
+      "source": "JORF du 28 nov. 2026 · Jurismétiers",
+      "url": "https://jurismetiers.fr/micro-creche-deux-ans-de-repit-mais-une-vae-obligatoire-j-o/",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Licenciement sans cause réelle et sérieuse : le salarié contraint de céder ses parts de FCPE peut être indemnisé de la perte de chance de percevoir des dividendes (Cass. soc., 14 oct. 2026, n° 25-17.262)",
+      "summary": "La chambre sociale casse l'arrêt qui avait rejeté la demande au motif que la cession avait été régulière et consentie : dès lors que le salarié ne pouvait conserver ses parts après la rupture, c'est le licenciement injustifié lui-même qui l'a privé de la chance de toucher les dividendes, préjudice distinct de celui que répare l'indemnité du barème.",
+      "source": "Open Lefebvre Dalloz, 27 nov. 2026",
+      "url": "https://open.lefebvre-dalloz.fr/actualites/droit-social/licenciement-abusif-salarie-ayant-ceder-parts-sociales-indemnise_f0c74fbfb-3fdd-45d0-9d41-6121bdaf49e0",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« L'affaire Temu : le contrôle des obligations d'évaluation et d'atténuation des risques systémiques » : le Club des juristes décrypte la nouvelle offensive de la Commission",
+      "summary": "Six mois après l'amende de 200 millions d'euros infligée en mai pour une auto-évaluation des risques jugée insincère, la Commission reproche à la plateforme de lutter insuffisamment contre la vente de produits illicites : Julie Charpenet montre comment le DSA transforme une obligation procédurale d'analyse des risques en un véritable contrôle de résultat des mesures d'atténuation.",
+      "source": "Le Club des juristes, 27 nov. 2026",
+      "url": "https://www.leclubdesjuristes.com/societe/numerique/laffaire-temu-le-controle-des-obligations-devaluation-et-dattenuation-des-risques-systemiques-18729/",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "30 novembre 1786 : le grand-duc Pierre-Léopold promulgue en Toscane le premier code pénal moderne qui abolit la peine de mort",
+      "summary": "Inspirée de Beccaria, la « Leopoldina » supprime la peine capitale, la torture et la confiscation générale des biens, et ordonne la destruction des instruments d'exécution — aucune n'avait d'ailleurs eu lieu depuis 1769. La Toscane célèbre chaque 30 novembre cette fête régionale, devenue la Journée internationale des « Villes pour la vie ».",
+      "source": "RTBF · Code léopoldin du 30 nov. 1786",
+      "url": "https://www.rtbf.be/article/la-toscane-premiere-region-d-europe-a-avoir-aboli-la-peine-de-mort-10887989",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Détention provisoire suivie d'un non-lieu, d'une relaxe ou d'un acquittement : comment obtenir la réparation intégrale du préjudice (art. 149 et s. CPP)",
+      "summary": "La requête est portée devant le premier président de la cour d'appel dans les six mois de la décision devenue définitive, à condition que la personne ait été informée de ce droit ; elle couvre le préjudice moral comme le préjudice matériel (perte d'emploi, de revenus, frais de défense), et la décision peut être déférée à la Commission nationale de réparation des détentions, près la Cour de cassation.",
+      "source": "Kohen Avocats, nov. 2026",
+      "url": "https://kohenavocats.com/affaire-kaas-andre-kaas-trois-ans-detention-provisoire-non-lieu-indemnisation-accuse-a-tort/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Rugby : le XV de France renverse l'Afrique du Sud à Twickenham (40-34) et remporte le premier Championnat des nations",
+      "summary": "Menés après une pénalité de Mannie Libbok à la 79e minute, les Bleus ont inscrit leur quatrième essai sur la dernière action, après la sirène, deux semaines après avoir déjà battu les champions du monde au Stade de France.",
+      "source": "franceinfo, 29 nov. 2026",
+      "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/direct-france-afrique-du-sud-qui-remportera-le-premier-championnat-des-nations-suivez-la-finale-avec-nous_8302800.html",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Saisine in rem",
+    "subtitle": "Procédure pénale · Art. 80, 80-1 et 388 du Code de procédure pénale",
+    "defShort": "Principe selon lequel le juge d'instruction est saisi des faits visés par le réquisitoire ou la plainte avec constitution de partie civile, et non des personnes ni de la qualification retenue : il instruit sur ces faits, à l'égard de quiconque y a participé, mais ne peut s'en saisir d'autres de sa propre initiative.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "Le juge d'instruction ne se saisit pas lui-même : il « ne peut informer qu'en vertu d'un réquisitoire du procureur de la République » (art. 80, al. 1er) ou d'une plainte avec constitution de partie civile. Cette saisine est réelle (in rem) et non personnelle (in personam) : elle porte sur des faits matériels, déterminés par les pièces jointes au réquisitoire autant que par son libellé. Le réquisitoire peut d'ailleurs être pris « contre personne non dénommée » — la saisine n'en est pas moins complète."
+      },
+      {
+        "h": "Ce qu'elle permet",
+        "body": "Parce qu'il est saisi des faits, le juge peut mettre en examen toute personne contre laquelle existent des indices graves ou concordants d'avoir participé à leur commission (art. 80-1), y compris une personne non visée par le parquet, sans réquisitoire nominatif. Il n'est pas davantage lié par la qualification juridique proposée : il lui appartient de restituer aux faits leur exacte qualification, et la chambre de l'instruction comme la juridiction de jugement pourront encore la modifier."
+      },
+      {
+        "h": "Ce qu'elle interdit",
+        "body": "Le revers est strict : lorsque des faits non visés au réquisitoire sont portés à sa connaissance, le juge « doit immédiatement communiquer au procureur de la République les plaintes ou les procès-verbaux qui les constatent » (art. 80, al. 3). Il ne peut instruire sur ces faits nouveaux qu'en vertu d'un réquisitoire supplétif ; à défaut, les actes accomplis sont entachés de nullité. La jurisprudence ne l'autorise qu'à des vérifications sommaires, destinées à apprécier la vraisemblance des faits, sans actes coercitifs ni investigations approfondies."
+      },
+      {
+        "h": "Portée",
+        "body": "La distinction conditionne tout le contentieux des nullités : un acte d'enquête qui « déborde » la saisine — perquisition orientée vers d'autres faits, interception conservée pour une autre infraction — est irrégulier, même si la découverte incidente d'une infraction nouvelle reste valable à titre de simple renseignement transmis au parquet. Elle se distingue de la saisine de la juridiction de jugement, qui est à la fois in rem et in personam (art. 388) : le tribunal ne peut juger que les faits et les personnes visés par l'acte de renvoi."
+      }
+    ],
+    "seeAlso": "Voir aussi — réquisitoire supplétif (art. 80, al. 3 CPP) · réquisitoire contre X · requalification · découverte incidente · principe de séparation des fonctions de poursuite et d'instruction"
+  },
+  "date": "2026-11-30",
+  "dateShort": "30 nov.",
+  "slot": "matin"
+}

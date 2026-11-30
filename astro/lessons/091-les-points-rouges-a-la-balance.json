@@ -1,0 +1,28 @@
+{
+  "n": 91,
+  "title": "Les petits points rouges sur la balance",
+  "subtitle": "Ce que donne le raccourci d'un seul spectre appliqué aux objets de Webb, et pourquoi le chiffre obtenu est contesté",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Un résultat déroutant",
+      "body": "Puisque le spectre de nombreux petits points rouges (jour 88) montre des raies élargies, les astronomes leur ont appliqué l'estimation à une seule époque (jour 90) : la largeur de la raie donne la vitesse du gaz, la luminosité donne sa distance au centre, et l'on en tire la masse du trou noir. Le chiffre obtenu atteint couramment des dizaines de millions de fois la masse du Soleil. Rapporté à la masse stellaire (jour 74) des galaxies qui les abritent, c'est énorme : dans les galaxies proches, le trou noir central ne pèse qu'une part infime des étoiles qui l'entourent ; ici, il en pèserait une fraction considérable."
+    },
+    {
+      "h": "Une règle empruntée hors de son domaine",
+      "body": "La relation rayon-luminosité (jour 90) a été étalonnée (jour 45) sur des quasars proches, dont le gaz est éclairé directement par le disque d'accrétion. Or l'hypothèse du cocon (jour 88) suppose précisément un trou noir enfoui dans un gaz très dense. Si ce gaz absorbe (jour 71) une partie de la lumière, la luminosité mesurée ne reflète plus la puissance réelle de la source, et la distance qu'on en déduit perd son fondement. Le raccourci repose sur le pari que les objets lointains ressemblent aux proches ; les petits points rouges sont justement des objets qui ne ressemblent à rien de connu."
+    },
+    {
+      "h": "Une raie élargie pour une autre raison",
+      "body": "Une seconde objection vise la vitesse elle-même. Dans un gaz aussi dense, la lumière subit une diffusion, c'est-à-dire qu'elle est déviée de nombreuses fois par les particules qu'elle rencontre avant de s'échapper. À chaque rebond, sa couleur se décale un peu : la raie s'étale sans que le gaz tourne plus vite. Une partie de la largeur ne mesurerait alors pas la vitesse orbitale, et la masse serait surestimée, selon certaines analyses d'un facteur dix ou davantage. Le débat reste ouvert : des trous noirs démesurés, ou des trous noirs ordinaires mal pesés."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Diffusion (de la lumière)",
+      "def": "Déviation répétée de la lumière par les particules d'un gaz, qui peut, dans un milieu très dense, élargir une raie spectrale sans que le gaz se déplace plus vite."
+    }
+  ],
+  "recap": "Appliqué aux petits points rouges, le raccourci d'un seul spectre donne des trous noirs très massifs, mais deux de ses hypothèses — la relation étalonnée sur les quasars proches et la lecture de la largeur comme une vitesse — sont précisément celles que le cocon de gaz dense met en doute.",
+  "next": "Demain — comment on tente de trancher : chercher, dans ces objets, une mesure de masse qui ne dépende pas de la largeur des raies."
+}

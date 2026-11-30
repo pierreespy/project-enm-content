@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "count": 90,
+  "updated": "2026-11-30",
+  "count": 91,
   "lessons": [
     {
       "n": 1,
@@ -779,6 +779,14 @@
       "terms": [
         "Relation rayon-luminosité",
         "Estimation à une seule époque"
+      ]
+    },
+    {
+      "n": 91,
+      "file": "astro/lessons/091-les-points-rouges-a-la-balance.json",
+      "title": "Les petits points rouges sur la balance",
+      "terms": [
+        "Diffusion (de la lumière)"
       ]
     }
   ]

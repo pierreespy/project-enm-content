@@ -1,125 +1,121 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Procès des 47 Français transférés de Syrie : la justice irakienne condamne sept nouveaux jihadistes à la perpétuité, dont Quentin Le Brun",
-    "dek": "Un tribunal de Bagdad a prononcé ce dimanche sept peines de réclusion à perpétuité et deux peines de quinze ans d'emprisonnement pour appartenance à l'État islamique ; parmi les condamnés figure Quentin Le Brun, parti en 2014 et apparu dans des vidéos de propagande. Ces verdicts portent à une trentaine le nombre de Français jugés dans ce procès hors norme, ouvert après le transfert de 47 ressortissants détenus en Syrie vers l'Irak en 2025.",
-    "source": "Justice irakienne, 29 nov. 2026 · franceinfo / AFP",
-    "url": "https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/sept-nouveaux-jihadistes-francais-ont-ete-condamnes-a-la-perpetuite-en-irak-dont-quentin-le-brun_8305548.html"
+    "title": "Plus de 700 armes et 168 kg de munitions et d'explosifs chez un particulier de l'Oise : le « collectionneur » mis en examen et placé en détention provisoire",
+    "dek": "Interpellé à Hanvoile et placé en garde à vue à la brigade de recherches de Beauvais, l'homme a été présenté samedi à un juge d'instruction, qui l'a mis en examen notamment pour détention d'armes des catégories A, B et C ; le juge des libertés et de la détention l'a placé en détention provisoire, comme le requérait le parquet de Beauvais. Il conteste tout projet criminel et se présente comme collectionneur ; l'enquête doit désormais établir la provenance de l'arsenal et sa destination éventuelle.",
+    "source": "Parquet de Beauvais · franceinfo, 29 nov. 2026",
+    "url": "https://www.franceinfo.fr/faits-divers/plus-de-700-armes-et-pieces-d-armes-decouvertes-dans-l-oise-chez-un-particulier-mis-en-examen-et-place-en-detention-provisoire_8304666.html"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Renseignement sur la criminalité organisée : le décret n° 2026-1089 du 26 novembre 2026 inscrit au code de la sécurité intérieure un fichier autorisé par un décret… non publié",
-      "summary": "Publié au Journal officiel du 27 novembre, le texte complète l'article R. 841-2 du code de la sécurité intérieure et le décret du 15 mai 2007 pour viser le décret en Conseil d'État du même jour autorisant des traitements de données relatifs au renseignement sur la criminalité organisée, dont le Journal officiel signale seulement l'existence : finalités, données et durées de conservation restent donc inaccessibles au public, et le droit d'accès ne s'exerce qu'indirectement.",
-      "source": "JORF n° 0277 du 27 nov. 2026 · Décret n° 2026-1089 du 26 nov. 2026",
-      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/11/27/0277",
+      "title": "Micro-crèches : le décret n° 2026-1101 du 25 novembre 2026 prolonge la dérogation de qualification des personnels, mais la subordonne à l'engagement d'une VAE",
+      "summary": "Publié au Journal officiel du 28 novembre, le texte tire les conséquences de l'annulation partielle, par le Conseil d'État le 27 mai 2026, du décret du 1er avril 2025 qui supprimait la dérogation : les structures de douze places au plus peuvent conserver des professionnels non diplômés, à condition que ceux-ci s'engagent dans une validation des acquis de l'expérience, faute de quoi la dérogation tombe.",
+      "source": "JORF du 28 nov. 2026 · Jurismétiers",
+      "url": "https://jurismetiers.fr/micro-creche-deux-ans-de-repit-mais-une-vae-obligatoire-j-o/",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Avocat dessaisi avant la juridiction de renvoi : pas d'honoraire de résultat sur une décision irrévocable obtenue sans lui (Cass. 2e civ., 26 nov. 2026)",
-      "summary": "Dans une série d'arrêts du 26 novembre consacrés au contentieux des honoraires, la deuxième chambre civile rappelle que l'honoraire de résultat n'est exigible qu'au prononcé d'une décision irrévocable intervenue au terme de la mission convenue : l'avocat qui a obtenu la cassation mais n'a pas assisté son client devant la cour de renvoi ne peut s'en prévaloir, sa rémunération étant alors fixée selon les seuls critères de l'article 10 de la loi du 31 décembre 1971.",
-      "source": "Cass. 2e civ., 26 nov. 2026 · Justiweb",
-      "url": "https://www.justiweb.fr/decisions",
+      "title": "Licenciement sans cause réelle et sérieuse : le salarié contraint de céder ses parts de FCPE peut être indemnisé de la perte de chance de percevoir des dividendes (Cass. soc., 14 oct. 2026, n° 25-17.262)",
+      "summary": "La chambre sociale casse l'arrêt qui avait rejeté la demande au motif que la cession avait été régulière et consentie : dès lors que le salarié ne pouvait conserver ses parts après la rupture, c'est le licenciement injustifié lui-même qui l'a privé de la chance de toucher les dividendes, préjudice distinct de celui que répare l'indemnité du barème.",
+      "source": "Open Lefebvre Dalloz, 27 nov. 2026",
+      "url": "https://open.lefebvre-dalloz.fr/actualites/droit-social/licenciement-abusif-salarie-ayant-ceder-parts-sociales-indemnise_f0c74fbfb-3fdd-45d0-9d41-6121bdaf49e0",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Hébergement d'urgence : départements, métropoles et CCAS peuvent-ils se retourner contre l'État ? » : le cabinet Landot met à jour son étude au 18 novembre 2026",
-      "summary": "L'hébergement d'urgence relevant de l'État, qui n'intervient qu'à titre supplétif pour les publics à la charge du département, l'étude recense les voies ouvertes aux collectivités qui pallient sa carence — action en responsabilité, action récursoire, référés — et fait le point sur la jurisprudence administrative la plus récente.",
-      "source": "Blog Landot & associés, 18 nov. 2026",
-      "url": "https://blog.landot-avocats.net/2026/11/18/hebergement-durgence-departements-metropoles-et-ccas-peuvent-ils-se-retourner-contre-letat-mise-a-jour-au-18-novembre-2026/",
+      "title": "« L'affaire Temu : le contrôle des obligations d'évaluation et d'atténuation des risques systémiques » : le Club des juristes décrypte la nouvelle offensive de la Commission",
+      "summary": "Six mois après l'amende de 200 millions d'euros infligée en mai pour une auto-évaluation des risques jugée insincère, la Commission reproche à la plateforme de lutter insuffisamment contre la vente de produits illicites : Julie Charpenet montre comment le DSA transforme une obligation procédurale d'analyse des risques en un véritable contrôle de résultat des mesures d'atténuation.",
+      "source": "Le Club des juristes, 27 nov. 2026",
+      "url": "https://www.leclubdesjuristes.com/societe/numerique/laffaire-temu-le-controle-des-obligations-devaluation-et-dattenuation-des-risques-systemiques-18729/",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "29 novembre 1781 : l'équipage du négrier Zong commence à jeter des captifs africains par-dessus bord, un massacre devenu affaire d'assurance",
-      "summary": "Invoquant une pénurie d'eau, l'équipage du navire du syndicat Gregson de Liverpool noie quelque 130 esclaves pour que l'assureur indemnise une « perte de cargaison » ; l'action en garantie (Gregson v. Gilbert, 1783), dans laquelle Lord Mansfield ordonne un nouveau procès, révèle le crime à l'opinion grâce à Granville Sharp et Olaudah Equiano et devient un ressort du mouvement abolitionniste britannique.",
-      "source": "Wikipédia, « Massacre du Zong »",
-      "url": "https://fr.wikipedia.org/wiki/Massacre_du_Zong",
+      "title": "30 novembre 1786 : le grand-duc Pierre-Léopold promulgue en Toscane le premier code pénal moderne qui abolit la peine de mort",
+      "summary": "Inspirée de Beccaria, la « Leopoldina » supprime la peine capitale, la torture et la confiscation générale des biens, et ordonne la destruction des instruments d'exécution — aucune n'avait d'ailleurs eu lieu depuis 1769. La Toscane célèbre chaque 30 novembre cette fête régionale, devenue la Journée internationale des « Villes pour la vie ».",
+      "source": "RTBF · Code léopoldin du 30 nov. 1786",
+      "url": "https://www.rtbf.be/article/la-toscane-premiere-region-d-europe-a-avoir-aboli-la-peine-de-mort-10887989",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Djihadistes français condamnés en Irak : peuvent-ils être rejugés en France pour les mêmes faits, ou y purger leur peine ?",
-      "summary": "L'article 113-9 du code pénal ne fait obstacle aux poursuites en France que si la personne justifie avoir été jugée définitivement à l'étranger pour les mêmes faits et, en cas de condamnation, que la peine a été subie ou est prescrite : tant que la perpétuité irakienne est en cours d'exécution, les procédures françaises restent possibles, tandis que tout transfèrement suppose l'accord des deux États, que Paris refuse jusqu'ici.",
-      "source": "Kohen Avocats, analyse, nov. 2026",
-      "url": "https://kohenavocats.com/djihadistes-francais-condamnes-irak-perpetuite-rejuges-france-memes-faits-purger-peine",
+      "title": "Détention provisoire suivie d'un non-lieu, d'une relaxe ou d'un acquittement : comment obtenir la réparation intégrale du préjudice (art. 149 et s. CPP)",
+      "summary": "La requête est portée devant le premier président de la cour d'appel dans les six mois de la décision devenue définitive, à condition que la personne ait été informée de ce droit ; elle couvre le préjudice moral comme le préjudice matériel (perte d'emploi, de revenus, frais de défense), et la décision peut être déférée à la Commission nationale de réparation des détentions, près la Cour de cassation.",
+      "source": "Kohen Avocats, nov. 2026",
+      "url": "https://kohenavocats.com/affaire-kaas-andre-kaas-trois-ans-detention-provisoire-non-lieu-indemnisation-accuse-a-tort/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Budget européen 2028-2034 : le Conseil européen extraordinaire se sépare sans accord, rendez-vous les 17 et 18 décembre",
-      "summary": "Après plus de sept heures de négociations à Bruxelles, la proposition d'António Costa, autour de 1 780 milliards d'euros, reste jugée trop élevée par les contributeurs nets « frugaux » et le financement du soutien à l'Ukraine divise toujours les Vingt-Sept, alors que le cadre financier pluriannuel exige l'unanimité.",
-      "source": "Conseil européen, réunion extraordinaire des 26-27 nov. 2026",
-      "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/",
+      "title": "Rugby : le XV de France renverse l'Afrique du Sud à Twickenham (40-34) et remporte le premier Championnat des nations",
+      "summary": "Menés après une pénalité de Mannie Libbok à la 79e minute, les Bleus ont inscrit leur quatrième essai sur la dernière action, après la sirène, deux semaines après avoir déjà battu les champions du monde au Stade de France.",
+      "source": "franceinfo, 29 nov. 2026",
+      "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/direct-france-afrique-du-sud-qui-remportera-le-premier-championnat-des-nations-suivez-la-finale-avec-nous_8302800.html",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Pacte de quota litis",
-    "subtitle": "Déontologie de l'avocat · Art. 10, al. 3, de la loi n° 71-1130 du 31 décembre 1971 · Art. 11.3 du RIN",
-    "defShort": "Convention par laquelle l'avocat et son client fixent la totalité de la rémunération de l'avocat en fonction du seul résultat du procès, le plus souvent sous la forme d'une quote-part de ce que le client obtiendra : elle est prohibée en droit français, à la différence de l'honoraire complémentaire de résultat.",
+    "term": "Saisine in rem",
+    "subtitle": "Procédure pénale · Art. 80, 80-1 et 388 du Code de procédure pénale",
+    "defShort": "Principe selon lequel le juge d'instruction est saisi des faits visés par le réquisitoire ou la plainte avec constitution de partie civile, et non des personnes ni de la qualification retenue : il instruit sur ces faits, à l'égard de quiconque y a participé, mais ne peut s'en saisir d'autres de sa propre initiative.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "Littéralement, le pacte « sur la part du litige » : l'avocat se rémunère sur ce que gagne son client, et rien s'il perd. La loi de 1971 l'interdit en des termes précis : « toute fixation d'honoraires qui ne le serait qu'en fonction du résultat judiciaire est interdite ». Elle admet en revanche la convention qui, outre la rémunération des prestations effectuées, prévoit un honoraire complémentaire en fonction du résultat obtenu ou du service rendu. Tout tient donc dans l'adverbe « ne… que » : le résultat peut moduler l'honoraire, jamais en être la seule mesure."
+        "body": "Le juge d'instruction ne se saisit pas lui-même : il « ne peut informer qu'en vertu d'un réquisitoire du procureur de la République » (art. 80, al. 1er) ou d'une plainte avec constitution de partie civile. Cette saisine est réelle (in rem) et non personnelle (in personam) : elle porte sur des faits matériels, déterminés par les pièces jointes au réquisitoire autant que par son libellé. Le réquisitoire peut d'ailleurs être pris « contre personne non dénommée » — la saisine n'en est pas moins complète."
       },
       {
-        "h": "Fondement",
-        "body": "La prohibition, héritée de l'ancien droit et reprise à l'article 11.3 du règlement intérieur national comme à l'article 3.3 du code de déontologie des avocats européens, protège l'indépendance de l'avocat : associé au gain, il deviendrait partie intéressée au litige, tenté de privilégier la transaction rapide ou, à l'inverse, le procès à tout prix. Elle protège aussi le client, en situation de faiblesse au moment où il confie son affaire, contre l'abandon d'une part excessive de ses droits."
+        "h": "Ce qu'elle permet",
+        "body": "Parce qu'il est saisi des faits, le juge peut mettre en examen toute personne contre laquelle existent des indices graves ou concordants d'avoir participé à leur commission (art. 80-1), y compris une personne non visée par le parquet, sans réquisitoire nominatif. Il n'est pas davantage lié par la qualification juridique proposée : il lui appartient de restituer aux faits leur exacte qualification, et la chambre de l'instruction comme la juridiction de jugement pourront encore la modifier."
       },
       {
-        "h": "Cas visés",
-        "body": "Le juge de l'honoraire ne s'arrête pas aux mots. Une convention prévoyant un honoraire fixe dérisoire, sans rapport avec les diligences, assorti d'un pourcentage substantiel, est requalifiée en pacte de quota litis déguisé. L'honoraire de résultat licite obéit lui-même à un régime strict : il n'est exigible qu'au prononcé d'une décision irrévocable et, en cas de dessaisissement de l'avocat avant celle-ci, la convention cesse de s'appliquer à ce titre (Cass. 2e civ., 26 oct. 2017, n° 16-19.083), solution que la deuxième chambre civile vient de prolonger le 26 novembre 2026 pour l'avocat absent devant la juridiction de renvoi."
+        "h": "Ce qu'elle interdit",
+        "body": "Le revers est strict : lorsque des faits non visés au réquisitoire sont portés à sa connaissance, le juge « doit immédiatement communiquer au procureur de la République les plaintes ou les procès-verbaux qui les constatent » (art. 80, al. 3). Il ne peut instruire sur ces faits nouveaux qu'en vertu d'un réquisitoire supplétif ; à défaut, les actes accomplis sont entachés de nullité. La jurisprudence ne l'autorise qu'à des vérifications sommaires, destinées à apprécier la vraisemblance des faits, sans actes coercitifs ni investigations approfondies."
       },
       {
         "h": "Portée",
-        "body": "La sanction est la nullité de la clause, non de toute la convention : le bâtonnier puis le premier président fixent alors l'honoraire selon les critères de l'article 10 — situation de fortune du client, difficulté de l'affaire, frais exposés, notoriété et diligences de l'avocat. Le contraste avec la contingency fee des États-Unis, qui finance l'accès au juge des victimes sans ressources, nourrit un débat récurrent, relancé par le développement du financement de procès par les tiers, qui contourne la prohibition sans la heurter."
+        "body": "La distinction conditionne tout le contentieux des nullités : un acte d'enquête qui « déborde » la saisine — perquisition orientée vers d'autres faits, interception conservée pour une autre infraction — est irrégulier, même si la découverte incidente d'une infraction nouvelle reste valable à titre de simple renseignement transmis au parquet. Elle se distingue de la saisine de la juridiction de jugement, qui est à la fois in rem et in personam (art. 388) : le tribunal ne peut juger que les faits et les personnes visés par l'acte de renvoi."
       }
     ],
-    "seeAlso": "Voir aussi — honoraire de résultat · convention d'honoraires (art. 10, loi du 31 déc. 1971) · contestation d'honoraires devant le bâtonnier (art. 174 s., décret du 27 nov. 1991) · financement de contentieux par les tiers · retrait litigieux"
+    "seeAlso": "Voir aussi — réquisitoire supplétif (art. 80, al. 3 CPP) · réquisitoire contre X · requalification · découverte incidente · principe de séparation des fonctions de poursuite et d'instruction"
   },
-  "date": "2026-11-29",
-  "dateShort": "29 nov.",
-  "slot": "midi",
+  "date": "2026-11-30",
+  "dateShort": "30 nov.",
+  "slot": "matin",
   "astro": {
-    "n": 90,
-    "title": "Peser un trou noir sur un seul spectre",
-    "subtitle": "Le raccourci qui permet d'estimer la masse de milliers de trous noirs sans attendre l'écho",
+    "n": 91,
+    "title": "Les petits points rouges sur la balance",
+    "subtitle": "Ce que donne le raccourci d'un seul spectre appliqué aux objets de Webb, et pourquoi le chiffre obtenu est contesté",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Le prix de l'écho",
-        "body": "La cartographie par réverbération (jour 89) donne la distance entre le trou noir et le gaz qui l'entoure, mais elle coûte cher. Il faut observer le même quasar (jour 75) des dizaines de fois, pendant des mois, parfois des années, pour suivre les variations d'éclat (jour 81) du disque d'accrétion et attendre que les raies y répondent. Pour un seul objet, l'effort est acceptable. Pour les centaines de milliers de quasars que recensent les relevés du ciel (jour 65), il est hors de portée."
+        "h": "Un résultat déroutant",
+        "body": "Puisque le spectre de nombreux petits points rouges (jour 88) montre des raies élargies, les astronomes leur ont appliqué l'estimation à une seule époque (jour 90) : la largeur de la raie donne la vitesse du gaz, la luminosité donne sa distance au centre, et l'on en tire la masse du trou noir. Le chiffre obtenu atteint couramment des dizaines de millions de fois la masse du Soleil. Rapporté à la masse stellaire (jour 74) des galaxies qui les abritent, c'est énorme : dans les galaxies proches, le trou noir central ne pèse qu'une part infime des étoiles qui l'entourent ; ici, il en pèserait une fraction considérable."
       },
       {
-        "h": "Plus la source brille, plus le gaz est loin",
-        "body": "En comparant quelques dizaines de quasars mesurés par l'écho, les astronomes ont constaté une régularité : plus le disque d'accrétion a une luminosité (jour 41) élevée, plus le gaz qui produit les raies élargies se trouve loin du centre. La raison est simple : un disque plus puissant chauffe et repousse son environnement plus loin, si bien que la zone où ce gaz peut subsister s'éloigne. On appelle relation rayon-luminosité ce lien entre la puissance de la source et la taille de la région de gaz. Une fois étalonnée (jour 45), elle permet de déduire la distance du gaz de la seule luminosité, sans aucun suivi dans le temps."
+        "h": "Une règle empruntée hors de son domaine",
+        "body": "La relation rayon-luminosité (jour 90) a été étalonnée (jour 45) sur des quasars proches, dont le gaz est éclairé directement par le disque d'accrétion. Or l'hypothèse du cocon (jour 88) suppose précisément un trou noir enfoui dans un gaz très dense. Si ce gaz absorbe (jour 71) une partie de la lumière, la luminosité mesurée ne reflète plus la puissance réelle de la source, et la distance qu'on en déduit perd son fondement. Le raccourci repose sur le pari que les objets lointains ressemblent aux proches ; les petits points rouges sont justement des objets qui ne ressemblent à rien de connu."
       },
       {
-        "h": "Un spectre, une masse",
-        "body": "Le raccourci devient alors possible : un unique spectre suffit. Il donne la luminosité, donc la distance du gaz par la relation, et la largeur de la raie, donc sa vitesse (jour 88). La règle des orbites fait le reste. Cette estimation à une seule époque, c'est-à-dire tirée d'une seule observation, a fourni la masse de centaines de milliers de trous noirs. Elle est moins précise que l'écho : l'incertitude atteint couramment un facteur deux ou trois sur un objet donné. Et elle repose sur un pari — que les quasars lointains obéissent à la même relation que les proches qui ont servi à l'établir."
+        "h": "Une raie élargie pour une autre raison",
+        "body": "Une seconde objection vise la vitesse elle-même. Dans un gaz aussi dense, la lumière subit une diffusion, c'est-à-dire qu'elle est déviée de nombreuses fois par les particules qu'elle rencontre avant de s'échapper. À chaque rebond, sa couleur se décale un peu : la raie s'étale sans que le gaz tourne plus vite. Une partie de la largeur ne mesurerait alors pas la vitesse orbitale, et la masse serait surestimée, selon certaines analyses d'un facteur dix ou davantage. Le débat reste ouvert : des trous noirs démesurés, ou des trous noirs ordinaires mal pesés."
       }
     ],
     "keyTerms": [
       {
-        "term": "Relation rayon-luminosité",
-        "def": "Lien constaté entre la luminosité d'un disque d'accrétion et la distance à laquelle se trouve le gaz qui produit ses raies élargies : plus la source est puissante, plus ce gaz est loin."
-      },
-      {
-        "term": "Estimation à une seule époque",
-        "def": "Mesure de la masse d'un trou noir tirée d'un seul spectre, en combinant la largeur d'une raie et la relation rayon-luminosité, sans suivre l'objet dans le temps."
+        "term": "Diffusion (de la lumière)",
+        "def": "Déviation répétée de la lumière par les particules d'un gaz, qui peut, dans un milieu très dense, élargir une raie spectrale sans que le gaz se déplace plus vite."
       }
     ],
-    "recap": "Parce que la distance du gaz suit la luminosité de la source, un seul spectre suffit à estimer la masse d'un trou noir — au prix d'une précision moindre et d'un étalonnage fait sur les quasars proches.",
-    "next": "Demain — ce que donne ce raccourci appliqué aux « petits points rouges » de Webb, et pourquoi le résultat fait débat."
+    "recap": "Appliqué aux petits points rouges, le raccourci d'un seul spectre donne des trous noirs très massifs, mais deux de ses hypothèses — la relation étalonnée sur les quasars proches et la lecture de la largeur comme une vitesse — sont précisément celles que le cocon de gaz dense met en doute.",
+    "next": "Demain — comment on tente de trancher : chercher, dans ces objets, une mesure de masse qui ne dépende pas de la largeur des raies."
   }
 }
