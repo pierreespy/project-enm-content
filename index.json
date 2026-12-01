@@ -1,8 +1,23 @@
 {
-  "updated": "2026-11-30",
-  "updatedSlot": "midi",
-  "count": 32,
+  "updated": "2026-12-01",
+  "updatedSlot": "matin",
+  "count": 31,
   "editions": [
+    {
+      "date": "2026-12-01",
+      "slot": "matin",
+      "file": "editions/2026-12-01-matin.json",
+      "essentiel": "Financement libyen : la cour d'appel de Paris condamne Nicolas Sarkozy à cinq ans d'emprisonnement pour association de malfaiteurs, mais sans mandat de dépôt",
+      "term": "Rapport en moins prenant",
+      "rubriques": [
+        "Heures creuses : la seconde phase de la réforme issue du TURPE 7 démarre ce 1er décembre et concerne 9,3 millions de foyers jusqu'à fin octobre 2027",
+        "Retenue sur salaire plus lourde pour une gréviste que pour une salariée malade : le syndicat peut demander réparation de l'atteinte à l'intérêt collectif devant le conseil de prud'hommes (Cass. soc., 25 nov. 2026, n° 24-20.975, publié)",
+        "« La “règle d'or” ou l'art du recyclage normatif » : l'édito de Dalloz actualité sur le projet de Congrès à Versailles",
+        "1er décembre 1955 : à Montgomery, Rosa Parks refuse de céder sa place à un passager blanc et est arrêtée pour violation de l'ordonnance municipale de ségrégation",
+        "Partage judiciaire : à un mois de l'entrée en vigueur du décret n° 2026-964 du 18 octobre 2026, ce qui change pour les dossiers en cours au 1er janvier 2027",
+        "Gaz : le prix repère de la CRE augmente de 5,8 % ce 1er décembre et atteint 206,26 € TTC le MWh, quatrième hausse consécutive"
+      ]
+    },
     {
       "date": "2026-11-30",
       "slot": "midi",
@@ -451,36 +466,6 @@
         "16 novembre 1945 : l'acte constitutif de l'Unesco est adopté à Londres",
         "Apport d'affaires entre avocats : l'avant-projet du CNB ouvrirait une exception étroite, mais l'interdiction demeure pour l'heure",
         "SpaceX rattrape pour la première fois l'étage supérieur de Starship avec les bras de sa tour de lancement"
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "slot": "midi",
-      "file": "editions/2026-11-15-midi.json",
-      "essentiel": "Prisons InSERRE : un décret du 14 novembre 2026 crée les établissements pénitentiaires centrés sur la réinsertion par le travail",
-      "term": "Exception de recours parallèle",
-      "rubriques": [
-        "Mortiers d'artifice : un décret du 14 novembre 2026 en suspend la vente et l'utilisation jusqu'au 27 novembre",
-        "CE, 13 nov. 2026 : trois parcs éoliens définitivement annulés, dont le Mont des Quatre Faux, et un sursis à statuer strictement encadré",
-        "Politique de l'amiable : en validant la circulaire de politique civile, le Conseil d'État refuse d'y voir une atteinte à l'indépendance des juges",
-        "15 novembre 1630 : Johannes Kepler meurt à Ratisbonne, venu réclamer à la Diète des arriérés de traitement",
-        "Défendeur assigné à personne qui ne comparaît pas : depuis le 1er octobre 2026, le jugement peut ne pas être motivé",
-        "Emmanuel Macron au Cambodge : première visite d'État d'un président français depuis le général de Gaulle en 1966"
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "slot": "matin",
-      "file": "editions/2026-11-15-matin.json",
-      "essentiel": "Médecine esthétique : le décret du 12 novembre 2026 cantonne l'activité à visée esthétique des médecins à 30 % de leur temps de travail",
-      "term": "Théorie de la connaissance acquise",
-      "rubriques": [
-        "Anguille européenne : le moratoire national sur la pêche de loisir de l'anguille jaune en eau douce entre en vigueur ce 15 novembre",
-        "Cass. soc., 10 nov. 2026 : la communication des bulletins de paie des collègues doit être indispensable au droit à la preuve du salarié",
-        "Rescrit fiscal et revirement de l'administration : la garantie survit pour les impositions dont le fait générateur précède le changement de position",
-        "15 novembre 1920 : la première Assemblée de la Société des Nations s'ouvre à Genève",
-        "Durées maximales de travail dépassées : quand la demande d'indemnisation relève du pôle social et non du conseil de prud'hommes",
-        "COP31 à Antalya : à l'entame de la seconde semaine, l'Afrique réclame des financements climatiques à la hauteur de l'urgence"
       ]
     }
   ]

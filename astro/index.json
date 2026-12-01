@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "count": 91,
+  "updated": "2026-12-01",
+  "count": 92,
   "lessons": [
     {
       "n": 1,
@@ -787,6 +787,14 @@
       "title": "Les petits points rouges sur la balance",
       "terms": [
         "Diffusion (de la lumière)"
+      ]
+    },
+    {
+      "n": 92,
+      "file": "astro/lessons/092-peser-sans-la-largeur-des-raies.json",
+      "title": "Peser sans la largeur des raies",
+      "terms": [
+        "Masse dynamique"
       ]
     }
   ]

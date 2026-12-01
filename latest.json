@@ -1,121 +1,121 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Apologie du terrorisme : l'eurodéputée LFI Rima Hassan condamnée à six mois d'emprisonnement avec sursis, le tribunal écartant la peine d'inéligibilité",
-    "dek": "Le tribunal correctionnel de Paris l'a reconnue coupable d'apologie publique d'un acte de terrorisme commise au moyen d'un service de communication en ligne, pour avoir relayé sur X — message depuis supprimé — une citation de Kozo Okamoto, auteur de l'attentat de l'aéroport de Lod en 1972 ; le parquet avait requis dix mois avec sursis et deux ans d'inéligibilité. Les juges ont écarté cette peine complémentaire, en principe obligatoire, en relevant que les propos ne relevaient pas de son activité de parlementaire européenne ; la défense se dit « consternée » par la déclaration de culpabilité.",
-    "source": "Tribunal correctionnel de Paris · franceinfo, 30 nov. 2026",
-    "url": "https://www.franceinfo.fr/faits-divers/l-eurodeputee-de-la-france-insoumise-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-sans-peine-d-ineligibilite_8306607.html"
+    "title": "Financement libyen : la cour d'appel de Paris condamne Nicolas Sarkozy à cinq ans d'emprisonnement pour association de malfaiteurs, mais sans mandat de dépôt",
+    "dek": "Comme en première instance, la cour ne retient que l'association de malfaiteurs et relaxe l'ancien président de la corruption, du recel de détournement de fonds publics et du financement illégal de campagne ; elle confirme l'amende de 100 000 € et cinq ans d'inéligibilité. Claude Guéant écope de cinq ans, Brice Hortefeux de deux ans aménageables, et Éric Woerth, relaxé en 2025, de six mois avec sursis. Faute de mandat de dépôt, Nicolas Sarkozy reste libre : il a annoncé un pourvoi en cassation.",
+    "source": "CA Paris, 30 nov. 2026 · franceinfo",
+    "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-claude-gueant-brice-hortefeux-eric-woerth-decouvrez-toutes-les-condamnations-en-appel-dans-l-affaire-des-soupcons-de-financement-libyen_8306877.html"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Épargne réglementée : un arrêté du 13 novembre 2026, publié au Journal officiel du 29 novembre, retouche le dispositif de contrôle de la multi-détention à compter du 1er décembre",
-      "summary": "Le texte modifie l'arrêté du 2 juin 2026 relatif au contrôle de la détention de produits d'épargne réglementée de même catégorie, qui organise les vérifications que les établissements de crédit doivent mener avant l'extension, en juillet 2027, du contrôle automatique « anti-doublons » du Livret A au LEP, au LDDS et aux autres livrets réglementés.",
-      "source": "JORF n° 0279 du 29 nov. 2026 · Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160117",
+      "title": "Heures creuses : la seconde phase de la réforme issue du TURPE 7 démarre ce 1er décembre et concerne 9,3 millions de foyers jusqu'à fin octobre 2027",
+      "summary": "En application de la délibération de la CRE n° 2025-78 du 13 mars 2025, Enedis déplace à distance, via le compteur Linky, les plages d'heures creuses situées entre 7 h et 11 h ou entre 17 h et 23 h vers la nuit et le milieu de journée, le volume de huit heures par jour et le prix du kWh restant inchangés ; chaque client est prévenu un mois avant la date propre à son logement.",
+      "source": "CRE, délib. n° 2025-78 · Selectra, 1er déc. 2026",
+      "url": "https://selectra.info/energie/actualites/marche/heures-creuses-1er-decembre-sans-message",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Gérant de SARL et contrefaçon de marque : le délit intentionnel de contrefaçon constitue nécessairement une faute séparable des fonctions engageant sa responsabilité personnelle (Cass. com., 7 oct. 2026)",
-      "summary": "La chambre commerciale casse l'arrêt qui avait refusé de condamner le dirigeant sur ses biens propres : dès lors que les actes de contrefaçon caractérisent une infraction pénale intentionnelle, ils sont séparables des fonctions sociales, tout comme le refus délibéré d'exécuter une décision ordonnant la production de pièces, faute intentionnelle d'une particulière gravité.",
-      "source": "Open Lefebvre Dalloz, 30 nov. 2026",
-      "url": "https://open.lefebvre-dalloz.fr/actualites/droit-affaires/delit-intentionnel-contrefacon-constitue-forcement-faute-separable-fonctions-gerant_f1b917782-5d10-41d5-87f6-724f07ef04e8",
+      "title": "Retenue sur salaire plus lourde pour une gréviste que pour une salariée malade : le syndicat peut demander réparation de l'atteinte à l'intérêt collectif devant le conseil de prud'hommes (Cass. soc., 25 nov. 2026, n° 24-20.975, publié)",
+      "summary": "La chambre sociale rejette le pourvoi de l'employeur : dès lors que les juges du fond ont constaté que, pour une même période d'absence, la retenue appliquée à la gréviste excédait celle qui aurait frappé une salariée absente pour maladie, la mesure discriminatoire porte atteinte à l'intérêt collectif de la profession, et le syndicat peut intervenir dans l'instance prud'homale engagée par la salariée.",
+      "source": "Cass. soc., 25 nov. 2026, n° 24-20.975 · Kohen Avocats",
+      "url": "https://kohenavocats.com/retenue-salaire-greve-syndicat-prudhommes/",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Affaire Rouillan : large définition de l'apologie du terrorisme et proportionnalité de la sanction » : le blog Landot revient sur le dialogue entre la CEDH et la chambre criminelle",
-      "summary": "Utile pour lire le jugement Hassan, l'étude montre comment, après la condamnation de la France par Strasbourg pour une peine d'emprisonnement jugée disproportionnée, le juge pénal conserve une définition extensive du délit de l'article 421-2-5 du code pénal mais doit désormais motiver strictement la sévérité de la sanction au regard de la liberté d'expression.",
-      "source": "Blog Landot & associés, 2026",
-      "url": "https://blog.landot-avocats.net/2026/02/15/affaire-rouillan-large-definition-de-lapologie-du-terrorisme-et-proportionnalite-de-la-sanction-video-article-et-dessin/amp/",
+      "title": "« La “règle d'or” ou l'art du recyclage normatif » : l'édito de Dalloz actualité sur le projet de Congrès à Versailles",
+      "summary": "Alors qu'Emmanuel Macron envisage de réunir le Parlement en Congrès dès janvier pour inscrire dans la Constitution une règle d'équilibre des finances publiques, l'éditorialiste s'interroge sur un procédé qui reprend le projet de loi constitutionnelle de 2011 — adopté en termes identiques par les deux assemblées mais jamais soumis au Congrès faute de majorité des trois cinquièmes — et sur la portée réelle d'une norme que les lois de programmation n'ont jamais su rendre contraignante.",
+      "source": "Dalloz actualité, édito, 30 nov. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/l-edito-de-semaine-regle-d-or-ou-l-art-du-recyclage-normatif",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "30 novembre 1900 : Oscar Wilde meurt à Paris, cinq ans après sa condamnation à deux ans de travaux forcés pour « grave indécence »",
-      "summary": "Condamné en 1895 sur le fondement de l'amendement Labouchere de 1885, qui réprimait les relations homosexuelles entre hommes, l'écrivain sort brisé de la prison de Reading et s'éteint ruiné dans un hôtel de la rue des Beaux-Arts ; il sera gracié à titre posthume en 2017 par la loi dite « Alan Turing ».",
-      "source": "Wikipédia · Oscar Wilde",
-      "url": "https://fr.wikipedia.org/wiki/Oscar_Wilde",
+      "title": "1er décembre 1955 : à Montgomery, Rosa Parks refuse de céder sa place à un passager blanc et est arrêtée pour violation de l'ordonnance municipale de ségrégation",
+      "summary": "Condamnée le 5 décembre à 10 dollars d'amende et 4 dollars de frais, la couturière déclenche un boycott des bus de 381 jours ; c'est pourtant une autre procédure, Browder v. Gayle, qui fait tomber la ségrégation dans les transports de la ville, la Cour suprême confirmant le 13 novembre 1956 son inconstitutionnalité au regard du XIVe amendement.",
+      "source": "National Archives (États-Unis)",
+      "url": "https://www.archives.gov/education/lessons/rosa-parks",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Financement libyen : si la cour d'appel condamne Nicolas Sarkozy cet après-midi, un pourvoi en cassation suspendra-t-il la peine ?",
-      "summary": "Par principe, le délai et l'exercice du pourvoi suspendent l'exécution de l'arrêt pénal (art. 569 CPP), hors condamnations civiles ; mais un mandat de dépôt décerné par la cour d'appel continue de produire ses effets nonobstant le pourvoi, si bien que tout dépendra des modalités de la peine qu'elle prononcera — le parquet général ayant requis sept ans d'emprisonnement.",
-      "source": "franceinfo, 30 nov. 2026",
-      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html",
+      "title": "Partage judiciaire : à un mois de l'entrée en vigueur du décret n° 2026-964 du 18 octobre 2026, ce qui change pour les dossiers en cours au 1er janvier 2027",
+      "summary": "Le délai imparti au notaire commis est porté à dix-huit mois au plus à compter de la notification de sa désignation, prorogeable par périodes de six mois pour motif légitime, et la représentation par avocat devient expressément obligatoire, y compris devant le notaire ; le texte s'applique aux instances en cours dans lesquelles le juge commis et le notaire n'ont pas encore été désignés.",
+      "source": "Village de la Justice · décret n° 2026-964 du 18 oct. 2026",
+      "url": "https://www.village-justice.com/articles/reforme-partage-judiciaire-qui-change-1er-janvier-2027,60332.html",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Espagne : le Parti populaire d'Alberto Núñez Feijóo remporte les législatives anticipées et atteint la majorité absolue avec Vox",
-      "summary": "Avec environ 132 sièges pour le PP et 52 pour Vox, la droite et l'extrême droite dépassent largement le seuil de 176 députés au Congrès, au terme d'un scrutin marqué par une participation record de plus de 78 %, qui met fin à huit ans de gouvernement socialiste.",
-      "source": "France 24, 30 nov. 2026",
-      "url": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal",
+      "title": "Gaz : le prix repère de la CRE augmente de 5,8 % ce 1er décembre et atteint 206,26 € TTC le MWh, quatrième hausse consécutive",
+      "summary": "Tirée par la remontée des cours de gros en octobre, la hausse ne porte que sur la part approvisionnement et ne concerne que les contrats indexés sur ce prix repère, les offres à prix fixe étant épargnées ; pour un ménage qui se chauffe au gaz, le kWh progresse d'environ 7 %.",
+      "source": "CRE · Connaissance des énergies (AFP)",
+      "url": "https://www.connaissancedesenergies.org/afp/france-le-prix-de-reference-du-gaz-augmentera-de-58-en-decembre-regulateur-261109",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Coaction indirecte",
-    "subtitle": "Droit international pénal · Art. 25, § 3, a) du Statut de Rome",
-    "defShort": "Mode de responsabilité propre au droit de la Cour pénale internationale, par lequel est tenu pour auteur principal — et non pour complice — celui qui, de concert avec d'autres, commet le crime « par l'intermédiaire » de personnes qu'il contrôle, typiquement à travers un appareil de pouvoir hiérarchisé. C'est le chef d'imputation retenu contre Rodrigo Duterte, dont le procès s'est ouvert ce lundi à La Haye.",
+    "term": "Rapport en moins prenant",
+    "subtitle": "Droit des successions · Art. 843, 858 et 860 du Code civil",
+    "defShort": "Modalité de principe du rapport des libéralités : l'héritier gratifié de son vivant par le défunt ne restitue pas le bien donné à la masse, mais prend moins dans le partage, à concurrence de la valeur de ce bien appréciée au jour du partage.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "L'article 25, § 3, a) du Statut de Rome vise celui qui commet un crime « individuellement, conjointement avec une autre personne ou par l'intermédiaire d'une autre personne ». La Cour a combiné les deux dernières hypothèses pour forger la coaction indirecte : plusieurs dirigeants se répartissent le contrôle d'un plan commun, et chacun le met en œuvre au moyen de l'organisation qu'il commande. Les exécutants peuvent être eux-mêmes pleinement responsables ; le dirigeant n'en est pas moins auteur, et non simple instigateur."
+        "body": "Toute donation faite à un héritier ab intestat est présumée consentie en avancement de part successorale : elle doit être « rapportée » à la succession pour rétablir l'égalité entre cohéritiers, sauf clause expresse de dispense (art. 843). Depuis la loi du 3 juillet 1971, confirmée en 2006, ce rapport se fait en principe « en moins prenant » (art. 858) : le bien reste la propriété du donataire, qui en doit seulement la valeur, imputée sur sa part. Le rapport en nature — restitution du bien lui-même — devient l'exception, réservée au cas où l'acte de donation l'impose ou à celui où le donataire le choisit, à condition que le bien soit libre de toute charge (art. 859)."
       },
       {
-        "h": "Fondement doctrinal",
-        "body": "La notion repose sur la théorie du « contrôle sur le crime » (Tatherrschaft) et, plus précisément, sur la « domination par un appareil organisé de pouvoir » (Organisationsherrschaft) élaborée par Claus Roxin à partir du procès Eichmann. Est auteur celui qui décide si et comment l'infraction sera commise. L'appareil doit être hiérarchique et suffisamment vaste pour que les exécutants soient interchangeables : si l'un refuse, un autre exécute, de sorte que l'ordre est obéi de façon quasi automatique."
+        "h": "Mécanisme",
+        "body": "Soit deux enfants et une succession de 300 ; l'aîné a reçu un appartement qui vaut 100 au jour du partage. On ajoute fictivement cette valeur aux biens existants : la masse partageable est de 400, la part de chacun de 200. L'aîné, réputé avoir déjà reçu 100, ne prélève plus que 100 sur les biens existants ; le cadet en prend 200. Le rapport est ainsi une dette de valeur, non une restitution : il ne remet pas en cause la propriété du donataire ni les droits qu'il a consentis aux tiers sur le bien."
       },
       {
-        "h": "Jurisprudence de la CPI",
-        "body": "Consacrée par la décision de confirmation des charges dans l'affaire Katanga et Ngudjolo (30 sept. 2008), après la théorie du contrôle conjoint posée dans Lubanga, la notion s'est révélée fragile à l'épreuve du procès : Ngudjolo a été acquitté (2012) et Katanga n'a été condamné (2014) qu'après requalification en contribution à un crime commis par un groupe agissant de concert (art. 25, § 3, d), selon la norme 55 du Règlement de la Cour. La critique doctrinale lui reproche d'importer une construction nationale allemande dans un texte qui ne la nomme pas."
+        "h": "La valeur rapportable",
+        "body": "Le rapport est dû de la valeur du bien « à l'époque du partage, d'après son état à l'époque de la donation » (art. 860) : la plus-value due à la conjoncture profite donc à la masse, mais celle que le donataire a créée par ses travaux lui reste acquise. Si le bien a été vendu, on retient la valeur qu'il avait au jour de l'aliénation et, en cas de remploi, celle du nouveau bien ; une donation de somme d'argent se rapporte à la valeur du bien acquis avec ces fonds (art. 860-1). L'acte de donation peut stipuler une valeur différente, notamment figée au jour de la donation (art. 860, al. 3)."
       },
       {
         "h": "Portée",
-        "body": "L'enjeu est de qualifier exactement le rôle du dirigeant qui n'a jamais tenu l'arme : la coaction indirecte en fait l'auteur principal du crime, ce qui pèse sur la peine et sur le récit judiciaire. Le droit pénal français ignore cette catégorie : il ne connaît que l'auteur et le complice (art. 121-4 et 121-7 C. pén.), le donneur d'ordres étant en principe complice par provocation ou instructions. La différence importe pour les juridictions françaises exerçant une compétence universelle, qui doivent retranscrire ces modes de participation dans les catégories internes."
+        "body": "Le rapport ne doit pas être confondu avec la réduction (art. 920 et s.) : le premier sert l'égalité entre cohéritiers et n'est dû qu'à eux — jamais aux légataires ni aux créanciers de la succession (art. 857) ; la seconde protège la réserve héréditaire et peut atteindre tout gratifié, héritier ou non, y compris par une donation hors part successorale. L'un et l'autre se règlent désormais le plus souvent en valeur, la réduction se résolvant en une indemnité (art. 924). En pratique, c'est l'évaluation au jour du partage qui fait du rapport la principale source de contentieux des partages judiciaires."
       }
     ],
-    "seeAlso": "Voir aussi — responsabilité du supérieur hiérarchique (art. 28 Statut de Rome) · entreprise criminelle commune (TPIY) · complicité par instructions (art. 121-7, al. 2 C. pén.) · auteur intellectuel · norme 55 du Règlement de la CPI (requalification)"
+    "seeAlso": "Voir aussi — dispense de rapport (art. 843 C. civ.) · donation hors part successorale · indemnité de réduction (art. 924) · avantage indirect · donation-partage (art. 1075 et s.)"
   },
-  "date": "2026-11-30",
-  "dateShort": "30 nov.",
-  "slot": "midi",
+  "date": "2026-12-01",
+  "dateShort": "1 déc.",
+  "slot": "matin",
   "astro": {
-    "n": 91,
-    "title": "Les petits points rouges sur la balance",
-    "subtitle": "Ce que donne le raccourci d'un seul spectre appliqué aux objets de Webb, et pourquoi le chiffre obtenu est contesté",
+    "n": 92,
+    "title": "Peser sans la largeur des raies",
+    "subtitle": "Comment on cherche, pour les petits points rouges, une masse qui ne dépende pas du raccourci contesté",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Un résultat déroutant",
-        "body": "Puisque le spectre de nombreux petits points rouges (jour 88) montre des raies élargies, les astronomes leur ont appliqué l'estimation à une seule époque (jour 90) : la largeur de la raie donne la vitesse du gaz, la luminosité donne sa distance au centre, et l'on en tire la masse du trou noir. Le chiffre obtenu atteint couramment des dizaines de millions de fois la masse du Soleil. Rapporté à la masse stellaire (jour 74) des galaxies qui les abritent, c'est énorme : dans les galaxies proches, le trou noir central ne pèse qu'une part infime des étoiles qui l'entourent ; ici, il en pèserait une fraction considérable."
+        "h": "Un plafond plutôt qu'un chiffre",
+        "body": "Le raccourci d'un seul spectre (jour 90) étant contesté, les astronomes cherchent une méthode indépendante (jour 64). La plus simple ne vise pas le trou noir, mais tout ce qui l'entoure. Plus loin du centre, du gaz appartenant à la galaxie hôte tourne lui aussi ; sa vitesse, lue dans des raies étroites que le cocon dense ne déforme pas, donne par la règle des orbites (jour 51) la masse totale contenue à l'intérieur de son orbite. C'est la masse dynamique. Elle ne dit pas combien pèse le trou noir, mais fixe un plafond : il ne peut pas peser plus que l'ensemble. Pour plusieurs petits points rouges, ce plafond est déjà serré."
       },
       {
-        "h": "Une règle empruntée hors de son domaine",
-        "body": "La relation rayon-luminosité (jour 90) a été étalonnée (jour 45) sur des quasars proches, dont le gaz est éclairé directement par le disque d'accrétion. Or l'hypothèse du cocon (jour 88) suppose précisément un trou noir enfoui dans un gaz très dense. Si ce gaz absorbe (jour 71) une partie de la lumière, la luminosité mesurée ne reflète plus la puissance réelle de la source, et la distance qu'on en déduit perd son fondement. Le raccourci repose sur le pari que les objets lointains ressemblent aux proches ; les petits points rouges sont justement des objets qui ne ressemblent à rien de connu."
+        "h": "Un point rouge grossi par une lentille",
+        "body": "Mieux vaudrait suivre le gaz à plusieurs distances du centre. D'ordinaire, un petit point rouge est trop petit pour cela. Mais l'un d'eux se trouve derrière un amas de galaxies (jour 54) qui agit comme une lentille gravitationnelle (jour 69) : son image est agrandie, et l'on distingue la vitesse du gaz en différents points. Elle décroît avec la distance, comme celle des planètes autour du Soleil, ce qui est la signature d'une masse concentrée au centre. Le chiffre obtenu, de l'ordre de quelques dizaines de millions de fois la masse du Soleil, est voisin de celui que donnait le raccourci."
       },
       {
-        "h": "Une raie élargie pour une autre raison",
-        "body": "Une seconde objection vise la vitesse elle-même. Dans un gaz aussi dense, la lumière subit une diffusion, c'est-à-dire qu'elle est déviée de nombreuses fois par les particules qu'elle rencontre avant de s'échapper. À chaque rebond, sa couleur se décale un peu : la raie s'étale sans que le gaz tourne plus vite. Une partie de la largeur ne mesurerait alors pas la vitesse orbitale, et la masse serait surestimée, selon certaines analyses d'un facteur dix ou davantage. Le débat reste ouvert : des trous noirs démesurés, ou des trous noirs ordinaires mal pesés."
+        "h": "Ce que cela tranche, et ce que cela ne tranche pas",
+        "body": "Pour cet objet au moins, la largeur des raies ne trompait donc pas grossièrement, et le trou noir paraît bien peser une part considérable de sa galaxie. Mais un objet n'est pas une population : comme pour la sirène standard (jour 63), un cas favorable réduit le doute sans l'éteindre. Les lentilles de cette qualité sont rares, et le débat portera désormais sur la question de savoir si ce cas est représentatif."
       }
     ],
     "keyTerms": [
       {
-        "term": "Diffusion (de la lumière)",
-        "def": "Déviation répétée de la lumière par les particules d'un gaz, qui peut, dans un milieu très dense, élargir une raie spectrale sans que le gaz se déplace plus vite."
+        "term": "Masse dynamique",
+        "def": "Masse totale contenue dans une région, déduite de la vitesse de ce qui y orbite ; elle fixe un plafond à la masse de chacun de ses composants, trou noir compris."
       }
     ],
-    "recap": "Appliqué aux petits points rouges, le raccourci d'un seul spectre donne des trous noirs très massifs, mais deux de ses hypothèses — la relation étalonnée sur les quasars proches et la lecture de la largeur comme une vitesse — sont précisément celles que le cocon de gaz dense met en doute.",
-    "next": "Demain — comment on tente de trancher : chercher, dans ces objets, une mesure de masse qui ne dépende pas de la largeur des raies."
+    "recap": "Faute de pouvoir se fier à la largeur des raies, on pèse le trou noir par le mouvement du gaz plus éloigné : la masse dynamique fixe un plafond, et un petit point rouge grossi par une lentille a confirmé, pour lui seul, l'ordre de grandeur du raccourci.",
+    "next": "Demain — une autre énigme des petits points rouges : pourquoi on n'en voit presque plus dans l'univers récent."
   }
 }

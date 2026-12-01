@@ -1,0 +1,28 @@
+{
+  "n": 92,
+  "title": "Peser sans la largeur des raies",
+  "subtitle": "Comment on cherche, pour les petits points rouges, une masse qui ne dépende pas du raccourci contesté",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Un plafond plutôt qu'un chiffre",
+      "body": "Le raccourci d'un seul spectre (jour 90) étant contesté, les astronomes cherchent une méthode indépendante (jour 64). La plus simple ne vise pas le trou noir, mais tout ce qui l'entoure. Plus loin du centre, du gaz appartenant à la galaxie hôte tourne lui aussi ; sa vitesse, lue dans des raies étroites que le cocon dense ne déforme pas, donne par la règle des orbites (jour 51) la masse totale contenue à l'intérieur de son orbite. C'est la masse dynamique. Elle ne dit pas combien pèse le trou noir, mais fixe un plafond : il ne peut pas peser plus que l'ensemble. Pour plusieurs petits points rouges, ce plafond est déjà serré."
+    },
+    {
+      "h": "Un point rouge grossi par une lentille",
+      "body": "Mieux vaudrait suivre le gaz à plusieurs distances du centre. D'ordinaire, un petit point rouge est trop petit pour cela. Mais l'un d'eux se trouve derrière un amas de galaxies (jour 54) qui agit comme une lentille gravitationnelle (jour 69) : son image est agrandie, et l'on distingue la vitesse du gaz en différents points. Elle décroît avec la distance, comme celle des planètes autour du Soleil, ce qui est la signature d'une masse concentrée au centre. Le chiffre obtenu, de l'ordre de quelques dizaines de millions de fois la masse du Soleil, est voisin de celui que donnait le raccourci."
+    },
+    {
+      "h": "Ce que cela tranche, et ce que cela ne tranche pas",
+      "body": "Pour cet objet au moins, la largeur des raies ne trompait donc pas grossièrement, et le trou noir paraît bien peser une part considérable de sa galaxie. Mais un objet n'est pas une population : comme pour la sirène standard (jour 63), un cas favorable réduit le doute sans l'éteindre. Les lentilles de cette qualité sont rares, et le débat portera désormais sur la question de savoir si ce cas est représentatif."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Masse dynamique",
+      "def": "Masse totale contenue dans une région, déduite de la vitesse de ce qui y orbite ; elle fixe un plafond à la masse de chacun de ses composants, trou noir compris."
+    }
+  ],
+  "recap": "Faute de pouvoir se fier à la largeur des raies, on pèse le trou noir par le mouvement du gaz plus éloigné : la masse dynamique fixe un plafond, et un petit point rouge grossi par une lentille a confirmé, pour lui seul, l'ordre de grandeur du raccourci.",
+  "next": "Demain — une autre énigme des petits points rouges : pourquoi on n'en voit presque plus dans l'univers récent."
+}
