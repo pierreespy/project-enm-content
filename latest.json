@@ -1,95 +1,95 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Financement libyen : la cour d'appel de Paris condamne Nicolas Sarkozy à cinq ans d'emprisonnement pour association de malfaiteurs, mais sans mandat de dépôt",
-    "dek": "Comme en première instance, la cour ne retient que l'association de malfaiteurs et relaxe l'ancien président de la corruption, du recel de détournement de fonds publics et du financement illégal de campagne ; elle confirme l'amende de 100 000 € et cinq ans d'inéligibilité. Claude Guéant écope de cinq ans, Brice Hortefeux de deux ans aménageables, et Éric Woerth, relaxé en 2025, de six mois avec sursis. Faute de mandat de dépôt, Nicolas Sarkozy reste libre : il a annoncé un pourvoi en cassation.",
-    "source": "CA Paris, 30 nov. 2026 · franceinfo",
-    "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-claude-gueant-brice-hortefeux-eric-woerth-decouvrez-toutes-les-condamnations-en-appel-dans-l-affaire-des-soupcons-de-financement-libyen_8306877.html"
+    "title": "Influenceur masculiniste « Paffman » : le tribunal correctionnel de Lille juge ce mardi l'auteur d'un live TikTok évoquant une tuerie de masse, poursuivi pour apologie de viol et d'assassinat",
+    "dek": "Interpellé l'été dernier après une vidéo dans laquelle il disait vouloir provoquer une tuerie de masse, l'influenceur, qui a reconnu les faits en invoquant la recherche du « buzz », comparaît sous contrôle judiciaire ; le parquet de Lille lui avait interdit l'usage de ses comptes TikTok et YouTube pendant six mois. Il encourt cinq ans d'emprisonnement et 45 000 € d'amende et reste présumé innocent.",
+    "source": "Tribunal correctionnel de Lille, 1er déc. 2026 · franceinfo",
+    "url": "https://www.franceinfo.fr/societe/justice/l-influenceur-masculiniste-paffman-sera-juge-en-decembre-pour-apologie-de-viol-et-d-assassinat_8093129.html"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Heures creuses : la seconde phase de la réforme issue du TURPE 7 démarre ce 1er décembre et concerne 9,3 millions de foyers jusqu'à fin octobre 2027",
-      "summary": "En application de la délibération de la CRE n° 2025-78 du 13 mars 2025, Enedis déplace à distance, via le compteur Linky, les plages d'heures creuses situées entre 7 h et 11 h ou entre 17 h et 23 h vers la nuit et le milieu de journée, le volume de huit heures par jour et le prix du kWh restant inchangés ; chaque client est prévenu un mois avant la date propre à son logement.",
-      "source": "CRE, délib. n° 2025-78 · Selectra, 1er déc. 2026",
-      "url": "https://selectra.info/energie/actualites/marche/heures-creuses-1er-decembre-sans-message",
+      "title": "« Territoires zéro chômeur de longue durée » : la loi n° 2026-1104 du 30 novembre 2026 met fin à l'expérimentation et inscrit le dispositif dans le code du travail",
+      "summary": "Publiée au Journal officiel de ce 1er décembre, la loi pérennise les entreprises à but d'emploi et les comités locaux qui embauchent en CDI des chômeurs de longue durée, et organise l'extension progressive du dispositif à de nouveaux territoires.",
+      "source": "Loi n° 2026-1104 du 30 nov. 2026 · Landot & associés, 1er déc. 2026",
+      "url": "https://blog.landot-avocats.net/2026/12/01/territoires-zero-chomeur-lexperimentation-entre-au-code-du-travail/",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Retenue sur salaire plus lourde pour une gréviste que pour une salariée malade : le syndicat peut demander réparation de l'atteinte à l'intérêt collectif devant le conseil de prud'hommes (Cass. soc., 25 nov. 2026, n° 24-20.975, publié)",
-      "summary": "La chambre sociale rejette le pourvoi de l'employeur : dès lors que les juges du fond ont constaté que, pour une même période d'absence, la retenue appliquée à la gréviste excédait celle qui aurait frappé une salariée absente pour maladie, la mesure discriminatoire porte atteinte à l'intérêt collectif de la profession, et le syndicat peut intervenir dans l'instance prud'homale engagée par la salariée.",
-      "source": "Cass. soc., 25 nov. 2026, n° 24-20.975 · Kohen Avocats",
-      "url": "https://kohenavocats.com/retenue-salaire-greve-syndicat-prudhommes/",
+      "title": "Preuve d'une discrimination syndicale : le juge qui ordonne la communication des données des salariés de comparaison doit justifier, donnée par donnée, leur caractère indispensable (Cass. soc., 10 nov. 2026, n° 25-14.493, B)",
+      "summary": "Au visa des articles 5 et 6 du RGPD, la chambre sociale casse l'arrêt qui avait ordonné, sans s'en expliquer, la production des noms, sexe, année de naissance, temps partiels et restrictions médicales des collègues, et rappelle que le juge doit d'office enjoindre aux parties de n'utiliser ces données qu'aux seules fins de l'action en discrimination.",
+      "source": "Cass. soc., 10 nov. 2026, n° 25-14.493",
+      "url": "https://kohenavocats.com/jurisprudence/cour-de-cassation/2026-11-10-25-14-493/",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« La “règle d'or” ou l'art du recyclage normatif » : l'édito de Dalloz actualité sur le projet de Congrès à Versailles",
-      "summary": "Alors qu'Emmanuel Macron envisage de réunir le Parlement en Congrès dès janvier pour inscrire dans la Constitution une règle d'équilibre des finances publiques, l'éditorialiste s'interroge sur un procédé qui reprend le projet de loi constitutionnelle de 2011 — adopté en termes identiques par les deux assemblées mais jamais soumis au Congrès faute de majorité des trois cinquièmes — et sur la portée réelle d'une norme que les lois de programmation n'ont jamais su rendre contraignante.",
-      "source": "Dalloz actualité, édito, 30 nov. 2026",
-      "url": "https://www.dalloz-actualite.fr/flash/l-edito-de-semaine-regle-d-or-ou-l-art-du-recyclage-normatif",
+      "title": "« Droit public et arbitrage : le droit est enfin (presque entièrement) clair » : le cabinet Landot fait le point sur le recours à l'arbitrage par les personnes publiques",
+      "summary": "L'étude rappelle le principe d'interdiction de compromettre qui pèse sur les personnes morales de droit public, recense les dérogations législatives qui l'ont progressivement assoupli et précise le partage de compétence entre juge administratif et juge judiciaire sur le contrôle des sentences.",
+      "source": "Blog Landot & associés, 1er déc. 2026",
+      "url": "https://blog.landot-avocats.net/2026/12/01/droit-public-et-arbitrage-le-droit-est-enfin-presque-entierement-clair-video-et-article-5/",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "1er décembre 1955 : à Montgomery, Rosa Parks refuse de céder sa place à un passager blanc et est arrêtée pour violation de l'ordonnance municipale de ségrégation",
-      "summary": "Condamnée le 5 décembre à 10 dollars d'amende et 4 dollars de frais, la couturière déclenche un boycott des bus de 381 jours ; c'est pourtant une autre procédure, Browder v. Gayle, qui fait tomber la ségrégation dans les transports de la ville, la Cour suprême confirmant le 13 novembre 1956 son inconstitutionnalité au regard du XIVe amendement.",
-      "source": "National Archives (États-Unis)",
-      "url": "https://www.archives.gov/education/lessons/rosa-parks",
+      "title": "1er décembre 1959 : à Washington, douze États signent le traité sur l'Antarctique, qui gèle les revendications territoriales et réserve le continent à des fins pacifiques",
+      "summary": "Négocié à l'issue de l'Année géophysique internationale, le traité interdit toute activité militaire et les essais nucléaires, consacre la liberté de la recherche scientifique et fige, sans les reconnaître ni les abandonner, les prétentions de souveraineté des États dits possessionnés, dont la France sur la Terre Adélie ; il est entré en vigueur le 23 juin 1961.",
+      "source": "Recueil des traités des Nations unies, vol. 402, n° 5778",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20402/volume-402-i-5778-french.pdf",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Partage judiciaire : à un mois de l'entrée en vigueur du décret n° 2026-964 du 18 octobre 2026, ce qui change pour les dossiers en cours au 1er janvier 2027",
-      "summary": "Le délai imparti au notaire commis est porté à dix-huit mois au plus à compter de la notification de sa désignation, prorogeable par périodes de six mois pour motif légitime, et la représentation par avocat devient expressément obligatoire, y compris devant le notaire ; le texte s'applique aux instances en cours dans lesquelles le juge commis et le notaire n'ont pas encore été désignés.",
-      "source": "Village de la Justice · décret n° 2026-964 du 18 oct. 2026",
-      "url": "https://www.village-justice.com/articles/reforme-partage-judiciaire-qui-change-1er-janvier-2027,60332.html",
+      "title": "Jugement ou ordonnance peu clair : saisir le juge d'une demande en interprétation plutôt que d'exécuter à l'aveugle, même au risque d'être éconduit",
+      "summary": "Le « conseil du jour » du cabinet Landot invite les praticiens à utiliser le recours en interprétation, ouvert lorsque le dispositif d'une décision est obscur ou ambigu, pour sécuriser l'exécution, tout en rappelant que le juge refuse de l'accueillir lorsqu'il tend en réalité à remettre en cause la chose jugée.",
+      "source": "Blog Landot & associés, 1er déc. 2026",
+      "url": "https://blog.landot-avocats.net/2026/12/01/conseil-du-jour-en-cas-dordonnance-ou-de-jugement-peu-clair-utiliser-le-regime-de-saisine-du-juge-en-ce-domaine-meme-quand-on-sait-que-lon-se-fera-rabrouer/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Gaz : le prix repère de la CRE augmente de 5,8 % ce 1er décembre et atteint 206,26 € TTC le MWh, quatrième hausse consécutive",
-      "summary": "Tirée par la remontée des cours de gros en octobre, la hausse ne porte que sur la part approvisionnement et ne concerne que les contrats indexés sur ce prix repère, les offres à prix fixe étant épargnées ; pour un ménage qui se chauffe au gaz, le kWh progresse d'environ 7 %.",
-      "source": "CRE · Connaissance des énergies (AFP)",
-      "url": "https://www.connaissancedesenergies.org/afp/france-le-prix-de-reference-du-gaz-augmentera-de-58-en-decembre-regulateur-261109",
+      "title": "Salaires : grève et manifestations dans plus de 150 villes ce mardi à l'appel notamment de la CGT et de la CFDT, lycéens et étudiants invités à défiler",
+      "summary": "Les syndicats jugent insuffisante la hausse de 1,6 % du Smic intervenue ce jour, dénoncent la lenteur des branches dont les minima restent sous le salaire minimum et réclament, côté fonction publique, le dégel du point d'indice ; la SNCF n'anticipait pas d'impact sur les TGV et Intercités.",
+      "source": "franceinfo, 1er déc. 2026",
+      "url": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Rapport en moins prenant",
-    "subtitle": "Droit des successions · Art. 843, 858 et 860 du Code civil",
-    "defShort": "Modalité de principe du rapport des libéralités : l'héritier gratifié de son vivant par le défunt ne restitue pas le bien donné à la masse, mais prend moins dans le partage, à concurrence de la valeur de ce bien appréciée au jour du partage.",
+    "term": "Exception de recours parallèle",
+    "subtitle": "Contentieux administratif · Fin de non-recevoir opposée au recours pour excès de pouvoir",
+    "defShort": "Fin de non-recevoir qui rend irrecevable le recours pour excès de pouvoir lorsque le requérant dispose d'une autre voie de droit juridictionnelle lui procurant une satisfaction équivalente.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "Toute donation faite à un héritier ab intestat est présumée consentie en avancement de part successorale : elle doit être « rapportée » à la succession pour rétablir l'égalité entre cohéritiers, sauf clause expresse de dispense (art. 843). Depuis la loi du 3 juillet 1971, confirmée en 2006, ce rapport se fait en principe « en moins prenant » (art. 858) : le bien reste la propriété du donataire, qui en doit seulement la valeur, imputée sur sa part. Le rapport en nature — restitution du bien lui-même — devient l'exception, réservée au cas où l'acte de donation l'impose ou à celui où le donataire le choisit, à condition que le bien soit libre de toute charge (art. 859)."
+        "body": "Le recours pour excès de pouvoir est un recours subsidiaire : il n'est pas ouvert lorsque la loi ou la jurisprudence offrent au requérant un autre recours, devant le juge administratif ou judiciaire, qui lui permet d'obtenir le même résultat. Le juge oppose alors l'« exception de recours parallèle » et rejette la requête comme irrecevable, sans examiner la légalité de l'acte. Elle n'est pas une fin de non-recevoir à soulever par la défense seulement : étant d'ordre public, le juge la relève d'office."
       },
       {
-        "h": "Mécanisme",
-        "body": "Soit deux enfants et une succession de 300 ; l'aîné a reçu un appartement qui vaut 100 au jour du partage. On ajoute fictivement cette valeur aux biens existants : la masse partageable est de 400, la part de chacun de 200. L'aîné, réputé avoir déjà reçu 100, ne prélève plus que 100 sur les biens existants ; le cadet en prend 200. Le rapport est ainsi une dette de valeur, non une restitution : il ne remet pas en cause la propriété du donataire ni les droits qu'il a consentis aux tiers sur le bien."
+        "h": "Fondement",
+        "body": "D'origine purement prétorienne, elle découle de la nature même de l'excès de pouvoir, conçu au XIXe siècle comme une voie de droit ouverte « à défaut d'autre recours ». Le Conseil d'État en a toutefois borné la portée dès l'arrêt Lafage (CE, 8 mars 1912), en admettant le recours pour excès de pouvoir d'un agent contre une décision pécuniaire, alors même qu'un plein contentieux lui était ouvert : l'exception ne joue que si l'autre recours procure une satisfaction réellement équivalente, c'est-à-dire l'anéantissement de l'acte avec les mêmes effets."
       },
       {
-        "h": "La valeur rapportable",
-        "body": "Le rapport est dû de la valeur du bien « à l'époque du partage, d'après son état à l'époque de la donation » (art. 860) : la plus-value due à la conjoncture profite donc à la masse, mais celle que le donataire a créée par ses travaux lui reste acquise. Si le bien a été vendu, on retient la valeur qu'il avait au jour de l'aliénation et, en cas de remploi, celle du nouveau bien ; une donation de somme d'argent se rapporte à la valeur du bien acquis avec ces fonds (art. 860-1). L'acte de donation peut stipuler une valeur différente, notamment figée au jour de la donation (art. 860, al. 3)."
+        "h": "Cas visés",
+        "body": "Elle s'applique surtout en matière fiscale (l'imposition se conteste par la réclamation préalable puis le plein contentieux, non par l'excès de pouvoir contre l'avis d'imposition), en matière contractuelle (les parties, puis les tiers depuis l'arrêt Département de Tarn-et-Garonne de 2014, doivent emprunter le recours de plein contentieux contre le contrat), et lorsque la loi organise un recours spécial devant le juge judiciaire, par exemple contre certaines décisions d'autorités de régulation. En revanche, l'existence d'un recours en responsabilité ne ferme pas l'excès de pouvoir : obtenir une indemnité n'est pas obtenir l'annulation."
       },
       {
         "h": "Portée",
-        "body": "Le rapport ne doit pas être confondu avec la réduction (art. 920 et s.) : le premier sert l'égalité entre cohéritiers et n'est dû qu'à eux — jamais aux légataires ni aux créanciers de la succession (art. 857) ; la seconde protège la réserve héréditaire et peut atteindre tout gratifié, héritier ou non, y compris par une donation hors part successorale. L'un et l'autre se règlent désormais le plus souvent en valeur, la réduction se résolvant en une indemnité (art. 924). En pratique, c'est l'évaluation au jour du partage qui fait du rapport la principale source de contentieux des partages judiciaires."
+        "body": "Le praticien doit identifier la bonne voie dès l'introduction de l'instance : une erreur expose à une irrecevabilité, parfois insusceptible de régularisation si le délai de l'autre recours est expiré. La notion explique aussi le mouvement contemporain de « plein-contentieusisation » : chaque fois que le juge crée un recours de pleine juridiction spécifique, il ferme corrélativement l'excès de pouvoir, ce qui déplace les pouvoirs du juge (modulation, régularisation, réformation) autant que les conditions de recevabilité."
       }
     ],
-    "seeAlso": "Voir aussi — dispense de rapport (art. 843 C. civ.) · donation hors part successorale · indemnité de réduction (art. 924) · avantage indirect · donation-partage (art. 1075 et s.)"
+    "seeAlso": "Voir aussi — théorie de l'acte détachable (CE, 4 août 1905, Martin) · recours de plein contentieux · fin de non-recevoir d'ordre public · décision Département de Tarn-et-Garonne (CE, Ass., 4 avr. 2014)"
   },
   "date": "2026-12-01",
   "dateShort": "1 déc.",
-  "slot": "matin",
+  "slot": "midi",
   "astro": {
     "n": 92,
     "title": "Peser sans la largeur des raies",

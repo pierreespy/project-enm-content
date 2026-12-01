@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-01",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-01",
+      "slot": "midi",
+      "file": "editions/2026-12-01-midi.json",
+      "essentiel": "Influenceur masculiniste « Paffman » : le tribunal correctionnel de Lille juge ce mardi l'auteur d'un live TikTok évoquant une tuerie de masse, poursuivi pour apologie de viol et d'assassinat",
+      "term": "Exception de recours parallèle",
+      "rubriques": [
+        "« Territoires zéro chômeur de longue durée » : la loi n° 2026-1104 du 30 novembre 2026 met fin à l'expérimentation et inscrit le dispositif dans le code du travail",
+        "Preuve d'une discrimination syndicale : le juge qui ordonne la communication des données des salariés de comparaison doit justifier, donnée par donnée, leur caractère indispensable (Cass. soc., 10 nov. 2026, n° 25-14.493, B)",
+        "« Droit public et arbitrage : le droit est enfin (presque entièrement) clair » : le cabinet Landot fait le point sur le recours à l'arbitrage par les personnes publiques",
+        "1er décembre 1959 : à Washington, douze États signent le traité sur l'Antarctique, qui gèle les revendications territoriales et réserve le continent à des fins pacifiques",
+        "Jugement ou ordonnance peu clair : saisir le juge d'une demande en interprétation plutôt que d'exécuter à l'aveugle, même au risque d'être éconduit",
+        "Salaires : grève et manifestations dans plus de 150 villes ce mardi à l'appel notamment de la CGT et de la CFDT, lycéens et étudiants invités à défiler"
+      ]
+    },
     {
       "date": "2026-12-01",
       "slot": "matin",
