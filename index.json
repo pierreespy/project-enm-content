@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-02",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-02",
+      "slot": "midi",
+      "file": "editions/2026-12-02-midi.json",
+      "essentiel": "« Dubaï Papers » : le Parquet national financier requiert six ans d'emprisonnement avec mandat de dépôt à effet différé contre le prince belge Henri de Croÿ",
+      "term": "Fongibilité asymétrique",
+      "rubriques": [
+        "Budget 2027 : le Sénat vote le non-remplacement d'un fonctionnaire sur deux partant à la retraite, hors éducation nationale et ministères régaliens",
+        "Avocat en liquidation judiciaire : l'interdiction temporaire d'exercer n'empêche pas la réinscription au tableau pour exercer en société d'exercice libéral, à condition de ne pas en être l'associé unique",
+        "Conflits d'intérêts des ministres : la HATVP n'a pas à se prononcer sur le risque pénal, rappelle l'analyse de la décision d'assemblée du Conseil d'État du 29 octobre",
+        "2 décembre 1823 : dans son message annuel au Congrès, James Monroe déclare les Amériques fermées à toute nouvelle colonisation européenne",
+        "Suspension de plein droit de l'autorité parentale : une QPC sur l'article 378-2 du code civil est pendante, les demandes d'intervention sont ouvertes jusqu'au 16 décembre",
+        "Automobile : Ford arrêtera la production de véhicules dans son usine de Cologne en juin 2028, après y avoir investi près de deux milliards de dollars dans l'électrique"
+      ]
+    },
     {
       "date": "2026-12-02",
       "slot": "matin",
