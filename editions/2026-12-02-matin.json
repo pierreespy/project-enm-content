@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Refus de marier un Algérien sous OQTF : Robert Ménard condamné à 10 000 € d'amende et un an d'inéligibilité par le tribunal correctionnel de Montpellier",
+    "dek": "Le maire de Béziers était poursuivi pour avoir refusé, en juillet 2023, de célébrer le mariage d'une Française et d'un ressortissant algérien visé par une obligation de quitter le territoire, sur le fondement de l'article 432-1 du code pénal, qui réprime le dépositaire de l'autorité publique prenant des mesures destinées à faire échec à l'exécution de la loi. Le tribunal est allé au-delà des réquisitions du parquet, qui demandait 7 500 € d'amende sans inéligibilité, et alloue 1 500 € à chacun des deux époux. Faute d'exécution provisoire, l'inéligibilité est suspendue par l'appel que Robert Ménard a aussitôt annoncé.",
+    "source": "T. corr. Montpellier, 1er déc. 2026 · France 3 Occitanie",
+    "url": "https://france3-regions.franceinfo.fr/occitanie/herault/beziers/refus-de-mariage-d-un-homme-vise-par-une-oqtf-je-trouve-ca-siderant-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-3459125.html"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Victimes des essais nucléaires : l'Assemblée adopte définitivement, sans le modifier, le texte qui réécrit la loi Morin, malgré six amendements du Gouvernement",
+      "summary": "En votant conforme par 203 voix contre zéro et 99 abstentions la proposition de loi rapportée par Mereana Reid Arbelot et Didier Le Gac, adoptée par le Sénat le 28 mai, les députés ont écarté les amendements gouvernementaux qui auraient renvoyé le texte en navette ; la réforme refond le régime d'indemnisation de 2010 devant le CIVEN, notamment en étendant à toute la Polynésie la zone de présomption d'exposition pour la période des essais atmosphériques (1966-1974).",
+      "source": "Assemblée nationale, 1er déc. 2026 · LCP",
+      "url": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-au-terme-d-un-bras-de-fer-avec-le",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Compétence universelle : à Bellinzone, la cour d'appel du Tribunal pénal fédéral suisse porte à la perpétuité la peine de l'ancien ministre gambien Ousman Sonko pour crimes contre l'humanité",
+      "summary": "Condamné à vingt ans en première instance en mai 2024 pour la répression menée sous Yahya Jammeh, l'ancien ministre de l'Intérieur voit retenus deux crimes contre l'humanité aggravés ; pour écarter l'objection de rétroactivité qui avait fait tomber l'affaire Kosiah — le crime contre l'humanité n'étant entré dans le code pénal suisse qu'en 2011 —, la cour s'appuie sur la ratification du Statut de Rome par les deux États dès 2002, l'arrêt restant susceptible de recours devant le Tribunal fédéral.",
+      "source": "TPF, cour d'appel, 1er déc. 2026 · RTS",
+      "url": "https://www.rts.ch/info/suisse/2026/article/ousman-sonko-condamne-en-appel-a-la-prison-a-vie-a-bellinzone-29434553.html",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "Divorce prononcé sous une loi inégalitaire : Defrénois analyse les conditions de l'exequatur posées par la première chambre civile le 30 septembre 2026",
+      "summary": "Rejetant le pourvoi contre l'arrêt lyonnais qui avait accordé l'exequatur d'un divorce algérien par khol'â (n° 25-14.299, publié), la Cour rappelle qu'une loi refusant l'égalité d'accès au divorce heurte l'ordre public international, mais admet la reconnaissance de la décision lorsque le divorce a été demandé par l'époux soumis aux règles les moins favorables, que celui-ci a pu faire valoir ses droits et qu'aucun autre motif de contrariété à l'ordre public n'est établi — une ligne ouverte en 2021 et qui se précise.",
+      "source": "Defrénois flash 2026, n° 34 · Lextenso",
+      "url": "https://www.labase-lextenso.fr/flash-defrenois/2026-n34/conditions-d-exequatur-d-un-jugement-rendu-en-application-d-une-loi-qui-prevoit-une-inegalite-d-acces-au-divorce-DFF219z9",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "2 décembre 1851 : Louis-Napoléon Bonaparte dissout l'Assemblée nationale et rétablit le suffrage universel, au mépris de la Constitution de 1848",
+      "summary": "Le président de la IIe République, à qui la Constitution interdisait de briguer un second mandat, choisit l'anniversaire du sacre et d'Austerlitz pour son coup d'État ; la Haute Cour de justice, qui devait le juger pour haute trahison en vertu de l'article 68, est dispersée, la résistance républicaine réprimée, et un plébiscite des 20 et 21 décembre ratifie l'opération, prélude au rétablissement de l'Empire un an plus tard, jour pour jour.",
+      "source": "Encyclopédie (coup d'État du 2 décembre 1851)",
+      "url": "https://fr.wikipedia.org/wiki/Coup_d%27%C3%89tat_du_2_d%C3%A9cembre_1851",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Conclusions d'appel : une demande de nullité absente du dispositif n'est pas dans le débat, quelle que soit la place qu'elle occupe dans la discussion (Cass. 2e civ., 12 nov. 2026, n° 24-15.366)",
+      "summary": "La deuxième chambre civile casse en toutes ses dispositions l'arrêt bordelais qui avait statué sur une nullité que l'appelant ne réclamait que dans les motifs de ses écritures : en application de l'article 954 du code de procédure civile, la cour d'appel ne statue que sur les prétentions énoncées au dispositif — d'où l'intérêt de relire celui-ci, chef par chef, avant chaque notification.",
+      "source": "Cass. 2e civ., 12 nov. 2026, n° 24-15.366 · Kohen Avocats",
+      "url": "https://kohenavocats.com/jurisprudence/cour-de-cassation/2026-11-12-24-15-366/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Estonie : après une tentative de sabotage imputée à Moscou, les cinq points de passage avec la Russie sont fermés pour au moins six mois",
+      "summary": "Les derniers voyageurs ont franchi la frontière lundi soir, notamment à Narva ; Tallinn justifie la fermeture par l'incendie déjoué, début novembre, d'une usine de drones près de la capitale, alors que le trafic était déjà tombé de plus de quatre millions de passages par an avant 2022 à environ 760 000 en 2026.",
+      "source": "Euronews, 30 nov.-1er déc. 2026",
+      "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Immutabilité du litige",
+    "subtitle": "Procédure civile · Art. 4, 70 et 564 à 566 du Code de procédure civile",
+    "defShort": "Principe selon lequel l'objet du litige, fixé par les prétentions de l'acte introductif d'instance et des conclusions en défense, ne peut plus être librement modifié en cours d'instance : les demandes ultérieures ne sont recevables que si elles s'y rattachent par un lien suffisant, et les prétentions nouvelles sont en principe irrecevables en appel.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "Le procès civil appartient aux parties, mais une fois engagé, son objet se fige. L'article 4 du CPC fixe l'objet du litige par les prétentions respectives des parties et n'en permet la modification que par des demandes incidentes ; l'article 70 n'admet celles-ci — demande additionnelle, reconventionnelle ou en intervention — que si elles se rattachent aux prétentions originaires par un lien suffisant. Le principe protège à la fois le défendeur, qui ne doit pas se défendre contre une cible mouvante, et le juge, tenu de statuer sur tout ce qui est demandé et seulement sur ce qui est demandé (art. 5)."
+      },
+      {
+        "h": "En appel",
+        "body": "Le principe y prend sa forme la plus rigoureuse. Les parties ne peuvent soumettre à la cour de nouvelles prétentions, à peine d'irrecevabilité relevée d'office (art. 564), sauf pour opposer compensation, faire écarter les prétentions adverses ou faire juger les questions nées de l'intervention d'un tiers ou de la survenance ou de la révélation d'un fait. Ne sont pas nouvelles les prétentions qui tendent aux mêmes fins que celles soumises au premier juge, même sur un fondement juridique différent (art. 565), ni celles qui en sont l'accessoire, la conséquence ou le complément nécessaire (art. 566)."
+      },
+      {
+        "h": "Ce qu'il n'interdit pas",
+        "body": "L'immutabilité vise les prétentions, non les moyens : les parties peuvent invoquer en appel des moyens nouveaux et produire de nouvelles pièces (art. 563). Elle ne se confond pas non plus avec la concentration des moyens issue de l'arrêt Cesareo (Ass. plén., 7 juill. 2006), qui interdit de rejuger, sur un autre fondement, une demande déjà tranchée, ni avec la concentration temporelle des prétentions en appel, qui impose de présenter dès les premières conclusions l'ensemble des prétentions sur le fond, sous les mêmes réserves."
+      },
+      {
+        "h": "Portée",
+        "body": "Le contentieux se loge dans l'appréciation du « lien suffisant » et des « mêmes fins », que la Cour de cassation abandonne largement au pouvoir souverain des juges du fond tout en en contrôlant la motivation. En pratique, le principe se combine avec l'exigence d'un dispositif complet des conclusions (art. 954) : une prétention omise du dispositif n'est pas soumise au juge, et la régulariser tardivement peut se heurter à l'irrecevabilité des prétentions nouvelles. La rédaction des premières écritures fixe ainsi, pour l'essentiel, le périmètre de tout le procès."
+      }
+    ],
+    "seeAlso": "Voir aussi — demande incidente (art. 63 CPC) · prétention nouvelle en appel (art. 564) · principe dispositif (art. 4 et 5) · concentration des moyens (Cesareo) · effet dévolutif de l'appel (art. 561)"
+  },
+  "date": "2026-12-02",
+  "dateShort": "2 déc.",
+  "slot": "matin"
+}

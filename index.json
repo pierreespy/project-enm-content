@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-01",
-  "updatedSlot": "midi",
-  "count": 32,
+  "updated": "2026-12-02",
+  "updatedSlot": "matin",
+  "count": 31,
   "editions": [
+    {
+      "date": "2026-12-02",
+      "slot": "matin",
+      "file": "editions/2026-12-02-matin.json",
+      "essentiel": "Refus de marier un Algérien sous OQTF : Robert Ménard condamné à 10 000 € d'amende et un an d'inéligibilité par le tribunal correctionnel de Montpellier",
+      "term": "Immutabilité du litige",
+      "rubriques": [
+        "Victimes des essais nucléaires : l'Assemblée adopte définitivement, sans le modifier, le texte qui réécrit la loi Morin, malgré six amendements du Gouvernement",
+        "Compétence universelle : à Bellinzone, la cour d'appel du Tribunal pénal fédéral suisse porte à la perpétuité la peine de l'ancien ministre gambien Ousman Sonko pour crimes contre l'humanité",
+        "Divorce prononcé sous une loi inégalitaire : Defrénois analyse les conditions de l'exequatur posées par la première chambre civile le 30 septembre 2026",
+        "2 décembre 1851 : Louis-Napoléon Bonaparte dissout l'Assemblée nationale et rétablit le suffrage universel, au mépris de la Constitution de 1848",
+        "Conclusions d'appel : une demande de nullité absente du dispositif n'est pas dans le débat, quelle que soit la place qu'elle occupe dans la discussion (Cass. 2e civ., 12 nov. 2026, n° 24-15.366)",
+        "Estonie : après une tentative de sabotage imputée à Moscou, les cinq points de passage avec la Russie sont fermés pour au moins six mois"
+      ]
+    },
     {
       "date": "2026-12-01",
       "slot": "midi",
@@ -451,36 +466,6 @@
         "17 novembre 1869 : l'impératrice Eugénie inaugure le canal de Suez à bord de l'Aigle",
         "Bail commercial : un commandement qui mêle griefs disparates et obligations absentes du bail ne fait pas jouer la clause résolutoire (Cass. 3e civ., 5 nov. 2026, n° 25-15.479)",
         "Cap-Vert : José Maria Neves réélu dès le premier tour avec 63,8 % des voix, sur fond de 68 % d'abstention"
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "slot": "midi",
-      "file": "editions/2026-11-16-midi.json",
-      "essentiel": "« Volets verts » : Gérard Depardieu se désiste de son appel le jour de l'audience, sa condamnation pour agressions sexuelles devient définitive",
-      "term": "Déchéance du droit aux intérêts",
-      "rubriques": [
-        "Découvert et facilité de caisse : à compter du 20 novembre 2026, ils entrent dans le régime du crédit à la consommation",
-        "Cass. soc., 10 nov. 2026, n° 25-14.863 : l'employeur qui reclasse par listes doit adresser chaque actualisation au salarié jusqu'à son licenciement",
-        "Présomption d'usage légitime de l'arme : à trois jours de l'examen au Sénat, une étude de droit comparé la dit « sans équivalent »",
-        "16 novembre 1532 : à Cajamarca, Francisco Pizarro capture l'empereur inca Atahualpa",
-        "Registre des bénéficiaires effectifs : depuis le 10 novembre, le greffe a douze jours ouvrables pour répondre à une demande fondée sur l'intérêt légitime",
-        "Francophonie : faute de consensus, le sommet de Phnom Penh reporte d'un an l'élection du secrétaire général et prolonge Louise Mushikiwabo"
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "slot": "matin",
-      "file": "editions/2026-11-16-matin.json",
-      "essentiel": "Relance et décentralisation du logement : le projet de loi de Vincent Jeanbrun arrive dès ce lundi 16 novembre en séance à l'Assemblée nationale",
-      "term": "Obligation propter rem",
-      "rubriques": [
-        "Instances locales : le décret n° 2026-1051 du 14 novembre 2026 évite le scrutin de liste au CSFPT en cas de liste unique et garantit la place des petites communes au CNFEL",
-        "Cass. 2e civ., 12 nov. 2026, n° 23-20.333 : l'employeur redressé pour travail dissimulé peut se prévaloir de l'audition d'un salarié recueillie sans son consentement",
-        "Réviser la Constitution par l'article 11 : 110 constitutionnalistes jugent le procédé irrégulier",
-        "16 novembre 1945 : l'acte constitutif de l'Unesco est adopté à Londres",
-        "Apport d'affaires entre avocats : l'avant-projet du CNB ouvrirait une exception étroite, mais l'interdiction demeure pour l'heure",
-        "SpaceX rattrape pour la première fois l'étage supérieur de Starship avec les bras de sa tour de lancement"
       ]
     }
   ]

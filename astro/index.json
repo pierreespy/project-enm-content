@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01",
-  "count": 92,
+  "updated": "2026-12-02",
+  "count": 93,
   "lessons": [
     {
       "n": 1,
@@ -795,6 +795,14 @@
       "title": "Peser sans la largeur des raies",
       "terms": [
         "Masse dynamique"
+      ]
+    },
+    {
+      "n": 93,
+      "file": "astro/lessons/093-pourquoi-les-petits-points-rouges-disparaissent.json",
+      "title": "Pourquoi les petits points rouges disparaissent",
+      "terms": [
+        "Analogue local"
       ]
     }
   ]

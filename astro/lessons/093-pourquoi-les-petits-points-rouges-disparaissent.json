@@ -1,0 +1,28 @@
+{
+  "n": 93,
+  "title": "Pourquoi les petits points rouges disparaissent",
+  "subtitle": "Une population abondante dans l'univers jeune, presque absente de l'univers récent : ce que cette raréfaction suggère",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Une raréfaction qui n'est pas une illusion",
+      "body": "Les petits points rouges (jour 88) abondent dans la lumière émise entre six cents millions et un milliard et demi d'années après le Big Bang, puis leur nombre chute. Comme voir loin, c'est voir tôt (jour 5), cela signifie qu'ils ont existé surtout à une époque donnée. On pourrait soupçonner un biais : ne verrait-on que les plus lointains ? C'est l'inverse qui devrait se produire, car un objet plus proche paraît plus brillant et se repère plus facilement. Or les grands relevés du ciel (jour 65) de l'univers proche n'en ont trouvé qu'une poignée d'exemplaires. Un objet proche qui ressemble à une population lointaine s'appelle un analogue local : ici, ils sont rarissimes."
+    },
+    {
+      "h": "Une phase plutôt qu'une espèce",
+      "body": "L'hypothèse du cocon (jour 88) offre une explication simple. Un petit point rouge ne serait pas une sorte d'objet à part, mais une étape : celle où un jeune trou noir grossit rapidement au fond d'un gaz très dense. Cette étape a une fin. Le gaz est soit englouti par le trou noir, soit chassé par l'énergie que libère sa chute (jour 83), selon le mécanisme de la rétroaction (jour 77). Une fois le cocon dissipé, le trou noir apparaît à découvert, comme un noyau actif de galaxie (jour 77) ordinaire ou un quasar (jour 75). Le petit point rouge n'a pas disparu ; il a changé d'apparence."
+    },
+    {
+      "h": "Ce que l'hypothèse doit encore prouver",
+      "body": "Si chaque objet ne traverse cette phase que brièvement, leur abondance passée suggère qu'une grande part des trous noirs de l'univers jeune y sont passés, à une époque où les galaxies (jour 24) contenaient beaucoup plus de gaz qu'aujourd'hui. Mais il s'agit d'une hypothèse (jour 34) : il faudrait observer des objets saisis en pleine transition, à demi dégagés de leur cocon. Les rares analogues locaux, plus faciles à étudier en détail, sont pour cette raison scrutés de près."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Analogue local",
+      "def": "Objet de l'univers proche qui ressemble à une population observée surtout à grande distance, et qui permet d'étudier de près ce qu'on ne voit de loin que sommairement."
+    }
+  ],
+  "recap": "Les petits points rouges se raréfient réellement dans l'univers récent ; l'explication la plus simple en fait une phase passagère de la croissance des trous noirs, qui prend fin quand le cocon de gaz est englouti ou dispersé.",
+  "next": "Demain — les analogues locaux à l'examen : ce que révèlent les rares petits points rouges proches de nous."
+}
