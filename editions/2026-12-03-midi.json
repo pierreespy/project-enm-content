@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Affaire Péchier : la chambre de l'instruction de Lyon examine ce jeudi la troisième demande de mise en liberté de l'ex-anesthésiste condamné à la perpétuité, avant son procès en appel",
+    "dek": "Condamné en décembre 2025 par la cour d'assises du Doubs pour trente empoisonnements, dont douze mortels, Frédéric Péchier doit être rejugé devant la cour d'assises du Rhône à partir de septembre 2027 ; s'exprimant par visioconférence, il invoque des problèmes de santé et des garanties de représentation, lui qui a comparu libre pendant toute l'instruction, tandis que l'avocat général requiert le rejet en raison de l'extrême gravité des faits et d'un risque de fuite, sans s'opposer à une expertise médicale. Ses deux précédentes demandes avaient été rejetées en février et en juin 2026 sur le fondement de l'article 144 du code de procédure pénale.",
+    "source": "CA Lyon, ch. de l'instruction, audience du 3 déc. 2026 · ICI Besançon",
+    "url": "https://www.ici.fr/bourgogne-franche-comte/doubs-25/besancon/affaire-pechier-l-ex-anesthesiste-peut-il-etre-libere-en-attendant-son-deuxieme-proces-8201567"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Fin de la captivité des cétacés : la loi Dombreval s'applique depuis le 2 décembre, le préfet des Alpes-Maritimes met en demeure le Marineland d'Antibes de transférer ses deux orques et quatre dauphins",
+      "summary": "Cinq ans après la loi du 30 novembre 2021 contre la maltraitance animale, la détention et la reproduction de cétacés sont interdites hors des structures dérogatoires, et le parc fermé d'Antibes, qui n'en relève pas, s'expose, faute d'organiser le transfert dans le délai fixé, aux sanctions administratives du code de l'environnement, amende et astreinte journalière comprises.",
+      "source": "Préfecture des Alpes-Maritimes, 1er-3 déc. 2026 · Juriguide",
+      "url": "https://www.juriguide.com/2026/12/03/marineland-mise-en-demeure-sanctions-loi-cetaces/",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Isolement et contention en psychiatrie : l'irrégularité n'entraîne la mainlevée que si elle a porté atteinte aux droits du patient (Cass. 1re civ., 2 déc. 2026, n° 25-16.510, FS-B)",
+      "summary": "La première chambre civile étend au contrôle judiciaire des mesures d'isolement et de contention l'exigence d'une atteinte aux droits de la personne, déjà posée par l'article L. 3216-1 du code de la santé publique pour les décisions de soins sans consentement : l'absence au dossier des certificats médicaux obligatoires ne commande donc plus, à elle seule, la mainlevée de la mesure.",
+      "source": "Cass. 1re civ., 2 déc. 2026, n° 25-16.510 · Lexis Veille",
+      "url": "https://www.lexisveille.fr/",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "Cessions de titres de sociétés à prépondérance immobilière : Karl Lafaurie s'interroge sur le périmètre du nouveau formalisme de l'article 1865-1 du code civil",
+      "summary": "Alors que deux questions parlementaires invitent le Gouvernement à préciser si l'exigence, à peine de nullité, d'un acte authentique, d'un acte d'avocat ou d'un acte d'expert-comptable s'étend aux donations de parts et aux sociétés commerciales, le professeur bordelais recense les incertitudes qui pèsent sur la pratique des notaires et des conseils en gestion de patrimoine.",
+      "source": "La Quotidienne, Éditions Francis Lefebvre, 3 déc. 2026",
+      "url": "https://www.efl.fr/actualite/patrimoine",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "3 décembre 1997 : à Ottawa, 122 États signent la convention sur l'interdiction des mines antipersonnel",
+      "summary": "Adoptée à Oslo en septembre au terme d'un processus mené hors des enceintes onusiennes par le Canada et une coalition d'ONG, distinguée la même année par le prix Nobel de la paix, la convention entre en vigueur le 1er mars 1999 sans les États-Unis, la Russie ni la Chine — et plusieurs États voisins de la Russie, dont les pays baltes, la Pologne et la Finlande, ont engagé en 2025 leur retrait.",
+      "source": "Bureau des affaires de désarmement des Nations unies (UNODA)",
+      "url": "https://www.unoda.org/en/our-work/conventional-arms/anti-personnel-landmines-convention",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "IA générative dans les services : adopter une charte d'usage, première réponse à l'obligation de « maîtrise de l'IA » de l'article 4 du règlement européen",
+      "summary": "Le cabinet Landot recommande aux collectivités, et plus largement à toute structure, de formaliser les usages autorisés, l'interdiction de verser des données confidentielles dans les outils grand public et la relecture systématique des productions, l'article 4 du règlement (UE) 2024/1689 imposant depuis février 2025 de garantir un niveau suffisant de maîtrise de l'IA aux personnes qui l'utilisent.",
+      "source": "Landot & associés, « Conseil du jour », 3 déc. 2026",
+      "url": "https://blog.landot-avocats.net/2026/12/03/conseil-du-jour-ia-penser-a-la-charte/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Europe : le gouverneur de la Banque de France, Emmanuel Moulin, plaide pour un « véritable Trésor européen » émettant une dette commune",
+      "summary": "Devant les étudiants de Sciences Po, il propose de financer par l'emprunt de nouveaux projets communs — défense, énergie, climat, quantique, intelligence artificielle — plutôt que de mutualiser les dettes passées, et regrette que les quelque 1 000 milliards d'euros de dette européenne soient émis sous quatre signatures distinctes, l'Allemagne et plusieurs pays du Nord restant hostiles à l'idée.",
+      "source": "Banque de France, discours du 2 déc. 2026",
+      "url": "https://www.banque-france.fr/fr/interventions-gouverneur/victor-hugo-draghi-letta-et-leurope-de-la-paix-la-puissance",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Promesse de porte-fort d'exécution",
+    "subtitle": "Droit des obligations · Article 1204 du code civil",
+    "defShort": "Engagement par lequel une personne promet qu'un tiers, déjà obligé, exécutera son obligation : obligation de résultat autonome, distincte du cautionnement, dont l'inexécution par le tiers engage le porte-fort à des dommages-intérêts.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "L'article 1204 du code civil vise le porte-fort qui « promet le fait d'un tiers ». La figure classique est le porte-fort de ratification : on s'engage à ce qu'un tiers ratifie un acte passé en son nom. Le porte-fort d'exécution, consacré par la jurisprudence puis par la réforme de 2016, porte sur un tiers déjà engagé : on garantit qu'il exécutera. Le promettant est tenu d'une obligation de faire de résultat, qui est accomplie si le tiers s'exécute et qui se résout, sinon, en dommages-intérêts (al. 2)."
+      },
+      {
+        "h": "Le faux-ami : la caution",
+        "body": "L'économie ressemble à celle du cautionnement, mais le régime diffère. La caution s'engage à payer la dette d'autrui : son obligation est accessoire et elle peut opposer les exceptions du débiteur. Le porte-fort ne paie pas la dette du tiers ; il répond de sa propre défaillance à tenir sa promesse. La Cour de cassation l'a jugé dès 2005 (1re civ., 25 janv. 2005 ; Com., 13 déc. 2005) : l'engagement est autonome, ce qui écarte en principe le formalisme et les règles protectrices du cautionnement."
+      },
+      {
+        "h": "Requalification et contrôle",
+        "body": "Le juge requalifie en cautionnement l'acte qui, sous l'intitulé de porte-fort, ne fait que garantir le paiement d'une somme par le débiteur : la mention manuscrite ou les formalités de l'article 2297 réapparaissent alors, à peine de nullité. Les dommages-intérêts dus par le porte-fort ne sont pas mécaniquement égaux à la dette inexécutée ; ils réparent le préjudice prouvé par le créancier, ce qui permet au juge de les moduler."
+      },
+      {
+        "h": "Portée",
+        "body": "L'instrument est usuel dans les cessions de droits sociaux (le cédant se porte fort de l'exécution d'engagements de la société cible ou des dirigeants), les garanties intragroupe et les pactes d'actionnaires. Selon la logique de l'obligation de résultat, son action ne naît pas de l'engagement mais du jour où le tiers n'a pas exécuté, puisque c'est à ce moment seulement que le promettant manque à son obligation."
+      }
+    ],
+    "seeAlso": "Voir aussi — porte-fort de ratification (art. 1204, al. 3) · cautionnement (art. 2288 et s.) · garantie autonome (art. 2321) · stipulation pour autrui (art. 1205) · effet relatif des contrats (art. 1199)"
+  },
+  "date": "2026-12-03",
+  "dateShort": "3 déc.",
+  "slot": "midi"
+}

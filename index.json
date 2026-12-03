@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-03",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-03",
+      "slot": "midi",
+      "file": "editions/2026-12-03-midi.json",
+      "essentiel": "Affaire Péchier : la chambre de l'instruction de Lyon examine ce jeudi la troisième demande de mise en liberté de l'ex-anesthésiste condamné à la perpétuité, avant son procès en appel",
+      "term": "Promesse de porte-fort d'exécution",
+      "rubriques": [
+        "Fin de la captivité des cétacés : la loi Dombreval s'applique depuis le 2 décembre, le préfet des Alpes-Maritimes met en demeure le Marineland d'Antibes de transférer ses deux orques et quatre dauphins",
+        "Isolement et contention en psychiatrie : l'irrégularité n'entraîne la mainlevée que si elle a porté atteinte aux droits du patient (Cass. 1re civ., 2 déc. 2026, n° 25-16.510, FS-B)",
+        "Cessions de titres de sociétés à prépondérance immobilière : Karl Lafaurie s'interroge sur le périmètre du nouveau formalisme de l'article 1865-1 du code civil",
+        "3 décembre 1997 : à Ottawa, 122 États signent la convention sur l'interdiction des mines antipersonnel",
+        "IA générative dans les services : adopter une charte d'usage, première réponse à l'obligation de « maîtrise de l'IA » de l'article 4 du règlement européen",
+        "Europe : le gouverneur de la Banque de France, Emmanuel Moulin, plaide pour un « véritable Trésor européen » émettant une dette commune"
+      ]
+    },
     {
       "date": "2026-12-03",
       "slot": "matin",
