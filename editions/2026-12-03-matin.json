@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Explosion mortelle sur un site de munitions du Cher : le groupe d'armement KNDS condamné à 120 000 € d'amende pour homicide et blessures involontaires",
+    "dek": "Le 10 mars 2023, l'explosion d'une munition sur le site de La Chapelle-Saint-Ursin avait tué un responsable de tir de 42 ans, père de trois enfants, et laissé un collègue lourdement handicapé. Le tribunal correctionnel de Bourges a suivi mercredi les réquisitions de la procureure Céline Visiédo, qui demandait 120 000 € d'amende contre la personne morale ; à l'audience, la défense avait mis en avant « les libertés prises par les opérateurs », relevées par la Direction générale de l'armement, plutôt qu'une pratique dangereuse tolérée par la hiérarchie.",
+    "source": "T. corr. Bourges, 2 déc. 2026 · ICI Centre-Val de Loire",
+    "url": "https://www.ici.fr/centre-val-de-loire/cher-18/bourges/bourges-l-entreprise-d-armement-knds-devant-le-tribunal-pour-homicide-involontaire-6993970"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Entraide pénale et extradition : le Conseil des ministres adopte le projet de loi autorisant l'approbation de deux conventions avec les Seychelles",
+      "summary": "Présenté mercredi aux côtés d'un second projet de loi portant sur la coopération sanitaire avec Andorre, le texte doit permettre l'entrée en vigueur d'un cadre bilatéral de demandes d'actes d'enquête et de remise des personnes poursuivies ou condamnées, l'archipel étant une place financière régulièrement citée dans les dossiers de blanchiment ; le même Conseil a délibéré sur un éventuel recours à l'article 49, alinéa 3, pour les textes budgétaires.",
+      "source": "Conseil des ministres, 2 déc. 2026 · Élysée",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/compte-rendu-du-conseil-des-ministres-du-2-decembre-2026",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Bois illégal : faute d'identifier la chaîne de ses fournisseurs, l'importateur commet le délit de mise sur le marché de bois non conforme à la diligence raisonnée (Cass. crim., 1er déc. 2026, n° 24-87.111 et 24-84.616)",
+      "summary": "La chambre criminelle rejette les pourvois de deux sociétés importatrices d'ipé brésilien : le règlement bois de l'Union européenne impose à l'opérateur qui met du bois sur le marché un système de diligence raisonnée, et l'impossibilité de retracer la filière d'approvisionnement jusqu'à la parcelle d'exploitation suffit à caractériser l'infraction prévue par le code de l'environnement.",
+      "source": "Cass. crim., 1er déc. 2026 · Cabinet Gossement Avocats",
+      "url": "https://www.gossement-avocats.com/blog/bois-illegal-le-defaut-didentification-de-la-chaine-des-fournisseurs-caracterise-le-delit-de-mise-sur-le-marche-de-bois-non-conforme-au-systeme-de-diligence-raisonnee-cour-de-cassation-crim-1e/",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "Parasitisme invoqué pour la première fois en appel : L'Essentiel Droit de la propriété intellectuelle analyse les conséquences de l'arrêt du 18 mars 2026",
+      "summary": "Depuis que la chambre commerciale juge que, fondées sur les mêmes faits, l'action en contrefaçon et l'action en concurrence déloyale ou parasitaire tendent aux mêmes fins (n° 24-17.016), la demande en parasitisme présentée devant la cour d'appel échappe à l'irrecevabilité des prétentions nouvelles de l'article 564 du code de procédure civile — à charge pour le demandeur d'individualiser la valeur économique qu'il prétend captée.",
+      "source": "L'Essentiel Droit de la propriété intellectuelle 2026, n° 5 · Lextenso",
+      "url": "https://www.labase-lextenso.fr/l-essentiel-droit-de-la-propriete-intellectuelle/2026-n5/recevabilite-d-une-action-en-parasitisme-formee-pour-la-premiere-fois-en-appel-DPI203s6",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "3 décembre 1984 : à Bhopal, une fuite d'isocyanate de méthyle à l'usine d'Union Carbide tue des milliers de personnes dans la nuit",
+      "summary": "Plus d'un demi-million d'habitants sont exposés au nuage toxique échappé d'un réservoir de l'usine de pesticides ; le bilan reste disputé, de près de 3 800 morts selon les chiffres officiels à plus de 15 000 selon d'autres estimations, et la catastrophe se solde en 1989 par une transaction de 470 millions de dollars devant la Cour suprême indienne, avant la condamnation en 2010, pour négligence, de sept anciens cadres de la filiale indienne.",
+      "source": "Encyclopædia Britannica (Bhopal disaster)",
+      "url": "https://www.britannica.com/event/Bhopal-disaster",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Distribution sélective ou franchise : un constat d'achat sur internet peut établir la vente en ligne interdite par le contrat (Cass. com., 2 déc. 2026, n° 23-19.516, publié)",
+      "summary": "La chambre commerciale admet la valeur probante du constat dressé par un commissaire de justice lors d'une commande passée par un tiers acheteur sur le site marchand litigieux, et censure partiellement l'arrêt qui l'avait écarté, avec renvoi devant la cour d'appel de Bordeaux — un mode de preuve à préparer avec soin, en veillant à l'indépendance du tiers acheteur et à la traçabilité de chaque étape de la commande.",
+      "source": "Cass. com., 2 déc. 2026, n° 23-19.516 · Kohen Avocats",
+      "url": "https://kohenavocats.fr/2026/12/03/constat-achat-internet-prouver-franchiseur-vend-en-ligne-malgre-interdiction/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Fonction publique : 5,8 millions d'agents appelés à élire leurs représentants, le vote électronique s'ouvre ce jeudi à 8 heures dans la fonction publique de l'État",
+      "summary": "Dans les administrations de l'État, le vote par internet est désormais la règle et se tient jusqu'au 10 décembre à 17 heures, le vote à l'urne ou par correspondance restant dérogatoire ; dans les versants territorial et hospitalier, le scrutin se clôt le même jour, et la répartition des sièges, qui fixe la représentativité des syndicats pour quatre ans, sera publiée à partir du 11 décembre.",
+      "source": "DGAFP · fonction-publique.gouv.fr",
+      "url": "https://www.fonction-publique.gouv.fr/dialogue-social-et-representation/les-elections-professionnelles-2026",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Mini-abus de droit",
+    "subtitle": "Droit fiscal · Article L. 64 A du Livre des procédures fiscales",
+    "defShort": "Procédure de répression des abus de droit, issue de la loi de finances pour 2019, qui permet à l'administration d'écarter les actes ayant pour motif principal — et non plus exclusif — d'éluder ou d'atténuer l'impôt, en recherchant le bénéfice d'une application littérale des textes à l'encontre des objectifs poursuivis par leurs auteurs.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "L'abus de droit « classique » de l'article L. 64 du LPF suppose un but exclusivement fiscal : il suffit que l'opération réponde à un intérêt économique, patrimonial ou familial, même accessoire, pour échapper à la requalification. L'article L. 64 A abaisse ce seuil : l'acte peut être écarté dès lors que la recherche d'un avantage fiscal en est le motif principal, à condition — comme pour l'abus de droit par fraude à la loi — que l'avantage soit obtenu à l'encontre des objectifs poursuivis par les auteurs du texte. D'où l'expression doctrinale de « mini-abus de droit »."
+      },
+      {
+        "h": "Fondement et application dans le temps",
+        "body": "Introduit par l'article 109 de la loi de finances pour 2019, le dispositif s'applique aux actes passés à compter du 1er janvier 2020, pour les rectifications notifiées à compter du 1er janvier 2021. Le contribuable peut, en cas de désaccord, solliciter l'avis du comité de l'abus de droit fiscal, et sécuriser une opération en amont par la voie du rescrit. Pour l'impôt sur les sociétés, il coexiste avec la clause anti-abus générale de l'article 205 A du CGI, transposant la directive ATAD, qui raisonne en termes d'« objectif principal ou d'un des objectifs principaux »."
+      },
+      {
+        "h": "Ce qui le distingue de l'abus de droit",
+        "body": "La différence tient d'abord au critère du but, mais aussi au régime des sanctions : la majoration de 80 % de l'article 1729 du CGI vise l'abus de droit au sens de l'article L. 64, non celui de l'article L. 64 A. Le redressement fondé sur le mini-abus de droit n'emporte donc par lui-même que l'intérêt de retard, l'administration devant, pour appliquer une pénalité, établir distinctement un manquement délibéré. Le juge apprécie le motif principal au vu de l'ensemble des intérêts en présence, ce qui en fait un contentieux de pesée plus que de qualification."
+      },
+      {
+        "h": "Portée",
+        "body": "La crainte, exprimée lors des débats parlementaires, d'une remise en cause des transmissions patrimoniales usuelles a conduit l'administration à indiquer qu'elle n'entendait pas viser, en principe, la donation de la nue-propriété avec réserve d'usufruit. Le dispositif pèse néanmoins sur l'ingénierie patrimoniale — apports-cessions, holdings interposées, démembrements à visée successorale —, où l'existence d'un intérêt non fiscal réel, mais secondaire, ne suffit plus à mettre l'opération à l'abri."
+      }
+    ],
+    "seeAlso": "Voir aussi — abus de droit par fraude à la loi (art. L. 64 LPF) · abus de droit par fictivité · comité de l'abus de droit fiscal · rescrit abus de droit (art. L. 64 B LPF) · clause anti-abus générale (art. 205 A CGI)"
+  },
+  "date": "2026-12-03",
+  "dateShort": "3 déc.",
+  "slot": "matin"
+}

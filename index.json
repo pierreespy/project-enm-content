@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-02",
-  "updatedSlot": "midi",
-  "count": 32,
+  "updated": "2026-12-03",
+  "updatedSlot": "matin",
+  "count": 31,
   "editions": [
+    {
+      "date": "2026-12-03",
+      "slot": "matin",
+      "file": "editions/2026-12-03-matin.json",
+      "essentiel": "Explosion mortelle sur un site de munitions du Cher : le groupe d'armement KNDS condamné à 120 000 € d'amende pour homicide et blessures involontaires",
+      "term": "Mini-abus de droit",
+      "rubriques": [
+        "Entraide pénale et extradition : le Conseil des ministres adopte le projet de loi autorisant l'approbation de deux conventions avec les Seychelles",
+        "Bois illégal : faute d'identifier la chaîne de ses fournisseurs, l'importateur commet le délit de mise sur le marché de bois non conforme à la diligence raisonnée (Cass. crim., 1er déc. 2026, n° 24-87.111 et 24-84.616)",
+        "Parasitisme invoqué pour la première fois en appel : L'Essentiel Droit de la propriété intellectuelle analyse les conséquences de l'arrêt du 18 mars 2026",
+        "3 décembre 1984 : à Bhopal, une fuite d'isocyanate de méthyle à l'usine d'Union Carbide tue des milliers de personnes dans la nuit",
+        "Distribution sélective ou franchise : un constat d'achat sur internet peut établir la vente en ligne interdite par le contrat (Cass. com., 2 déc. 2026, n° 23-19.516, publié)",
+        "Fonction publique : 5,8 millions d'agents appelés à élire leurs représentants, le vote électronique s'ouvre ce jeudi à 8 heures dans la fonction publique de l'État"
+      ]
+    },
     {
       "date": "2026-12-02",
       "slot": "midi",
@@ -451,36 +466,6 @@
         "18 novembre 1803 : à Vertières, l'armée de Dessalines défait le corps expéditionnaire de Rochambeau",
         "Caducité de la déclaration d'appel : la deuxième chambre civile rappelle l'exigence d'une force majeure insurmontable au sens de l'article 910-3 du CPC",
         "Shenzhen accueille ces 18 et 19 novembre le 33e sommet des dirigeants de l'APEC"
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "slot": "midi",
-      "file": "editions/2026-11-17-midi.json",
-      "essentiel": "Génocide des Tutsi : le procès de Madjaliwa Safari s'ouvre devant la cour d'assises spéciale de Paris, pour un mois d'audience",
-      "term": "Trentième indivisible",
-      "rubriques": [
-        "PLFSS 2027 : dans la nuit, le Sénat supprime par 329 voix contre zéro le gel des pensions supérieures à 1 260 euros",
-        "CJUE, 5 nov. 2026, Ponner, C-716/24 : une insolvabilité ouverte hors de l'Union ne fait pas obstacle à l'ordonnance européenne de saisie conservatoire des comptes",
-        "Augmentation de capital réservée en SAS : le comité juridique de l'ANSA admet que les bénéficiaires signent l'acte unanime",
-        "17 novembre 1558 : à la mort de Marie Tudor, Élisabeth Ire devient reine d'Angleterre",
-        "Ordonnance sur requête de l'article 145 : trois mois pour l'exécuter à peine de caducité, un mois pour en demander la rétractation",
-        "Salaires dans la fonction publique : journée de grève et de manifestations ce 17 novembre, trains régionaux perturbés et stations de métro fermées à Paris"
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "slot": "matin",
-      "file": "editions/2026-11-17-matin.json",
-      "essentiel": "Assassinat de Brahim Kessaci : la cour d'assises des Bouches-du-Rhône condamne Amine Oualane et Karim Harrat à la réclusion criminelle à perpétuité",
-      "term": "Effet négatif du principe compétence-compétence",
-      "rubriques": [
-        "Officines : l'arrêté du 4 novembre 2026 remplace la liste des marchandises que les pharmaciens peuvent vendre, en vigueur depuis 2002",
-        "Cass. com., 21 oct. 2026, n° 24-22.201 : la clause compromissoire est manifestement inapplicable à l'action du liquidateur en réparation du préjudice collectif",
-        "Mannequin de CRS brûlé à Strasbourg : ce que la loi de 1881 permet, ou non, de poursuivre",
-        "17 novembre 1869 : l'impératrice Eugénie inaugure le canal de Suez à bord de l'Aigle",
-        "Bail commercial : un commandement qui mêle griefs disparates et obligations absentes du bail ne fait pas jouer la clause résolutoire (Cass. 3e civ., 5 nov. 2026, n° 25-15.479)",
-        "Cap-Vert : José Maria Neves réélu dès le premier tour avec 63,8 % des voix, sur fond de 68 % d'abstention"
       ]
     }
   ]

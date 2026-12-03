@@ -1,121 +1,121 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "« Dubaï Papers » : le Parquet national financier requiert six ans d'emprisonnement avec mandat de dépôt à effet différé contre le prince belge Henri de Croÿ",
-    "dek": "Devant le tribunal correctionnel de Paris, où sont jugés depuis début novembre treize prévenus d'une organisation d'évasion fiscale opérant depuis Dubaï, le PNF a présenté Henri de Croÿ comme le concepteur d'un système dont « l'unique but était la fraude fiscale et le blanchiment » ; il réclame en outre la confiscation de nombreux biens immobiliers, cinq ans contre son frère Emmanuel et quatre ans contre l'associée Maria de Fusco, également avec mandat de dépôt différé. La date du délibéré n'est pas encore connue.",
-    "source": "T. corr. Paris, réquisitions du PNF, 30 nov.-1er déc. 2026 · AFP / La Libre",
-    "url": "https://www.lalibre.be/belgique/judiciaire/2026/12/01/dubai-papers-six-ans-de-prison-avec-incarceration-requis-a-paris-contre-le-prince-belge-henri-de-croy-VN4ST55Q7FHLHK774AGT6UYEBE/"
+    "title": "Explosion mortelle sur un site de munitions du Cher : le groupe d'armement KNDS condamné à 120 000 € d'amende pour homicide et blessures involontaires",
+    "dek": "Le 10 mars 2023, l'explosion d'une munition sur le site de La Chapelle-Saint-Ursin avait tué un responsable de tir de 42 ans, père de trois enfants, et laissé un collègue lourdement handicapé. Le tribunal correctionnel de Bourges a suivi mercredi les réquisitions de la procureure Céline Visiédo, qui demandait 120 000 € d'amende contre la personne morale ; à l'audience, la défense avait mis en avant « les libertés prises par les opérateurs », relevées par la Direction générale de l'armement, plutôt qu'une pratique dangereuse tolérée par la hiérarchie.",
+    "source": "T. corr. Bourges, 2 déc. 2026 · ICI Centre-Val de Loire",
+    "url": "https://www.ici.fr/centre-val-de-loire/cher-18/bourges/bourges-l-entreprise-d-armement-knds-devant-le-tribunal-pour-homicide-involontaire-6993970"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Budget 2027 : le Sénat vote le non-remplacement d'un fonctionnaire sur deux partant à la retraite, hors éducation nationale et ministères régaliens",
-      "summary": "Adopté dans la soirée du 1er décembre lors de l'examen de la seconde partie du projet de loi de finances, l'amendement d'Albéric de Montgolfier (LR), rapporteur spécial de la commission des finances, épargne les Armées, la Justice et l'Intérieur et promet jusqu'à 700 millions d'euros d'économies en année pleine — soit environ 23 000 postes —, une mesure jugée inopérante par le ministre David Amiel et de « pur dogmatisme » par la gauche, avant le vote sur l'ensemble prévu le 9 décembre.",
-      "source": "Sénat, PLF 2027, séance du 1er déc. 2026 · Public Sénat",
-      "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-le-non-remplacement-dun-fonctionnaire-sur-deux",
+      "title": "Entraide pénale et extradition : le Conseil des ministres adopte le projet de loi autorisant l'approbation de deux conventions avec les Seychelles",
+      "summary": "Présenté mercredi aux côtés d'un second projet de loi portant sur la coopération sanitaire avec Andorre, le texte doit permettre l'entrée en vigueur d'un cadre bilatéral de demandes d'actes d'enquête et de remise des personnes poursuivies ou condamnées, l'archipel étant une place financière régulièrement citée dans les dossiers de blanchiment ; le même Conseil a délibéré sur un éventuel recours à l'article 49, alinéa 3, pour les textes budgétaires.",
+      "source": "Conseil des ministres, 2 déc. 2026 · Élysée",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/compte-rendu-du-conseil-des-ministres-du-2-decembre-2026",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Avocat en liquidation judiciaire : l'interdiction temporaire d'exercer n'empêche pas la réinscription au tableau pour exercer en société d'exercice libéral, à condition de ne pas en être l'associé unique",
-      "summary": "Saisie par un avocat de La Réunion omis du tableau après sa liquidation judiciaire prononcée en 2021, la Cour de cassation juge, sous l'empire des textes antérieurs au décret du 1er décembre 2023, que l'interdiction d'exercer à titre individuel ne fait pas obstacle à un exercice en SEL, mais qu'une structure unipersonnelle équivaut à un exercice individuel — d'où la validité du refus opposé par le conseil de l'ordre.",
-      "source": "Cass., 12 nov. 2026, n° 25-13.265 · Juriguide",
-      "url": "https://www.juriguide.com/2026/11/14/avocat-liquidation-reinscription-barreau-associe-unique-25-13-265/",
+      "title": "Bois illégal : faute d'identifier la chaîne de ses fournisseurs, l'importateur commet le délit de mise sur le marché de bois non conforme à la diligence raisonnée (Cass. crim., 1er déc. 2026, n° 24-87.111 et 24-84.616)",
+      "summary": "La chambre criminelle rejette les pourvois de deux sociétés importatrices d'ipé brésilien : le règlement bois de l'Union européenne impose à l'opérateur qui met du bois sur le marché un système de diligence raisonnée, et l'impossibilité de retracer la filière d'approvisionnement jusqu'à la parcelle d'exploitation suffit à caractériser l'infraction prévue par le code de l'environnement.",
+      "source": "Cass. crim., 1er déc. 2026 · Cabinet Gossement Avocats",
+      "url": "https://www.gossement-avocats.com/blog/bois-illegal-le-defaut-didentification-de-la-chaine-des-fournisseurs-caracterise-le-delit-de-mise-sur-le-marche-de-bois-non-conforme-au-systeme-de-diligence-raisonnee-cour-de-cassation-crim-1e/",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "Conflits d'intérêts des ministres : la HATVP n'a pas à se prononcer sur le risque pénal, rappelle l'analyse de la décision d'assemblée du Conseil d'État du 29 octobre",
-      "summary": "Annulant partiellement l'avis rendu sur les intérêts d'Éric Lombard, l'assemblée du contentieux (n° 505836) cantonne le contrôle préventif de la Haute Autorité à la recherche d'un conflit d'intérêts susceptible d'affecter, ou de paraître affecter, l'impartialité du ministre, l'appréciation d'une éventuelle prise illégale d'intérêts (art. 432-12 C. pén.) relevant du seul juge pénal — une limite qui ne vaut pas pour le contrôle du pantouflage, et qui invite à dissocier les deux risques dans les observations adressées à la HATVP.",
-      "source": "CE, ass., 29 oct. 2026, n° 505836 · JL Avocats, 25 nov. 2026",
-      "url": "https://www.jlavocats.fr/2026/11/25/hatvp-conflit-interets-ministre-prise-illegale-interets/",
+      "title": "Parasitisme invoqué pour la première fois en appel : L'Essentiel Droit de la propriété intellectuelle analyse les conséquences de l'arrêt du 18 mars 2026",
+      "summary": "Depuis que la chambre commerciale juge que, fondées sur les mêmes faits, l'action en contrefaçon et l'action en concurrence déloyale ou parasitaire tendent aux mêmes fins (n° 24-17.016), la demande en parasitisme présentée devant la cour d'appel échappe à l'irrecevabilité des prétentions nouvelles de l'article 564 du code de procédure civile — à charge pour le demandeur d'individualiser la valeur économique qu'il prétend captée.",
+      "source": "L'Essentiel Droit de la propriété intellectuelle 2026, n° 5 · Lextenso",
+      "url": "https://www.labase-lextenso.fr/l-essentiel-droit-de-la-propriete-intellectuelle/2026-n5/recevabilite-d-une-action-en-parasitisme-formee-pour-la-premiere-fois-en-appel-DPI203s6",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "2 décembre 1823 : dans son message annuel au Congrès, James Monroe déclare les Amériques fermées à toute nouvelle colonisation européenne",
-      "summary": "Rédigée pour l'essentiel par le secrétaire d'État John Quincy Adams, la future « doctrine Monroe » pose trois principes — non-colonisation, non-intervention européenne dans l'hémisphère occidental, abstention américaine dans les affaires de l'Europe — qui, simple déclaration unilatérale dépourvue de toute valeur conventionnelle, deviendront pourtant l'un des piliers les plus durables de la politique étrangère des États-Unis.",
-      "source": "National Archives (Milestone Documents)",
-      "url": "https://www.archives.gov/milestone-documents/monroe-doctrine",
+      "title": "3 décembre 1984 : à Bhopal, une fuite d'isocyanate de méthyle à l'usine d'Union Carbide tue des milliers de personnes dans la nuit",
+      "summary": "Plus d'un demi-million d'habitants sont exposés au nuage toxique échappé d'un réservoir de l'usine de pesticides ; le bilan reste disputé, de près de 3 800 morts selon les chiffres officiels à plus de 15 000 selon d'autres estimations, et la catastrophe se solde en 1989 par une transaction de 470 millions de dollars devant la Cour suprême indienne, avant la condamnation en 2010, pour négligence, de sept anciens cadres de la filiale indienne.",
+      "source": "Encyclopædia Britannica (Bhopal disaster)",
+      "url": "https://www.britannica.com/event/Bhopal-disaster",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Suspension de plein droit de l'autorité parentale : une QPC sur l'article 378-2 du code civil est pendante, les demandes d'intervention sont ouvertes jusqu'au 16 décembre",
-      "summary": "Enregistrée le 25 novembre sous le n° 2026-1242, la question vise la règle selon laquelle la suspension de l'exercice de l'autorité parentale du parent poursuivi ou mis en examen ne cesse qu'avec la décision du juge aux affaires familiales, et non dès sa saisine ; les parties à des instances fondées sur ce texte ont intérêt à saisir le JAF sans attendre et, le cas échéant, à solliciter leur intervention devant le Conseil constitutionnel avant l'échéance.",
-      "source": "Conseil constitutionnel, affaire n° 2026-1242 QPC · Kohen Avocats",
-      "url": "https://kohenavocats.com/suspension-autorite-parentale-mise-en-examen-qpc-article-378-2/",
+      "title": "Distribution sélective ou franchise : un constat d'achat sur internet peut établir la vente en ligne interdite par le contrat (Cass. com., 2 déc. 2026, n° 23-19.516, publié)",
+      "summary": "La chambre commerciale admet la valeur probante du constat dressé par un commissaire de justice lors d'une commande passée par un tiers acheteur sur le site marchand litigieux, et censure partiellement l'arrêt qui l'avait écarté, avec renvoi devant la cour d'appel de Bordeaux — un mode de preuve à préparer avec soin, en veillant à l'indépendance du tiers acheteur et à la traçabilité de chaque étape de la commande.",
+      "source": "Cass. com., 2 déc. 2026, n° 23-19.516 · Kohen Avocats",
+      "url": "https://kohenavocats.fr/2026/12/03/constat-achat-internet-prouver-franchiseur-vend-en-ligne-malgre-interdiction/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Automobile : Ford arrêtera la production de véhicules dans son usine de Cologne en juin 2028, après y avoir investi près de deux milliards de dollars dans l'électrique",
-      "summary": "Le constructeur invoque des coûts que les Explorer et Capri électriques assemblés à Cologne-Niehl ne couvrent pas face à la concurrence chinoise ; la fabrication de pièces, le développement et les ventes, qui emploient environ 5 000 personnes, sont maintenus sur ce site ouvert en 1931.",
-      "source": "La Libre, 2 déc. 2026",
-      "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/02/lusine-de-cologne-va-fermer-ford-trop-cher-par-rapport-aux-chinois-qui-beneficient-dun-cout-inferieur-de-10-000-euros-par-vehicule-KZZ4QXPMUNABDL3ZOUNERZNRR4/",
+      "title": "Fonction publique : 5,8 millions d'agents appelés à élire leurs représentants, le vote électronique s'ouvre ce jeudi à 8 heures dans la fonction publique de l'État",
+      "summary": "Dans les administrations de l'État, le vote par internet est désormais la règle et se tient jusqu'au 10 décembre à 17 heures, le vote à l'urne ou par correspondance restant dérogatoire ; dans les versants territorial et hospitalier, le scrutin se clôt le même jour, et la répartition des sièges, qui fixe la représentativité des syndicats pour quatre ans, sera publiée à partir du 11 décembre.",
+      "source": "DGAFP · fonction-publique.gouv.fr",
+      "url": "https://www.fonction-publique.gouv.fr/dialogue-social-et-representation/les-elections-professionnelles-2026",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Fongibilité asymétrique",
-    "subtitle": "Finances publiques · Art. 7 de la loi organique relative aux lois de finances (LOLF) du 1er août 2001",
-    "defShort": "Règle de gestion budgétaire selon laquelle, à l'intérieur d'un programme, les crédits sont librement redéployables d'une nature de dépense à l'autre, à une exception près : les crédits de personnel peuvent abonder les autres dépenses, mais ne peuvent jamais être abondés par elles.",
+    "term": "Mini-abus de droit",
+    "subtitle": "Droit fiscal · Article L. 64 A du Livre des procédures fiscales",
+    "defShort": "Procédure de répression des abus de droit, issue de la loi de finances pour 2019, qui permet à l'administration d'écarter les actes ayant pour motif principal — et non plus exclusif — d'éluder ou d'atténuer l'impôt, en recherchant le bénéfice d'une application littérale des textes à l'encontre des objectifs poursuivis par leurs auteurs.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "La LOLF a remplacé le vote des crédits par chapitre par un vote par mission, les crédits étant répartis en programmes confiés à un responsable. Au sein d'un programme, la répartition par titres (personnel, fonctionnement, investissement, intervention…) n'est qu'indicative : c'est la fongibilité, contrepartie de la responsabilité du gestionnaire, jugé sur ses résultats plutôt que sur l'usage de chaque ligne. Elle est dite asymétrique parce qu'elle ne joue que dans un sens pour les dépenses de personnel (titre 2)."
+        "body": "L'abus de droit « classique » de l'article L. 64 du LPF suppose un but exclusivement fiscal : il suffit que l'opération réponde à un intérêt économique, patrimonial ou familial, même accessoire, pour échapper à la requalification. L'article L. 64 A abaisse ce seuil : l'acte peut être écarté dès lors que la recherche d'un avantage fiscal en est le motif principal, à condition — comme pour l'abus de droit par fraude à la loi — que l'avantage soit obtenu à l'encontre des objectifs poursuivis par les auteurs du texte. D'où l'expression doctrinale de « mini-abus de droit »."
       },
       {
-        "h": "Fondement",
-        "body": "L'article 7, II, de la LOLF dispose que les crédits ouverts sur le titre des dépenses de personnel de chaque programme constituent le plafond des dépenses de cette nature. Le gestionnaire peut donc utiliser des crédits de personnel non consommés pour acheter du matériel ou subventionner un partenaire ; l'inverse lui est interdit. S'y ajoute, par ministère, un plafond des autorisations d'emplois exprimé en équivalents temps plein travaillé (art. 7, III), voté par le Parlement."
+        "h": "Fondement et application dans le temps",
+        "body": "Introduit par l'article 109 de la loi de finances pour 2019, le dispositif s'applique aux actes passés à compter du 1er janvier 2020, pour les rectifications notifiées à compter du 1er janvier 2021. Le contribuable peut, en cas de désaccord, solliciter l'avis du comité de l'abus de droit fiscal, et sécuriser une opération en amont par la voie du rescrit. Pour l'impôt sur les sociétés, il coexiste avec la clause anti-abus générale de l'article 205 A du CGI, transposant la directive ATAD, qui raisonne en termes d'« objectif principal ou d'un des objectifs principaux »."
       },
       {
-        "h": "Pourquoi cette asymétrie",
-        "body": "La masse salariale est la dépense la plus rigide de l'État : un recrutement de fonctionnaire engage le budget sur plusieurs décennies, pensions comprises. Interdire de gonfler le titre 2 à partir d'économies de fonctionnement empêche qu'une marge ponctuelle se transforme en charge permanente, et protège l'autorisation parlementaire sur l'emploi public. La règle a été maintenue par la loi organique du 28 décembre 2021, qui a modernisé la LOLF."
+        "h": "Ce qui le distingue de l'abus de droit",
+        "body": "La différence tient d'abord au critère du but, mais aussi au régime des sanctions : la majoration de 80 % de l'article 1729 du CGI vise l'abus de droit au sens de l'article L. 64, non celui de l'article L. 64 A. Le redressement fondé sur le mini-abus de droit n'emporte donc par lui-même que l'intérêt de retard, l'administration devant, pour appliquer une pénalité, établir distinctement un manquement délibéré. Le juge apprécie le motif principal au vu de l'ensemble des intérêts en présence, ce qui en fait un contentieux de pesée plus que de qualification."
       },
       {
         "h": "Portée",
-        "body": "La fongibilité ne joue qu'à l'intérieur d'un programme : passer d'un programme à l'autre suppose un virement ou un transfert par décret, dans les limites de l'article 12. Elle éclaire les débats sur l'emploi public, comme le vote par le Sénat du non-remplacement d'un fonctionnaire sur deux : réduire les effectifs agit sur le titre 2 et sur les plafonds d'emplois, et les crédits ainsi libérés peuvent être redéployés vers d'autres dépenses du programme, jamais l'inverse."
+        "body": "La crainte, exprimée lors des débats parlementaires, d'une remise en cause des transmissions patrimoniales usuelles a conduit l'administration à indiquer qu'elle n'entendait pas viser, en principe, la donation de la nue-propriété avec réserve d'usufruit. Le dispositif pèse néanmoins sur l'ingénierie patrimoniale — apports-cessions, holdings interposées, démembrements à visée successorale —, où l'existence d'un intérêt non fiscal réel, mais secondaire, ne suffit plus à mettre l'opération à l'abri."
       }
     ],
-    "seeAlso": "Voir aussi — plafond des autorisations d'emplois (art. 7, III, LOLF) · virement et transfert de crédits (art. 12) · mise en réserve de crédits (art. 51) · principe de spécialité budgétaire · annualité budgétaire"
+    "seeAlso": "Voir aussi — abus de droit par fraude à la loi (art. L. 64 LPF) · abus de droit par fictivité · comité de l'abus de droit fiscal · rescrit abus de droit (art. L. 64 B LPF) · clause anti-abus générale (art. 205 A CGI)"
   },
-  "date": "2026-12-02",
-  "dateShort": "2 déc.",
-  "slot": "midi",
+  "date": "2026-12-03",
+  "dateShort": "3 déc.",
+  "slot": "matin",
   "astro": {
-    "n": 93,
-    "title": "Pourquoi les petits points rouges disparaissent",
-    "subtitle": "Une population abondante dans l'univers jeune, presque absente de l'univers récent : ce que cette raréfaction suggère",
+    "n": 94,
+    "title": "Les petits points rouges proches de nous",
+    "subtitle": "Quelques rares exemplaires de l'univers récent permettent de vérifier de près ce que Webb ne fait qu'entrevoir",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Une raréfaction qui n'est pas une illusion",
-        "body": "Les petits points rouges (jour 88) abondent dans la lumière émise entre six cents millions et un milliard et demi d'années après le Big Bang, puis leur nombre chute. Comme voir loin, c'est voir tôt (jour 5), cela signifie qu'ils ont existé surtout à une époque donnée. On pourrait soupçonner un biais : ne verrait-on que les plus lointains ? C'est l'inverse qui devrait se produire, car un objet plus proche paraît plus brillant et se repère plus facilement. Or les grands relevés du ciel (jour 65) de l'univers proche n'en ont trouvé qu'une poignée d'exemplaires. Un objet proche qui ressemble à une population lointaine s'appelle un analogue local : ici, ils sont rarissimes."
+        "h": "Chercher une signature, pas une image",
+        "body": "Un petit point rouge (jour 88) ne se reconnaît pas à sa forme : de près, il ne ressemble plus à un point. On le reconnaît à sa signature, c'est-à-dire à la combinaison de traits de son spectre (jour 14) : une lumière rouge et une autre plus bleue, des raies élargies (jour 88), très peu de rayons X (jour 70). C'est en passant au crible les archives des grands relevés du ciel (jour 65) que des équipes ont isolé quelques analogues locaux (jour 93), situés à un ou deux milliards d'années-lumière (jour 4) — tout près, à l'échelle de ceux que voit Webb."
       },
       {
-        "h": "Une phase plutôt qu'une espèce",
-        "body": "L'hypothèse du cocon (jour 88) offre une explication simple. Un petit point rouge ne serait pas une sorte d'objet à part, mais une étape : celle où un jeune trou noir grossit rapidement au fond d'un gaz très dense. Cette étape a une fin. Le gaz est soit englouti par le trou noir, soit chassé par l'énergie que libère sa chute (jour 83), selon le mécanisme de la rétroaction (jour 77). Une fois le cocon dissipé, le trou noir apparaît à découvert, comme un noyau actif de galaxie (jour 77) ordinaire ou un quasar (jour 75). Le petit point rouge n'a pas disparu ; il a changé d'apparence."
+        "h": "Ce que la proximité apporte",
+        "body": "Plus proche, un objet nous envoie beaucoup plus de lumière. Son spectre peut donc être décomposé bien plus finement, et des détails invisibles sur les objets lointains apparaissent. Le plus parlant est une raie d'absorption : une couleur précise manque dans la lumière, parce qu'un gaz placé entre la source et nous l'a absorbée (jour 71). Dans ces analogues, des raies d'absorption étroites se superposent aux raies élargies, à la même couleur. Cela indique qu'un gaz dense et relativement calme s'interpose devant la région où le gaz tourne vite."
       },
       {
-        "h": "Ce que l'hypothèse doit encore prouver",
-        "body": "Si chaque objet ne traverse cette phase que brièvement, leur abondance passée suggère qu'une grande part des trous noirs de l'univers jeune y sont passés, à une époque où les galaxies (jour 24) contenaient beaucoup plus de gaz qu'aujourd'hui. Mais il s'agit d'une hypothèse (jour 34) : il faudrait observer des objets saisis en pleine transition, à demi dégagés de leur cocon. Les rares analogues locaux, plus faciles à étudier en détail, sont pour cette raison scrutés de près."
+        "h": "Un indice en faveur du cocon",
+        "body": "C'est précisément ce que prévoit l'hypothèse du cocon (jour 88) : un trou noir en croissance, entouré d'une enveloppe de gaz épaisse qui filtre sa lumière. L'observation ne vaut pas preuve, car rien ne garantit que les analogues proches fonctionnent exactement comme leurs lointains cousins. Mais elle montre qu'un tel cocon existe bien dans au moins certains de ces objets, et elle oriente la recherche des mêmes raies d'absorption dans les spectres de Webb."
       }
     ],
     "keyTerms": [
       {
-        "term": "Analogue local",
-        "def": "Objet de l'univers proche qui ressemble à une population observée surtout à grande distance, et qui permet d'étudier de près ce qu'on ne voit de loin que sommairement."
+        "term": "Raie d'absorption",
+        "def": "Couleur précise qui manque dans le spectre d'une source, parce qu'un gaz situé entre elle et l'observateur a absorbé la lumière à cette couleur ; elle renseigne sur ce gaz interposé."
       }
     ],
-    "recap": "Les petits points rouges se raréfient réellement dans l'univers récent ; l'explication la plus simple en fait une phase passagère de la croissance des trous noirs, qui prend fin quand le cocon de gaz est englouti ou dispersé.",
-    "next": "Demain — les analogues locaux à l'examen : ce que révèlent les rares petits points rouges proches de nous."
+    "recap": "Les rares petits points rouges proches, mieux observables, montrent des raies d'absorption qui trahissent un gaz dense devant le trou noir : un indice concret en faveur de l'hypothèse du cocon.",
+    "next": "Demain — pourquoi un gaz très dense peut rendre une source plus rouge sans la cacher tout à fait."
   }
 }

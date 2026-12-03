@@ -1,0 +1,28 @@
+{
+  "n": 94,
+  "title": "Les petits points rouges proches de nous",
+  "subtitle": "Quelques rares exemplaires de l'univers récent permettent de vérifier de près ce que Webb ne fait qu'entrevoir",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Chercher une signature, pas une image",
+      "body": "Un petit point rouge (jour 88) ne se reconnaît pas à sa forme : de près, il ne ressemble plus à un point. On le reconnaît à sa signature, c'est-à-dire à la combinaison de traits de son spectre (jour 14) : une lumière rouge et une autre plus bleue, des raies élargies (jour 88), très peu de rayons X (jour 70). C'est en passant au crible les archives des grands relevés du ciel (jour 65) que des équipes ont isolé quelques analogues locaux (jour 93), situés à un ou deux milliards d'années-lumière (jour 4) — tout près, à l'échelle de ceux que voit Webb."
+    },
+    {
+      "h": "Ce que la proximité apporte",
+      "body": "Plus proche, un objet nous envoie beaucoup plus de lumière. Son spectre peut donc être décomposé bien plus finement, et des détails invisibles sur les objets lointains apparaissent. Le plus parlant est une raie d'absorption : une couleur précise manque dans la lumière, parce qu'un gaz placé entre la source et nous l'a absorbée (jour 71). Dans ces analogues, des raies d'absorption étroites se superposent aux raies élargies, à la même couleur. Cela indique qu'un gaz dense et relativement calme s'interpose devant la région où le gaz tourne vite."
+    },
+    {
+      "h": "Un indice en faveur du cocon",
+      "body": "C'est précisément ce que prévoit l'hypothèse du cocon (jour 88) : un trou noir en croissance, entouré d'une enveloppe de gaz épaisse qui filtre sa lumière. L'observation ne vaut pas preuve, car rien ne garantit que les analogues proches fonctionnent exactement comme leurs lointains cousins. Mais elle montre qu'un tel cocon existe bien dans au moins certains de ces objets, et elle oriente la recherche des mêmes raies d'absorption dans les spectres de Webb."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Raie d'absorption",
+      "def": "Couleur précise qui manque dans le spectre d'une source, parce qu'un gaz situé entre elle et l'observateur a absorbé la lumière à cette couleur ; elle renseigne sur ce gaz interposé."
+    }
+  ],
+  "recap": "Les rares petits points rouges proches, mieux observables, montrent des raies d'absorption qui trahissent un gaz dense devant le trou noir : un indice concret en faveur de l'hypothèse du cocon.",
+  "next": "Demain — pourquoi un gaz très dense peut rendre une source plus rouge sans la cacher tout à fait."
+}

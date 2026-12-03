@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02",
-  "count": 93,
+  "updated": "2026-12-03",
+  "count": 94,
   "lessons": [
     {
       "n": 1,
@@ -803,6 +803,14 @@
       "title": "Pourquoi les petits points rouges disparaissent",
       "terms": [
         "Analogue local"
+      ]
+    },
+    {
+      "n": 94,
+      "file": "astro/lessons/094-les-analogues-locaux-a-l-examen.json",
+      "title": "Les petits points rouges proches de nous",
+      "terms": [
+        "Raie d'absorption"
       ]
     }
   ]
