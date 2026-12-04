@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "count": 94,
+  "updated": "2026-12-04",
+  "count": 95,
   "lessons": [
     {
       "n": 1,
@@ -811,6 +811,14 @@
       "title": "Les petits points rouges proches de nous",
       "terms": [
         "Raie d'absorption"
+      ]
+    },
+    {
+      "n": 95,
+      "file": "astro/lessons/095-un-gaz-dense-rougit-sans-cacher.json",
+      "title": "Un gaz assez dense pour rougir la lumière",
+      "terms": [
+        "Photosphère"
       ]
     }
   ]

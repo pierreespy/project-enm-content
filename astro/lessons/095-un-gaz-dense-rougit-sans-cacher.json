@@ -1,0 +1,28 @@
+{
+  "n": 95,
+  "title": "Un gaz assez dense pour rougir la lumière",
+  "subtitle": "Comment une enveloppe de gaz épaisse transforme la lumière d'un trou noir au lieu de simplement l'éteindre",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Absorber, puis rendre",
+      "body": "Un nuage de poussière (jour 72) rougit une source en arrêtant surtout sa lumière bleue : ce qui passe est ce qui reste. Un gaz très dense agit autrement. La lumière émise près du trou noir ne le traverse pas en ligne droite : elle est absorbée, réémise, déviée par diffusion (jour 91), des milliers de fois. À chaque étape, l'énergie se partage avec le gaz, qui s'échauffe. La lumière n'est donc pas perdue, elle est transformée : le gaz absorbe le rayonnement du trou noir et le restitue à sa propre manière."
+    },
+    {
+      "h": "Une surface qui n'en est pas une",
+      "body": "À force d'être absorbée et réémise, la lumière finit par atteindre une couche assez peu dense pour qu'elle s'en échappe librement vers nous. Cette couche s'appelle la photosphère : c'est la profondeur au-delà de laquelle on ne voit plus rien. Le Soleil en a une ; ce que nous appelons sa surface n'est pas une paroi solide, mais simplement l'endroit d'où sa lumière s'évade. Ce que l'observateur reçoit porte alors la marque de cette couche, et non de la source cachée au centre."
+    },
+    {
+      "h": "Pourquoi le résultat est rouge",
+      "body": "Or la couleur d'un corps chaud dit sa température (jour 13). Le voisinage du trou noir est extraordinairement chaud et brille surtout dans le bleu et au-delà. La photosphère de l'enveloppe, bien plus éloignée et plus froide, rayonne à quelques milliers de degrés, comme une étoile ordinaire : elle paraît donc rouge. Le petit point rouge (jour 88) serait ainsi un trou noir habillé d'une fausse surface d'étoile. L'idée explique sa couleur et le peu de rayons X (jour 70) qui s'en échappent ; il reste à comprendre ce qui maintient une enveloppe aussi dense."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Photosphère",
+      "def": "Couche d'un astre ou d'une enveloppe de gaz d'où la lumière s'échappe librement vers l'extérieur ; c'est elle que l'on voit, et sa température fixe la couleur observée."
+    }
+  ],
+  "recap": "Un gaz très dense ne se contente pas d'arrêter la lumière d'un trou noir : il l'absorbe et la réémet depuis sa propre photosphère, plus froide, ce qui donne une lumière rouge semblable à celle d'une étoile.",
+  "next": "Demain — l'« étoile-trou noir » : ce qui pourrait maintenir une enveloppe aussi dense autour d'un trou noir en croissance."
+}

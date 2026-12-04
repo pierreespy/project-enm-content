@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Homme handicapé ligoté et jeté vivant d'un pont dans la Dordogne : la cour d'assises de Périgueux condamne le principal accusé à 25 ans de réclusion criminelle, son complice à 18 ans",
+    "dek": "Dans la nuit du 27 au 28 janvier 2023, Dimitri Camey, placé sous curatelle renforcée, avait été ligoté puis précipité vivant depuis le pont de Couze-et-Saint-Front ; son corps avait été retrouvé un mois plus tard au barrage de Tuilières. Jeudi, la cour d'assises de la Dordogne a retenu l'assassinat, écartant la requalification en meurtre plaidée par la défense, assorti la peine du principal accusé d'une sûreté des deux tiers et prononcé contre le second, son « bras armé », une peine supérieure aux 16 ans requis ; la troisième accusée, poursuivie pour non-empêchement de crime, a été acquittée, comme l'avait demandé le parquet.",
+    "source": "Cour d'assises de la Dordogne, 3 déc. 2026 · franceinfo",
+    "url": "https://www.franceinfo.fr/faits-divers/justice-proces/25-ans-de-reclusion-criminelle-pour-le-principal-accuse-de-l-assassinat-d-un-homme-handicape-jete-d-un-pont-en-dordogne_8313171.html"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Niche écologiste : l'Assemblée adopte à l'unanimité la proposition de loi Gustave sur la traite et l'esclavage, le « congé climatique » retiré face au risque d'obstruction",
+      "summary": "Sur dix textes inscrits jeudi, le groupe Écologiste et social en a fait adopter quatre — une résolution sur le cancer du sein, la proposition de loi relative aux réparations de la traite et de l'esclavage en première lecture, l'indemnisation des dégâts de la sécheresse en deuxième lecture malgré l'opposition du Gouvernement, et un « panier alimentaire à prix coûtant » —, tandis que le rapporteur Damien Girard a retiré la proposition n° 3128 créant un droit de retrait spécifique en vigilance canicule et cinq jours de congé climatique, devant l'afflux d'amendements.",
+      "source": "Assemblée nationale, séance du 3 déc. 2026 · AFP / Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/assemblee-quatre-succes-pour-les-ecologistes-dont-une-mesure-sur-le-pouvoir-d-achat-b320a9ce6a2ad7c0817433e71702e59f",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "SARL : à l'égard des tiers, la méconnaissance de l'intérêt social, même manifeste, n'est pas par elle-même une cause de nullité des engagements du gérant (Cass. com., 7 oct. 2026, n° 25-16.403, B)",
+      "summary": "Saisie par une SARL qui, par son nouveau gérant, demandait l'annulation d'un prêt participatif souscrit par l'ancien au profit d'une autre société, la chambre commerciale rejette le pourvoi : l'opération étant conforme à l'objet social et assortie d'une contrepartie — les fonds ayant été remis à la société —, la contrariété à l'intérêt social ne suffit pas, solution qui prolonge en dehors des sûretés pour autrui la jurisprudence de 2019 et s'adosse à l'article L. 223-18 du code de commerce.",
+      "source": "Cass. com., 7 oct. 2026, n° 25-16.403 · Fiducial, actualités au 3 déc. 2026",
+      "url": "https://www.fiducial.fr/Articles-et-dossiers/actualites-au-3-decembre-2026",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "Numérique judiciaire : des progrès, mais les retards s'accumulent, constate le rapporteur pour avis du Sénat sur le budget de la justice pour 2027",
+      "summary": "Malgré 40 millions d'euros de crédits supplémentaires annoncés pour 2027, le sénateur rapporteur regrette que le plan de « choc numérique » du ministère ne soit décrit qu'en termes imprécis dans les documents budgétaires, et pointe les chantiers applicatifs dont le calendrier ne cesse de glisser.",
+      "source": "Dalloz actualité, 3 déc. 2026 · Gabriel Thierry",
+      "url": "https://www.dalloz-actualite.fr/flash/numerique-judiciaire-des-progres-mais-retards-s-accumulent",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "4 décembre 1829 : au Bengale, le gouverneur général William Bentinck interdit le sati, l'immolation des veuves sur le bûcher de leur mari",
+      "summary": "La Bengal Sati Regulation (Regulation XVII de 1829) qualifie la pratique d'homicide punissable par les juridictions pénales, au terme d'une campagne menée notamment par le réformateur Ram Mohan Roy ; contestée jusque devant le Conseil privé à Londres, qui rejette en 1832 l'appel des défenseurs du rite, elle est étendue aux présidences de Madras et de Bombay l'année suivante.",
+      "source": "Encyclopædia Britannica (suttee)",
+      "url": "https://www.britannica.com/topic/suttee",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Virement émis à temps mais reçu après l'échéance : le paiement ne vaut qu'à la réception des fonds par la banque du créancier, et le débiteur d'argent ne peut invoquer la force majeure",
+      "summary": "Pour échapper à la clause résolutoire ou aux pénalités de retard, il appartient au débiteur de prouver, par ses pièces bancaires, la date d'arrivée des fonds et non celle de l'ordre de virement ; en sens inverse, le créancier doit se souvenir que les intérêts moratoires ne courent qu'à compter de la mise en demeure, et la pénalité contractuelle, sauf inexécution définitive, qu'après celle-ci.",
+      "source": "Kohen Avocats, 3 déc. 2026",
+      "url": "https://kohenavocats.fr/2026/12/03/virement-emis-recu-apres-echeance-retard-de-paiement-penalites/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Otan : à la réunion des ministres des Affaires étrangères à Bruxelles, Marco Rubio prévient que les États-Unis vont continuer à réduire leur présence militaire en Europe",
+      "summary": "Le secrétaire d'État américain, qui participait aussi à un Conseil Otan-Ukraine en présence de la haute représentante Kaja Kallas, a appelé les Européens à assumer une part croissante de leur défense conventionnelle, sur fond de frappes russes continues sur Kiev.",
+      "source": "RTBF · Otan, réunion ministérielle de Bruxelles",
+      "url": "https://www.rtbf.be/article/les-etats-unis-vont-continuer-a-reduire-leur-presence-en-europe-previent-rubio-11728475",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Délégalisation",
+    "subtitle": "Droit constitutionnel · Article 37, alinéa 2, de la Constitution",
+    "defShort": "Procédure par laquelle le Premier ministre fait constater par le Conseil constitutionnel qu'une disposition adoptée en forme législative après 1958 relève en réalité du domaine réglementaire, afin de pouvoir ensuite la modifier ou l'abroger par simple décret.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "La Constitution de 1958 enferme la loi dans les matières énumérées à l'article 34 et confie tout le reste au pouvoir réglementaire autonome (art. 37, al. 1er). Mais le Parlement déborde souvent de son domaine, et le Gouvernement le laisse faire. Le texte voté garde alors force de loi : le Premier ministre ne peut y toucher par décret qu'après avoir obtenu sa « délégalisation », dite aussi « déclassement ». La décision du Conseil constitutionnel n° 2026-343 L du 3 décembre 2026, qui juge réglementaire l'article L. 611-5 du code de l'aviation civile relatif aux redevances de sécurité et de sûreté, en est la dernière illustration."
+      },
+      {
+        "h": "Mécanisme",
+        "body": "Le régime dépend de la date du texte. Pour les dispositions de forme législative antérieures à l'entrée en vigueur de la Constitution, un décret pris après avis du Conseil d'État suffit. Pour les dispositions postérieures, le Premier ministre doit saisir le Conseil constitutionnel, qui statue dans le délai d'un mois (ordonnance n° 58-1067 du 7 novembre 1958, art. 24 à 26) par une décision numérotée « L ». Le Conseil ne contrôle pas la conformité du texte à la Constitution : il se borne à qualifier sa nature, en recherchant si la disposition touche un principe fondamental ou une règle que l'article 34 réserve au législateur."
+      },
+      {
+        "h": "À ne pas confondre",
+        "body": "La délégalisation intervient a posteriori, sur un texte en vigueur. L'article 41 organise au contraire un contrôle a priori : en cours de procédure, le Gouvernement ou le président de l'assemblée saisie peut opposer l'irrecevabilité à une proposition ou un amendement qui empiète sur le règlement. Depuis la décision « Blocage des prix » du 30 juillet 1982 (n° 82-143 DC), l'empiètement de la loi sur le domaine réglementaire n'est pas en lui-même inconstitutionnel : l'article 37 ouvre au Gouvernement une faculté, non une sanction. En 2005 (n° 2005-512 DC, loi Fillon), le Conseil a toutefois inauguré un « déclassement préventif » en relevant d'office, lors du contrôle d'une loi, des dispositions de nature réglementaire."
+      },
+      {
+        "h": "Portée",
+        "body": "Outil discret mais constant de la légistique, la délégalisation accompagne en pratique les recodifications et les réformes par décret : elle permet au Gouvernement de reprendre la main sur des règles techniques — tarifs, procédures, organisation administrative — figées dans la loi par commodité. Elle ne joue en revanche que dans un sens : le déclassement ne fait que rendre au pouvoir réglementaire une compétence qui était la sienne, et le décret pris ensuite reste soumis au contrôle du juge administratif."
+      }
+    ],
+    "seeAlso": "Voir aussi — irrecevabilité de l'article 41 · pouvoir réglementaire autonome (art. 37, al. 1er) · domaine de la loi (art. 34) · incompétence négative · codification à droit constant"
+  },
+  "date": "2026-12-04",
+  "dateShort": "4 déc.",
+  "slot": "matin"
+}

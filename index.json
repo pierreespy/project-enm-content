@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-03",
-  "updatedSlot": "midi",
-  "count": 32,
+  "updated": "2026-12-04",
+  "updatedSlot": "matin",
+  "count": 31,
   "editions": [
+    {
+      "date": "2026-12-04",
+      "slot": "matin",
+      "file": "editions/2026-12-04-matin.json",
+      "essentiel": "Homme handicapé ligoté et jeté vivant d'un pont dans la Dordogne : la cour d'assises de Périgueux condamne le principal accusé à 25 ans de réclusion criminelle, son complice à 18 ans",
+      "term": "Délégalisation",
+      "rubriques": [
+        "Niche écologiste : l'Assemblée adopte à l'unanimité la proposition de loi Gustave sur la traite et l'esclavage, le « congé climatique » retiré face au risque d'obstruction",
+        "SARL : à l'égard des tiers, la méconnaissance de l'intérêt social, même manifeste, n'est pas par elle-même une cause de nullité des engagements du gérant (Cass. com., 7 oct. 2026, n° 25-16.403, B)",
+        "Numérique judiciaire : des progrès, mais les retards s'accumulent, constate le rapporteur pour avis du Sénat sur le budget de la justice pour 2027",
+        "4 décembre 1829 : au Bengale, le gouverneur général William Bentinck interdit le sati, l'immolation des veuves sur le bûcher de leur mari",
+        "Virement émis à temps mais reçu après l'échéance : le paiement ne vaut qu'à la réception des fonds par la banque du créancier, et le débiteur d'argent ne peut invoquer la force majeure",
+        "Otan : à la réunion des ministres des Affaires étrangères à Bruxelles, Marco Rubio prévient que les États-Unis vont continuer à réduire leur présence militaire en Europe"
+      ]
+    },
     {
       "date": "2026-12-03",
       "slot": "midi",
@@ -451,36 +466,6 @@
         "19 novembre 1863 : à Gettysburg, Abraham Lincoln prononce en deux minutes le discours qui définit la démocratie",
         "Interdiction de sortie du territoire de l'enfant : demander au JAF de la cantonner au seul parent qui présente un risque de déplacement illicite",
         "Golfe : en représailles à une frappe américaine sur l'île de Qeshm, l'Iran vise une base aérienne au Koweït et relance ses tirs sur Bahreïn"
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "slot": "midi",
-      "file": "editions/2026-11-18-midi.json",
-      "essentiel": "« Legal privilege » à la française : deux décrets du 17 novembre 2026 rendent applicable la confidentialité des consultations des juristes d'entreprise",
-      "term": "Exception de nullité perpétuelle",
-      "rubriques": [
-        "Loi de fin de gestion 2026 : rejeté par l'Assemblée, le texte est examiné ce mercredi en séance au Sénat",
-        "MICAS contre des manifestants : par trois jugements du 17 novembre, le tribunal administratif de Paris annule les mesures prises pour les journées de mobilisation sociale",
-        "Prostitution des mineurs : un rapport parlementaire propose de faire peser sur le client la preuve de son ignorance de l'âge",
-        "18 novembre 1626 : Urbain VIII consacre la nouvelle basilique Saint-Pierre de Rome",
-        "Application des peines : le temps passé sous ARSE n'ouvre droit à aucune réduction de peine, et la réincarcération après 2023 fait basculer dans le nouveau régime (Cass. crim., 12 nov. 2026, n° 25-86.840)",
-        "Ukraine : la Commission européenne propose un nouveau prêt de 45 milliards d'euros pour 2027, remboursable par les réparations russes"
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "slot": "matin",
-      "file": "editions/2026-11-18-matin.json",
-      "essentiel": "« Petite martyre de l'A10 » : trente-neuf ans après les faits, la cour d'assises du Loir-et-Cher condamne la mère d'Inass Touloub à vingt ans de réclusion et son père à quinze ans",
-      "term": "Complicité par abstention",
-      "rubriques": [
-        "Cybersécurité : l'Assemblée adopte par 464 voix contre 64 le projet de loi « Résilience » qui transpose la directive NIS 2",
-        "Colocation à baux multiples : la surface minimale de décence s'apprécie sur les seules parties privatives du locataire (Cass. 3e civ., 1er oct. 2026, n° 25-15.395)",
-        "SMIC relevé de 1,6 % au 1er décembre : un « coup de pouce » hors calendrier qui interroge",
-        "18 novembre 1803 : à Vertières, l'armée de Dessalines défait le corps expéditionnaire de Rochambeau",
-        "Caducité de la déclaration d'appel : la deuxième chambre civile rappelle l'exigence d'une force majeure insurmontable au sens de l'article 910-3 du CPC",
-        "Shenzhen accueille ces 18 et 19 novembre le 33e sommet des dirigeants de l'APEC"
       ]
     }
   ]
