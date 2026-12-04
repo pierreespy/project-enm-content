@@ -1,95 +1,95 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Homme handicapé ligoté et jeté vivant d'un pont dans la Dordogne : la cour d'assises de Périgueux condamne le principal accusé à 25 ans de réclusion criminelle, son complice à 18 ans",
-    "dek": "Dans la nuit du 27 au 28 janvier 2023, Dimitri Camey, placé sous curatelle renforcée, avait été ligoté puis précipité vivant depuis le pont de Couze-et-Saint-Front ; son corps avait été retrouvé un mois plus tard au barrage de Tuilières. Jeudi, la cour d'assises de la Dordogne a retenu l'assassinat, écartant la requalification en meurtre plaidée par la défense, assorti la peine du principal accusé d'une sûreté des deux tiers et prononcé contre le second, son « bras armé », une peine supérieure aux 16 ans requis ; la troisième accusée, poursuivie pour non-empêchement de crime, a été acquittée, comme l'avait demandé le parquet.",
-    "source": "Cour d'assises de la Dordogne, 3 déc. 2026 · franceinfo",
-    "url": "https://www.franceinfo.fr/faits-divers/justice-proces/25-ans-de-reclusion-criminelle-pour-le-principal-accuse-de-l-assassinat-d-un-homme-handicape-jete-d-un-pont-en-dordogne_8313171.html"
+    "title": "Détention provisoire d'un parent : le Conseil constitutionnel impose l'enquête sociale préalable même si l'autorité parentale est partagée et même en matière criminelle",
+    "dek": "Saisi par la chambre criminelle, le Conseil censure ce vendredi les deux restrictions de l'article 145-5 du code de procédure pénale, qui ne prévoyait l'enquête sur la situation de l'enfant de seize ans au plus que lorsque le parent mis en examen pour un délit exerçait seul l'autorité parentale. L'abrogation prend effet à la publication de la décision, sans pouvoir être invoquée contre les placements en détention antérieurs, le Conseil relevant que, selon la Cour de cassation, l'absence d'enquête n'est pas une cause de nullité.",
+    "source": "Cons. const., 4 déc. 2026, n° 2026-1235 QPC",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261235QPC.htm"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Niche écologiste : l'Assemblée adopte à l'unanimité la proposition de loi Gustave sur la traite et l'esclavage, le « congé climatique » retiré face au risque d'obstruction",
-      "summary": "Sur dix textes inscrits jeudi, le groupe Écologiste et social en a fait adopter quatre — une résolution sur le cancer du sein, la proposition de loi relative aux réparations de la traite et de l'esclavage en première lecture, l'indemnisation des dégâts de la sécheresse en deuxième lecture malgré l'opposition du Gouvernement, et un « panier alimentaire à prix coûtant » —, tandis que le rapporteur Damien Girard a retiré la proposition n° 3128 créant un droit de retrait spécifique en vigilance canicule et cinq jours de congé climatique, devant l'afflux d'amendements.",
-      "source": "Assemblée nationale, séance du 3 déc. 2026 · AFP / Boursorama",
-      "url": "https://www.boursorama.com/actualite-economique/actualites/assemblee-quatre-succes-pour-les-ecologistes-dont-une-mesure-sur-le-pouvoir-d-achat-b320a9ce6a2ad7c0817433e71702e59f",
+      "title": "Nouveau projet de loi « DADUE » : sous un texte d'adaptation au droit de l'Union d'apparence technique, son article 15 révise le secret des sources des journalistes",
+      "summary": "Pierre Januel relève que ce nouveau projet de loi portant diverses dispositions d'adaptation au droit de l'Union s'ajoute à un précédent qui attend depuis près d'un an son inscription à l'ordre du jour de l'Assemblée, si bien que son examen avant la suspension des travaux parlementaires de mars reste incertain.",
+      "source": "Dalloz actualité, 4 déc. 2026 · Pierre Januel",
+      "url": "https://www.dalloz-actualite.fr/flash/un-nouveau-dadue-et-une-reforme-du-secret-des-sources",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "SARL : à l'égard des tiers, la méconnaissance de l'intérêt social, même manifeste, n'est pas par elle-même une cause de nullité des engagements du gérant (Cass. com., 7 oct. 2026, n° 25-16.403, B)",
-      "summary": "Saisie par une SARL qui, par son nouveau gérant, demandait l'annulation d'un prêt participatif souscrit par l'ancien au profit d'une autre société, la chambre commerciale rejette le pourvoi : l'opération étant conforme à l'objet social et assortie d'une contrepartie — les fonds ayant été remis à la société —, la contrariété à l'intérêt social ne suffit pas, solution qui prolonge en dehors des sûretés pour autrui la jurisprudence de 2019 et s'adosse à l'article L. 223-18 du code de commerce.",
-      "source": "Cass. com., 7 oct. 2026, n° 25-16.403 · Fiducial, actualités au 3 déc. 2026",
-      "url": "https://www.fiducial.fr/Articles-et-dossiers/actualites-au-3-decembre-2026",
+      "title": "Meurtre d'un auto-stoppeur kanak sur la Savexpress : la cour d'assises de Nouvelle-Calédonie prononce 30 ans de réclusion criminelle et retient le mobile raciste",
+      "summary": "Jugé pour avoir abattu en juin 2021 à Dumbéa un auto-stoppeur sans lien avec le meurtre de son propre frère, commis un mois plus tôt à Ducos, l'accusé principal voit retenue la circonstance aggravante de racisme qu'il contestait, tandis que son neveu, qui conduisait le véhicule, est acquitté du chef de complicité de meurtre.",
+      "source": "Cour d'assises de Nouvelle-Calédonie, 4 déc. 2026 · Nouvelle-Calédonie La 1ère",
+      "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/meurtre-d-un-auto-stoppeur-kanak-sur-la-savexpress-30-ans-de-reclusion-criminelle-le-mobile-raciste-retenu-1764311.html",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "Numérique judiciaire : des progrès, mais les retards s'accumulent, constate le rapporteur pour avis du Sénat sur le budget de la justice pour 2027",
-      "summary": "Malgré 40 millions d'euros de crédits supplémentaires annoncés pour 2027, le sénateur rapporteur regrette que le plan de « choc numérique » du ministère ne soit décrit qu'en termes imprécis dans les documents budgétaires, et pointe les chantiers applicatifs dont le calendrier ne cesse de glisser.",
-      "source": "Dalloz actualité, 3 déc. 2026 · Gabriel Thierry",
-      "url": "https://www.dalloz-actualite.fr/flash/numerique-judiciaire-des-progres-mais-retards-s-accumulent",
+      "title": "« Loi Sapin 2 : 10 ans après » (3) : Marie-Laure Pedamon confronte le dispositif anticorruption français au FCPA américain et au UK Bribery Act",
+      "summary": "Troisième volet de la série de Dalloz actualité consacrée au dixième anniversaire de la loi du 9 décembre 2016, l'étude se demande si la France a rattrapé les standards internationaux qui avaient inspiré la création de l'Agence française anticorruption et de la convention judiciaire d'intérêt public.",
+      "source": "Dalloz actualité, déc. 2026 · Marie-Laure Pedamon",
+      "url": "https://www.dalloz-actualite.fr/flash/loi-sapin-2-10-ans-apres-3-fcpa-uk-bribery-act-france-t-elle-rattrape-standards-internationaux",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "4 décembre 1829 : au Bengale, le gouverneur général William Bentinck interdit le sati, l'immolation des veuves sur le bûcher de leur mari",
-      "summary": "La Bengal Sati Regulation (Regulation XVII de 1829) qualifie la pratique d'homicide punissable par les juridictions pénales, au terme d'une campagne menée notamment par le réformateur Ram Mohan Roy ; contestée jusque devant le Conseil privé à Londres, qui rejette en 1832 l'appel des défenseurs du rite, elle est étendue aux présidences de Madras et de Bombay l'année suivante.",
-      "source": "Encyclopædia Britannica (suttee)",
-      "url": "https://www.britannica.com/topic/suttee",
+      "title": "4 décembre 1563 : clôture du concile de Trente, dont le décret Tametsi impose le mariage devant le curé et des témoins",
+      "summary": "Adopté lors de la vingt-quatrième session pour mettre fin aux mariages clandestins, le décret subordonne la validité de l'union à sa célébration publique ; faute de réception des décrets conciliaires par la monarchie gallicane, c'est l'ordonnance de Blois de 1579 qui en reprend les exigences en droit français.",
+      "source": "Encyclopædia Britannica (Council of Trent)",
+      "url": "https://www.britannica.com/event/Council-of-Trent",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Virement émis à temps mais reçu après l'échéance : le paiement ne vaut qu'à la réception des fonds par la banque du créancier, et le débiteur d'argent ne peut invoquer la force majeure",
-      "summary": "Pour échapper à la clause résolutoire ou aux pénalités de retard, il appartient au débiteur de prouver, par ses pièces bancaires, la date d'arrivée des fonds et non celle de l'ordre de virement ; en sens inverse, le créancier doit se souvenir que les intérêts moratoires ne courent qu'à compter de la mise en demeure, et la pénalité contractuelle, sauf inexécution définitive, qu'après celle-ci.",
-      "source": "Kohen Avocats, 3 déc. 2026",
-      "url": "https://kohenavocats.fr/2026/12/03/virement-emis-recu-apres-echeance-retard-de-paiement-penalites/",
+      "title": "Frais de garde d'un animal saisi : après la décision QPC du 4 décembre validant leur mise à la charge du propriétaire, demander l'exonération au juge compétent",
+      "summary": "Le Conseil constitutionnel ayant jugé conforme le principe selon lequel les frais de placement incombent au propriétaire « sauf décision contraire » du juge (n° 2026-1237 QPC), la défense doit désormais porter devant celui-ci, pièces à l'appui, la situation économique du propriétaire et le montant de la facture du refuge pour obtenir une exonération.",
+      "source": "Kohen Avocats · Cons. const., 4 déc. 2026, n° 2026-1237 QPC",
+      "url": "https://kohenavocats.com/frais-garde-animaux-saisis-contester-facture-demander-exoneration-qpc/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Otan : à la réunion des ministres des Affaires étrangères à Bruxelles, Marco Rubio prévient que les États-Unis vont continuer à réduire leur présence militaire en Europe",
-      "summary": "Le secrétaire d'État américain, qui participait aussi à un Conseil Otan-Ukraine en présence de la haute représentante Kaja Kallas, a appelé les Européens à assumer une part croissante de leur défense conventionnelle, sur fond de frappes russes continues sur Kiev.",
-      "source": "RTBF · Otan, réunion ministérielle de Bruxelles",
-      "url": "https://www.rtbf.be/article/les-etats-unis-vont-continuer-a-reduire-leur-presence-en-europe-previent-rubio-11728475",
+      "title": "Indonésie : au moins 62 morts dans les émeutes liées aux revendications papoues, appels internationaux à la retenue",
+      "summary": "Le bilan des violences qui secouent les provinces de Papouasie, où les revendications indépendantistes se heurtent à la présence des forces de sécurité, a fortement augmenté, suscitant des appels au calme, y compris dans le Pacifique voisin.",
+      "source": "Nouvelle-Calédonie La 1ère, 4 déc. 2026",
+      "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/indonesie-38-morts-et-appels-a-la-retenue-apres-des-emeutes-liees-aux-revendications-papoues-1764161.html",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Délégalisation",
-    "subtitle": "Droit constitutionnel · Article 37, alinéa 2, de la Constitution",
-    "defShort": "Procédure par laquelle le Premier ministre fait constater par le Conseil constitutionnel qu'une disposition adoptée en forme législative après 1958 relève en réalité du domaine réglementaire, afin de pouvoir ensuite la modifier ou l'abroger par simple décret.",
+    "term": "Profit subsistant",
+    "subtitle": "Droit des régimes matrimoniaux · Article 1469 du code civil",
+    "defShort": "Valeur que l'investissement d'une masse de biens a procurée à une autre et qui demeure, au jour de la liquidation, dans le patrimoine qui en a bénéficié ; c'est l'une des deux bornes, avec la dépense faite, qui servent à chiffrer une récompense.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "La Constitution de 1958 enferme la loi dans les matières énumérées à l'article 34 et confie tout le reste au pouvoir réglementaire autonome (art. 37, al. 1er). Mais le Parlement déborde souvent de son domaine, et le Gouvernement le laisse faire. Le texte voté garde alors force de loi : le Premier ministre ne peut y toucher par décret qu'après avoir obtenu sa « délégalisation », dite aussi « déclassement ». La décision du Conseil constitutionnel n° 2026-343 L du 3 décembre 2026, qui juge réglementaire l'article L. 611-5 du code de l'aviation civile relatif aux redevances de sécurité et de sûreté, en est la dernière illustration."
+        "body": "Lorsque la communauté a financé un bien propre d'un époux, ou l'inverse, la liquidation donne lieu à une récompense. Le code civil ne se contente pas de rembourser la somme nominale avancée : il compare deux grandeurs, la dépense faite et le profit subsistant, c'est-à-dire l'avantage encore présent dans le patrimoine enrichi au jour où l'on liquide. Le mécanisme corrige l'érosion monétaire et fait profiter (ou pâtir) la masse prêteuse de l'évolution de valeur du bien qu'elle a contribué à acquérir, conserver ou améliorer."
       },
       {
         "h": "Mécanisme",
-        "body": "Le régime dépend de la date du texte. Pour les dispositions de forme législative antérieures à l'entrée en vigueur de la Constitution, un décret pris après avis du Conseil d'État suffit. Pour les dispositions postérieures, le Premier ministre doit saisir le Conseil constitutionnel, qui statue dans le délai d'un mois (ordonnance n° 58-1067 du 7 novembre 1958, art. 24 à 26) par une décision numérotée « L ». Le Conseil ne contrôle pas la conformité du texte à la Constitution : il se borne à qualifier sa nature, en recherchant si la disposition touche un principe fondamental ou une règle que l'article 34 réserve au législateur."
+        "body": "Selon l'article 1469, la récompense est en principe égale à la plus faible des deux sommes. Deux exceptions : elle ne peut être inférieure à la dépense faite quand celle-ci était nécessaire, et elle ne peut être inférieure au profit subsistant quand les fonds ont servi à acquérir, conserver ou améliorer un bien qui se retrouve dans le patrimoine emprunteur. Si le bien a été aliéné avant la liquidation, le profit s'apprécie au jour de l'aliénation ; si un nouveau bien lui a été subrogé, il s'apprécie sur ce nouveau bien. Pour un financement partiel, la jurisprudence retient une évaluation proportionnelle : la fraction de la valeur actuelle du bien correspondant à la part du prix acquittée par la masse prêteuse."
       },
       {
-        "h": "À ne pas confondre",
-        "body": "La délégalisation intervient a posteriori, sur un texte en vigueur. L'article 41 organise au contraire un contrôle a priori : en cours de procédure, le Gouvernement ou le président de l'assemblée saisie peut opposer l'irrecevabilité à une proposition ou un amendement qui empiète sur le règlement. Depuis la décision « Blocage des prix » du 30 juillet 1982 (n° 82-143 DC), l'empiètement de la loi sur le domaine réglementaire n'est pas en lui-même inconstitutionnel : l'article 37 ouvre au Gouvernement une faculté, non une sanction. En 2005 (n° 2005-512 DC, loi Fillon), le Conseil a toutefois inauguré un « déclassement préventif » en relevant d'office, lors du contrôle d'une loi, des dispositions de nature réglementaire."
+        "h": "Points délicats",
+        "body": "Le remboursement par la communauté d'un emprunt ayant servi à acquérir un propre ouvre droit à récompense pour la part en capital, mais non pour les intérêts, analysés en charge de la jouissance du bien, dont les revenus tombent en communauté. Les plus-values dues à la seule conjoncture profitent au profit subsistant, celles dues à l'industrie d'un époux relèvent d'un autre raisonnement. La règle déborde enfin la communauté : l'article 1479 l'étend aux créances entre époux ayant servi à acquérir, conserver ou améliorer un bien, et l'article 1543 la rend applicable en séparation de biens."
       },
       {
         "h": "Portée",
-        "body": "Outil discret mais constant de la légistique, la délégalisation accompagne en pratique les recodifications et les réformes par décret : elle permet au Gouvernement de reprendre la main sur des règles techniques — tarifs, procédures, organisation administrative — figées dans la loi par commodité. Elle ne joue en revanche que dans un sens : le déclassement ne fait que rendre au pouvoir réglementaire une compétence qui était la sienne, et le décret pris ensuite reste soumis au contrôle du juge administratif."
+        "body": "Le profit subsistant est l'un des postes où se jouent les contentieux de liquidation les plus lourds, notamment pour la résidence familiale propre d'un époux remboursée avec des revenus communs. Il oblige le notaire liquidateur et le juge aux affaires familiales à reconstituer, parfois sur des décennies, l'origine des deniers et la proportion financée par chaque masse, la charge de la preuve pesant sur celui qui réclame la récompense."
       }
     ],
-    "seeAlso": "Voir aussi — irrecevabilité de l'article 41 · pouvoir réglementaire autonome (art. 37, al. 1er) · domaine de la loi (art. 34) · incompétence négative · codification à droit constant"
+    "seeAlso": "Voir aussi — récompense (art. 1433 et 1437 C. civ.) · dépense nécessaire · créance entre époux (art. 1479) · remploi et subrogation réelle · déclaration d'emploi"
   },
   "date": "2026-12-04",
   "dateShort": "4 déc.",
-  "slot": "matin",
+  "slot": "midi",
   "astro": {
     "n": 95,
     "title": "Un gaz assez dense pour rougir la lumière",

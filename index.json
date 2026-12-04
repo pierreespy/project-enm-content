@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-04",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-04",
+      "slot": "midi",
+      "file": "editions/2026-12-04-midi.json",
+      "essentiel": "Détention provisoire d'un parent : le Conseil constitutionnel impose l'enquête sociale préalable même si l'autorité parentale est partagée et même en matière criminelle",
+      "term": "Profit subsistant",
+      "rubriques": [
+        "Nouveau projet de loi « DADUE » : sous un texte d'adaptation au droit de l'Union d'apparence technique, son article 15 révise le secret des sources des journalistes",
+        "Meurtre d'un auto-stoppeur kanak sur la Savexpress : la cour d'assises de Nouvelle-Calédonie prononce 30 ans de réclusion criminelle et retient le mobile raciste",
+        "« Loi Sapin 2 : 10 ans après » (3) : Marie-Laure Pedamon confronte le dispositif anticorruption français au FCPA américain et au UK Bribery Act",
+        "4 décembre 1563 : clôture du concile de Trente, dont le décret Tametsi impose le mariage devant le curé et des témoins",
+        "Frais de garde d'un animal saisi : après la décision QPC du 4 décembre validant leur mise à la charge du propriétaire, demander l'exonération au juge compétent",
+        "Indonésie : au moins 62 morts dans les émeutes liées aux revendications papoues, appels internationaux à la retenue"
+      ]
+    },
     {
       "date": "2026-12-04",
       "slot": "matin",
