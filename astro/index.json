@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "count": 95,
+  "updated": "2026-12-05",
+  "count": 96,
   "lessons": [
     {
       "n": 1,
@@ -819,6 +819,14 @@
       "title": "Un gaz assez dense pour rougir la lumière",
       "terms": [
         "Photosphère"
+      ]
+    },
+    {
+      "n": 96,
+      "file": "astro/lessons/096-l-etoile-trou-noir.json",
+      "title": "L'« étoile-trou noir »",
+      "terms": [
+        "Étoile-trou noir"
       ]
     }
   ]

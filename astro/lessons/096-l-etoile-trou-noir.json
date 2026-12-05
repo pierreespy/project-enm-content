@@ -1,0 +1,28 @@
+{
+  "n": 96,
+  "title": "L'« étoile-trou noir »",
+  "subtitle": "Une enveloppe de gaz qui tient debout comme une étoile, mais sans fusion : c'est le trou noir caché au centre qui la soutient",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Le problème à résoudre",
+      "body": "La photosphère (jour 95) explique la couleur rouge d'un petit point rouge (jour 88), à condition qu'une enveloppe de gaz très dense entoure le trou noir. Encore faut-il que cette enveloppe tienne. Livré à lui-même, un gaz aussi massif devrait s'effondrer (jour 18) rapidement et tomber dans le trou noir. S'il reste en place assez longtemps pour qu'on observe des milliers de ces objets, quelque chose doit le retenir. La question est donc la même que pour toute étoile : qu'est-ce qui empêche la gravitation (jour 8) de l'emporter ?"
+    },
+    {
+      "h": "Une étoile sans fusion",
+      "body": "Une étoile ordinaire tient debout par l'équilibre hydrostatique (jour 12) : la pression (jour 10) de son gaz chaud compense le poids des couches supérieures, et c'est la fusion nucléaire (jour 11) de son cœur qui entretient cette chaleur. Dans l'hypothèse de l'étoile-trou noir, le décor est le même, mais le moteur change. Au centre, pas de fusion : un trou noir qui grossit. Le gaz qui tombe vers lui libère une énergie considérable (jour 83). Cette énergie chauffe l'enveloppe par en dessous, et c'est cette chaleur qui, par la pression qu'elle crée, maintient l'ensemble en équilibre."
+    },
+    {
+      "h": "Ce que l'idée explique, et ce qui reste à prouver",
+      "body": "Vu de l'extérieur, un tel objet ressemble à une étoile géante : une photosphère froide, donc rouge, et presque rien qui s'échappe du centre, d'où la rareté des rayons X (jour 70). Le trou noir peut aussi y grossir à un rythme élevé, puisqu'il dispose d'une réserve de gaz à portée immédiate. Mais il s'agit d'une hypothèse (jour 34) récente, formulée pour rendre compte des observations de Webb. Les modèles doivent encore montrer qu'un tel équilibre est stable, et pendant combien de temps."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Étoile-trou noir",
+      "def": "Objet hypothétique formé d'une épaisse enveloppe de gaz en équilibre autour d'un trou noir en croissance, soutenue non par la fusion nucléaire mais par l'énergie libérée par la matière qui tombe vers ce trou noir."
+    }
+  ],
+  "recap": "L'étoile-trou noir est une enveloppe de gaz qui tient debout comme une étoile, mais dont la chaleur vient de la croissance du trou noir central et non de la fusion : une hypothèse qui expliquerait l'apparence des petits points rouges.",
+  "next": "Demain — combien de temps une étoile-trou noir peut durer, et pourquoi cette durée compte pour expliquer l'abondance des petits points rouges."
+}
