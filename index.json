@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-05",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-05",
+      "slot": "midi",
+      "file": "editions/2026-12-05-midi.json",
+      "essentiel": "Corruption d'agent public étranger au Togo : Vincent Bolloré jugé à partir de lundi devant le tribunal correctionnel de Paris, cinq ans après le refus d'homologuer son « plaider-coupable »",
+      "term": "Effet attributif immédiat",
+      "rubriques": [
+        "Projet de loi « Relance logement » : la commission mixte paritaire échoue à sept voix contre sept sur le droit de veto des maires dans l'attribution des logements sociaux",
+        "Surendettement : la saisie-attribution pratiquée avant la recevabilité du dossier reste acquise au créancier, même si la dette est ensuite effacée par un rétablissement personnel (Cass. 2e civ., 19 nov. 2026, n° 24-10.115)",
+        "Présomption d'usage légal des armes et loi « casseurs-payeurs » : le Club des juristes revient sur la mise en garde adressée à la France par le commissaire aux droits de l'homme du Conseil de l'Europe",
+        "Nuit du 5 au 6 décembre 1986 : à Paris, l'étudiant Malik Oussekine meurt sous les coups de policiers « voltigeurs » en marge des manifestations contre le projet Devaquet",
+        "Smic à 12,51 € de l'heure depuis le 1er décembre : vérifier le bulletin de décembre, les minima conventionnels rattrapés et, à défaut, réclamer le rappel de salaire",
+        "Faux échange Macron-Burnham : Paris convoque le chargé d'affaires russe, après la convocation des ambassadeurs français et britannique à Moscou"
+      ]
+    },
     {
       "date": "2026-12-05",
       "slot": "matin",
