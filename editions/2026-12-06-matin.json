@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Frais de campagne du RN : Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, mis en examen pour détournement de fonds publics en bande organisée",
+    "dek": "Entendus vendredi 4 décembre par les juges d'instruction parisiens, les deux hommes ont été mis en examen pour détournement de fonds publics et blanchiment en bande organisée, ainsi que pour escroquerie au préjudice d'une personne publique, puis placés sous contrôle judiciaire. L'information judiciaire, ouverte en juillet 2024, cherche à établir si des imprimeurs ont gonflé leurs factures lors de la présidentielle de 2022 et des législatives afin d'atteindre le plafond du remboursement forfaitaire versé par l'État, et qui a profité des sommes. Frédéric Chatillon, déjà condamné dans l'affaire des kits de campagne de 2012, ne s'est pas exprimé sur le fond ; l'avocate d'Axel Loustau conteste toute surfacturation.",
+    "source": "Parquet de Paris · ICI (France Bleu) · franceinfo, 5 déc. 2026",
+    "url": "https://www.ici.fr/infos/faits-divers-justice/frais-de-campagne-du-rn-frederic-chatillon-et-axel-loustau-mis-en-examen-et-places-sous-controle-judiciaire-2312331"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "RSA et prime d'activité : le décret n° 2026-1129 du 2 décembre 2026 fait entrer la part patronale de la complémentaire santé et de la prévoyance dans les ressources prises en compte",
+      "summary": "Publié au Journal officiel du 5 décembre et en vigueur ce 6 décembre, le texte supprime l'exclusion dont bénéficiait la contribution de l'employeur aux garanties collectives de frais de santé et de prévoyance ; son article 3 ne l'applique toutefois qu'aux ressources perçues à compter du 1er janvier 2027, les chèques-vacances et certaines aides aux services à la personne restant, eux, exclus.",
+      "source": "Décret n° 2026-1129 du 2 déc. 2026, JORF n° 0284 du 5 déc. 2026 · Socialmag, 6 déc. 2026",
+      "url": "https://www.socialmag.news/06/12/2026/rsa-prime-activite-prevoyance-patronale-janvier-2027/",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Redressement URSSAF : la CEDH condamne la France pour « formalisme excessif », les juges ayant écarté des justificatifs au seul motif qu'ils n'avaient pas été produits pendant le contrôle (CEDH, 3 déc. 2026, req. n° 23645/23)",
+      "summary": "Statuant à l'unanimité, la cinquième section conclut à la violation de l'article 6 § 1 : la règle française, issue d'un revirement de 2014 postérieur au contrôle de 2011 subi par le GIE requérant, n'est pas condamnée dans son principe, mais son application rigide a privé celui-ci de tout débat sur ses pièces ; la Cour alloue 15 000 € de frais et réserve le préjudice matériel (1,39 M€ réclamés), l'arrêt n'étant pas définitif.",
+      "source": "CEDH, 5e sect., 3 déc. 2026, req. n° 23645/23 · Le Courrier des stratèges",
+      "url": "https://www.lecourrierdesstrateges.fr/quinze-ans-de-procedure-urssaf-la-cour-europeenne-condamne-la-france-pour-formalisme-excessif/",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« Substitution de motifs en 1re instance : le motif initial n'est pas mort, pour autant, en appel… même s'il n'est plus défendu » : le blog Landot commente un arrêt de cour administrative d'appel",
+      "summary": "Le tribunal avait censuré le motif d'un refus d'urbanisme mais sauvé la décision en y substituant l'absence d'accès à une voie publique ; si le juge d'appel écarte à son tour ce motif substitué, il doit, par l'effet dévolutif, se prononcer sur la légalité du motif initial censuré en première instance, même si l'administration intimée ne le défend plus — solution que l'auteur rapproche de celle des décisions à motifs multiples (CE, 7 nov. 2022, Commune de Gometz-le-Châtel, n° 455195).",
+      "source": "Blog Landot & associés, 3 déc. 2026",
+      "url": "https://blog.landot-avocats.net/2026/12/03/substitution-de-motifs-en-1e-instance-le-motif-initial-nest-pas-mort-pour-autant-en-appel-meme-sil-nest-plus-defendu/",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "6 décembre 1921 : à Londres, la signature du traité anglo-irlandais crée l'État libre d'Irlande, dominion au sein du Commonwealth",
+      "summary": "Négocié par Michael Collins et Arthur Griffith, il met fin à la guerre d'indépendance mais impose un serment d'allégeance à la Couronne et laisse l'Irlande du Nord libre de se retirer, ce qu'elle fera dès décembre 1922 ; ratifié de justesse par le Dáil (64 voix contre 57, janvier 1922), il divise le mouvement nationaliste et débouche sur la guerre civile de 1922-1923.",
+      "source": "Encyclopædia Britannica (Anglo-Irish Treaty)",
+      "url": "https://www.britannica.com/event/Anglo-Irish-Treaty",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Cessation des paiements : déclarer dans les 45 jours ou demander une conciliation à temps, faute de quoi le dirigeant s'expose personnellement",
+      "summary": "Le délai court du jour où l'actif disponible ne permet plus de faire face au passif exigible, apprécié objectivement et non à la date où le dirigeant en prend conscience ; une demande de conciliation formée dans ce délai tient lieu de déclaration et suspend l'appréciation de sa diligence jusqu'à la fin de la procédure, mais présentée trop tard elle ne protège de rien — responsabilité pour insuffisance d'actif, interdiction de gérer, voire banqueroute.",
+      "source": "Kohen Avocats, 5 déc. 2026 (art. L. 631-4, L. 651-2 et L. 653-8 C. com.)",
+      "url": "https://kohenavocats.fr/2026/12/05/declaration-cessation-paiements-delai-conciliation-responsabilite-dirigeant/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Économie : l'OCDE relève sa prévision de croissance mondiale à 3,2 % mais ramène celle de la France à 0,2 % pour 2026",
+      "summary": "Dans ses Perspectives économiques publiées le 4 décembre, l'organisation abaisse de 0,5 point sa prévision de juin pour la France, qui sort d'un recul du PIB de 0,2 % au troisième trimestre, table sur 0,5 % en 2027 et 1,1 % en 2028, et prévient que les amortisseurs du choc énergétique lié au conflit au Moyen-Orient s'épuisent, avec un déficit public qui resterait au-dessus de 5 % du PIB.",
+      "source": "OCDE, Perspectives économiques, 4 déc. 2026 · Echos Plus",
+      "url": "https://echosplus.com/2026/12/05/locde-releve-sa-prevision-de-croissance-mondiale-et-abaisse-celle-de-la-france/",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Responsabilité pour insuffisance d'actif",
+    "subtitle": "Droit des entreprises en difficulté · art. L. 651-2 du code de commerce",
+    "defShort": "Action ouverte dans la seule liquidation judiciaire, par laquelle le tribunal peut mettre à la charge des dirigeants de droit ou de fait tout ou partie du passif que l'actif ne couvre pas, lorsqu'une faute de gestion a contribué à cette insuffisance.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "Héritière de l'« action en comblement de passif » de la loi du 25 janvier 1985, rebaptisée par la loi de sauvegarde du 26 juillet 2005, c'est une responsabilité spéciale : elle suppose un jugement de liquidation judiciaire, une insuffisance d'actif certaine, une faute de gestion imputable au dirigeant et un lien de contribution — la faute n'a pas à être la cause unique ni principale du passif, il suffit qu'elle y ait concouru. Elle vise le dirigeant de droit comme le dirigeant de fait, et même la personne morale dirigeante."
+      },
+      {
+        "h": "Fondement",
+        "body": "Article L. 651-2 du code de commerce. Depuis la loi Sapin 2 du 9 décembre 2016, la « simple négligence » du dirigeant dans la gestion ne peut fonder la condamnation : il faut une faute d'une certaine consistance (déclaration tardive de cessation des paiements, poursuite d'une activité déficitaire, comptabilité absente, rémunérations excessives…). L'action appartient au liquidateur et au ministère public, et subsidiairement à la majorité des contrôleurs après mise en demeure restée vaine (art. L. 651-3) ; elle se prescrit par trois ans à compter du jugement de liquidation."
+      },
+      {
+        "h": "Cas visés",
+        "body": "Le défaut de déclaration de la cessation des paiements dans les 45 jours est la faute la plus souvent invoquée — d'où l'intérêt pratique de la conciliation demandée dans ce délai, qui en tient lieu. Le juge fixe librement le montant, dans la limite de l'insuffisance d'actif, mais doit le proportionner à la gravité et au nombre des fautes retenues ; plusieurs dirigeants peuvent être condamnés solidairement, par décision motivée."
+      },
+      {
+        "h": "Portée",
+        "body": "Deux traits la distinguent de la responsabilité civile ordinaire. D'une part, elle est exclusive : pour les fautes de gestion antérieures à la liquidation, ni le liquidateur ni les créanciers ne peuvent agir contre le dirigeant sur le droit commun (art. 1240 du code civil ou L. 223-22 du code de commerce). D'autre part, les sommes versées n'indemnisent personne en particulier : elles entrent dans le patrimoine du débiteur et sont réparties entre tous les créanciers au marc le franc. La condamnation peut s'accompagner, au titre des sanctions personnelles, d'une faillite personnelle ou d'une interdiction de gérer."
+      }
+    ],
+    "seeAlso": "Voir aussi — action en comblement de passif (loi du 25 janv. 1985) · dirigeant de fait · interdiction de gérer (art. L. 653-8 C. com.) · faillite personnelle · report de la date de cessation des paiements"
+  },
+  "date": "2026-12-06",
+  "dateShort": "6 déc.",
+  "slot": "matin"
+}

@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-05",
-  "updatedSlot": "midi",
-  "count": 32,
+  "updated": "2026-12-06",
+  "updatedSlot": "matin",
+  "count": 31,
   "editions": [
+    {
+      "date": "2026-12-06",
+      "slot": "matin",
+      "file": "editions/2026-12-06-matin.json",
+      "essentiel": "Frais de campagne du RN : Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, mis en examen pour détournement de fonds publics en bande organisée",
+      "term": "Responsabilité pour insuffisance d'actif",
+      "rubriques": [
+        "RSA et prime d'activité : le décret n° 2026-1129 du 2 décembre 2026 fait entrer la part patronale de la complémentaire santé et de la prévoyance dans les ressources prises en compte",
+        "Redressement URSSAF : la CEDH condamne la France pour « formalisme excessif », les juges ayant écarté des justificatifs au seul motif qu'ils n'avaient pas été produits pendant le contrôle (CEDH, 3 déc. 2026, req. n° 23645/23)",
+        "« Substitution de motifs en 1re instance : le motif initial n'est pas mort, pour autant, en appel… même s'il n'est plus défendu » : le blog Landot commente un arrêt de cour administrative d'appel",
+        "6 décembre 1921 : à Londres, la signature du traité anglo-irlandais crée l'État libre d'Irlande, dominion au sein du Commonwealth",
+        "Cessation des paiements : déclarer dans les 45 jours ou demander une conciliation à temps, faute de quoi le dirigeant s'expose personnellement",
+        "Économie : l'OCDE relève sa prévision de croissance mondiale à 3,2 % mais ramène celle de la France à 0,2 % pour 2026"
+      ]
+    },
     {
       "date": "2026-12-05",
       "slot": "midi",
@@ -451,36 +466,6 @@
         "21 novembre 1995 : à Dayton (Ohio), les présidents bosnien, croate et serbe paraphent l'accord-cadre qui met fin à la guerre de Bosnie-Herzégovine",
         "Remboursement anticipé d'un crédit à la consommation : la CJUE admet que le droit national limite la réduction aux seuls frais qui dépendent de la durée du contrat (Fincontinuo, 19 nov. 2026)",
         "Slovaquie : pour l'anniversaire de la Révolution de velours, des milliers de manifestants dénoncent la politique prorusse de Robert Fico"
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "slot": "midi",
-      "file": "editions/2026-11-20-midi.json",
-      "essentiel": "Garde à vue des mineurs : le Conseil constitutionnel censure le silence de la loi sur l'information des parents en cas de prolongation",
-      "term": "Validation législative",
-      "rubriques": [
-        "Crédit à la consommation : depuis ce 20 novembre, le paiement en 3 ou 4 fois et le découvert de moins d'un mois entrent dans le champ du code de la consommation",
-        "Contribution sur le chiffre d'affaires des laboratoires : le Conseil constitutionnel censure la validation rétroactive des montants versés de 2014 à 2024 (n° 2026-1234 QPC)",
-        "Réseau social « gratuit » : pour l'avocate générale Laila Medina, la fourniture de données personnelles exploitées commercialement peut constituer un paiement",
-        "20 novembre 1989 : l'Assemblée générale des Nations unies adopte, sans vote, la Convention relative aux droits de l'enfant",
-        "Référé-liberté contre une interdiction de manifester : ce qu'enseigne la suspension par le TA de Paris de l'arrêté visant quinze lycées et sites universitaires",
-        "Jeux vidéo : sorti jeudi sur PS5 et Xbox Series, GTA VI arrive en tête des précommandes de l'histoire du secteur"
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "slot": "matin",
-      "file": "editions/2026-11-20-matin.json",
-      "essentiel": "Rohingya : pour la première fois, la Cour internationale de justice juge qu'un État a commis un génocide et condamne la Birmanie",
-      "term": "Dol spécial (dolus specialis)",
-      "rubriques": [
-        "Titres-restaurant : le Sénat vote à l'unanimité, par 344 voix contre zéro, la pérennisation de leur usage pour l'achat de produits alimentaires",
-        "Travail dissimulé : des heures minorées sur le bulletin de paie s'apprécient à la date de sa remise, la régularisation tardive n'efface pas le délit (Cass. soc., 18 nov. 2026, FS-B)",
-        "Droits de l'enfant à l'ère numérique : le Défenseur des droits consacre son rapport annuel 2026 à la protection des mineurs en ligne",
-        "20 novembre 1945 : à Nuremberg, le Tribunal militaire international ouvre le procès des principaux dirigeants nazis",
-        "Défendeur non comparant : ce que le décret du 27 juillet 2026 change à l'article 472 du CPC et à « l'admission rapide des demandes incontestées »",
-        "Intempéries : quatre départements, des Landes au Pas-de-Calais, placés en vigilance orange pluies-inondations, avec des cumuls exceptionnels attendus"
       ]
     }
   ]

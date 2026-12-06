@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "count": 96,
+  "updated": "2026-12-06",
+  "count": 97,
   "lessons": [
     {
       "n": 1,
@@ -827,6 +827,14 @@
       "title": "L'« étoile-trou noir »",
       "terms": [
         "Étoile-trou noir"
+      ]
+    },
+    {
+      "n": 97,
+      "file": "astro/lessons/097-combien-de-temps-dure-une-etoile-trou-noir.json",
+      "title": "Combien de temps dure une étoile-trou noir ?",
+      "terms": [
+        "Cycle d'activité"
       ]
     }
   ]

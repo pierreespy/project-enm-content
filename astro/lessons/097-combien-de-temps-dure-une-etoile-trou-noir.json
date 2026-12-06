@@ -1,0 +1,28 @@
+{
+  "n": 97,
+  "title": "Combien de temps dure une étoile-trou noir ?",
+  "subtitle": "Le nombre d'objets qu'on observe dépend autant de la durée de leur phase que du nombre de ceux qui la traversent",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Ce qu'un recensement mesure vraiment",
+      "body": "Un relevé du ciel (jour 65) compte les objets visibles à une époque donnée. Ce chiffre mêle deux choses : combien d'objets passent par une phase, et combien de temps chacun y reste. Une salle d'attente pleine peut signifier beaucoup de patients, ou des patients qu'on fait attendre longtemps. Or les petits points rouges (jour 88) sont nombreux dans l'univers jeune : on en compte environ cent fois plus que de quasars (jour 75) à la même époque. Pour interpréter ce chiffre, il faut donc savoir combien de temps dure une étoile-trou noir (jour 96)."
+    },
+    {
+      "h": "Deux lectures possibles",
+      "body": "Si la phase est longue, quelques galaxies seulement la traversent, et chacune reste longtemps visible. Si elle est brève, il faut que presque toutes les jeunes galaxies y passent pour qu'on en voie autant au même moment. Les astronomes parlent de cycle d'activité : la fraction de sa vie qu'un objet passe dans une phase donnée. Un cycle court rend la phase banale ; un cycle long la rend exceptionnelle. Les petits points rouges disparaissent ensuite presque complètement (jour 93) : la phase a donc bien une fin."
+    },
+    {
+      "h": "Ce que l'on sait aujourd'hui",
+      "body": "Les premiers modèles évaluent cette durée entre quelques millions et quelques dizaines de millions d'années : à l'échelle de l'univers, un instant. Si c'est exact, la plupart des trous noirs supermassifs (jour 50) auraient connu, jeunes, cette phase cachée. Mais l'estimation dépend de la stabilité de l'enveloppe, qui n'est pas démontrée, et reste une question ouverte (jour 34). L'enjeu est considérable : selon la réponse, les petits points rouges sont une curiosité, ou une étape par laquelle passe presque tout trou noir géant."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Cycle d'activité",
+      "def": "Fraction de sa vie qu'un objet passe dans une phase donnée ; plus elle est courte, plus il faut d'objets traversant cette phase pour en observer un nombre donné au même moment."
+    }
+  ],
+  "recap": "Le nombre de petits points rouges observés dépend de la durée de la phase d'étoile-trou noir : si elle est brève, comme le suggèrent les premiers modèles, presque tous les jeunes trous noirs géants ont dû la traverser.",
+  "next": "Demain — ce qui pourrait mettre fin à une étoile-trou noir : l'enveloppe qui se dissipe, et le trou noir qui apparaît au grand jour."
+}
