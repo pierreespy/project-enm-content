@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-06",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-06",
+      "slot": "midi",
+      "file": "editions/2026-12-06-midi.json",
+      "essentiel": "Attentat de la basilique de Nice : Brahim Aouissaoui rejugé à partir de demain devant la cour d'assises d'appel spécialement composée de Paris, la perpétuité réelle au cœur des débats",
+      "term": "Peine justifiée",
+      "rubriques": [
+        "Intermittents du spectacle : un arrêté du 4 décembre 2026, publié au Journal officiel de ce dimanche, agrée l'avenant n° 3 du 8 octobre 2026 qui modifie la liste des fonctions relevant de l'annexe VIII",
+        "Japon : le tribunal de la famille de Kobe ordonne à la ville d'Amagasaki d'enregistrer le mariage de deux femmes, une Japonaise et une Française, célébré en France en 2018 (déc. du 1er déc. 2026)",
+        "« Le droit de vote à 16 ans ? Le comment et le pourquoi » : pour Michel Verpeaux, la revendication portée par les lycéens mobilisés cet automne passe nécessairement par une révision de la Constitution",
+        "6 décembre 1865 : la ratification par la Géorgie fait entrer en vigueur le XIIIe amendement, qui abolit l'esclavage aux États-Unis",
+        "Lettre de relance des finances publiques : profiter des trente jours avant la mise en demeure de payer pour régler, demander un échéancier ou contester",
+        "Ukraine : cinq morts et une quarantaine de blessés en vingt-quatre heures dans la région de Zaporijjia, après une attaque massive de drones et de missiles russes"
+      ]
+    },
     {
       "date": "2026-12-06",
       "slot": "matin",

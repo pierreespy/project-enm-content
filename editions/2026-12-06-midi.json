@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Attentat de la basilique de Nice : Brahim Aouissaoui rejugé à partir de demain devant la cour d'assises d'appel spécialement composée de Paris, la perpétuité réelle au cœur des débats",
+    "dek": "Condamné en première instance, le 26 février 2025, à la réclusion criminelle à perpétuité assortie d'une période de sûreté incompressible pour l'assassinat de trois personnes le 29 octobre 2020 dans la basilique Notre-Dame de l'Assomption, le Tunisien comparaît en appel du 7 au 18 décembre. Il ne conteste plus sa culpabilité : l'enjeu du procès est la peine, la « perpétuité réelle » ne laissant d'autre issue qu'un éventuel relèvement de la sûreté après trente ans d'exécution, à l'issue d'une procédure exceptionnelle devant le tribunal de l'application des peines.",
+    "source": "ICI Azur (France Bleu) · Nice Radio, déc. 2026",
+    "url": "https://www.ici.fr/provence-alpes-cote-d-azur/alpes-maritimes-06/nice/attentat-a-la-basilique-notre-dame-a-nice-brahim-aouissaoui-rejuge-la-perpetuite-reelle-au-coeur-du-proces-en-appel-8176668"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Intermittents du spectacle : un arrêté du 4 décembre 2026, publié au Journal officiel de ce dimanche, agrée l'avenant n° 3 du 8 octobre 2026 qui modifie la liste des fonctions relevant de l'annexe VIII",
+      "summary": "En agréant cet avenant à la convention d'assurance chômage du 15 novembre 2024, l'arrêté rend obligatoire la nouvelle liste des intitulés de fonctions des techniciens et ouvriers du spectacle et de l'audiovisuel ouvrant droit au régime spécifique de l'annexe VIII — d'où l'intérêt, pour les employeurs, de reprendre sans tarder les intitulés portés sur les bulletins de paie et les attestations employeur mensuelles.",
+      "source": "Arrêté du 4 déc. 2026, JORF n° 0285 du 6 déc. 2026 · Kohen Avocats",
+      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/06/0285",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Japon : le tribunal de la famille de Kobe ordonne à la ville d'Amagasaki d'enregistrer le mariage de deux femmes, une Japonaise et une Française, célébré en France en 2018 (déc. du 1er déc. 2026)",
+      "summary": "Le juge estime que l'article 24 de la Constitution japonaise ne réserve pas le mariage aux couples de sexe opposé et qu'un mariage valablement conclu à l'étranger par un ressortissant japonais n'est pas soumis aux exigences du code civil ni de la loi sur l'état civil ; la décision ne se prononce pas sur le mariage célébré au Japon, seul pays du G7 à ne pas reconnaître les unions de même sexe.",
+      "source": "Trib. famille de Kobe (Amagasaki), 1er déc. 2026 · The Japan Times, 4 déc. 2026",
+      "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/same-sex-marriage-abroad/",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« Le droit de vote à 16 ans ? Le comment et le pourquoi » : pour Michel Verpeaux, la revendication portée par les lycéens mobilisés cet automne passe nécessairement par une révision de la Constitution",
+      "summary": "L'article 3 de la Constitution réservant l'électorat aux « nationaux français majeurs des deux sexes, jouissant de leurs droits civils et politiques », une loi ordinaire ne suffirait pas ; l'auteur souligne en outre l'incertitude des effets électoraux d'une réforme qui ouvrirait le scrutin à quelque 1,7 million de jeunes, sans garantie de participation.",
+      "source": "Michel Verpeaux, Le Club des juristes, déc. 2026",
+      "url": "https://www.leclubdesjuristes.com/droit/le-droit-de-vote-a-16-ans-le-comment-et-le-pourquoi-18833/",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "6 décembre 1865 : la ratification par la Géorgie fait entrer en vigueur le XIIIe amendement, qui abolit l'esclavage aux États-Unis",
+      "summary": "Adopté par le Congrès en janvier 1865 sous l'impulsion de Lincoln, le texte atteint ce jour-là le seuil des trois quarts des États ; il prohibe l'esclavage et la servitude involontaire « sauf en punition d'un crime dont l'intéressé aura été dûment déclaré coupable », réserve qui servira de fondement au travail forcé des détenus dans le Sud ségrégationniste.",
+      "source": "National Archives (13th Amendment)",
+      "url": "https://www.archives.gov/milestone-documents/13th-amendment",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Lettre de relance des finances publiques : profiter des trente jours avant la mise en demeure de payer pour régler, demander un échéancier ou contester",
+      "summary": "La lettre de relance, envoyée en cas de première défaillance, ouvre un délai de trente jours au terme duquel le comptable peut adresser une mise en demeure de payer puis engager des saisies ; la majoration de 10 % de l'article 1730 du CGI étant déjà acquise, la contestation du bien-fondé de l'impôt relève de la réclamation contentieuse, et celle des poursuites du juge compétent après réclamation préalable.",
+      "source": "Kohen Avocats, 6 déc. 2026 (art. 1730 CGI ; L. 257-0 A et L. 281 LPF)",
+      "url": "https://kohenavocats.fr/2026/12/06/lettre-de-relance-finances-publiques-que-faire-avant-mise-en-demeure-de-payer-saisie/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Ukraine : cinq morts et une quarantaine de blessés en vingt-quatre heures dans la région de Zaporijjia, après une attaque massive de drones et de missiles russes",
+      "summary": "Volodymyr Zelensky fait état de 123 drones, 25 missiles de croisière et plusieurs missiles balistiques lancés dans la nuit ; à Zaporijjia, un drone a explosé près d'un sapin de Noël devant lequel des habitants étaient rassemblés, blessant cinq personnes dont deux enfants en bas âge.",
+      "source": "Euronews, 6 déc. 2026",
+      "url": "https://fr.euronews.com/2026/12/06/ukraine-cinq-morts-et-40-blesses-dans-des-frappes-russes-dans-le-sud-est-du-pays",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Peine justifiée",
+    "subtitle": "Procédure pénale · art. 598 du code de procédure pénale",
+    "defShort": "Théorie selon laquelle la Cour de cassation rejette le pourvoi, malgré une erreur dans la qualification ou dans le texte visé, lorsque la peine prononcée reste légalement encourue au titre de la qualification ou du texte exacts.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "Le pourvoi en cassation n'est pas un recours dans l'intérêt de la loi au profit du condamné : il suppose un grief. Si les juges du fond ont retenu une qualification erronée, visé un texte inexact ou commis une erreur dans la déclaration de culpabilité, mais que la peine prononcée aurait pu l'être de la même manière sur le fondement correct, le condamné n'a pas d'intérêt à la cassation : la peine est « justifiée » et le moyen est déclaré inopérant."
+      },
+      {
+        "h": "Fondement",
+        "body": "Article 598 du code de procédure pénale : « Lorsque la peine prononcée est la même que celle portée par la loi qui s'applique à l'infraction, nul ne peut demander l'annulation de l'arrêt sous prétexte qu'il y aurait erreur dans la citation du texte de la loi. » La chambre criminelle en a fait, bien au-delà de la simple erreur de visa, une théorie générale couvrant l'erreur de qualification et, en cas de pluralité d'infractions, l'annulation d'une seule déclaration de culpabilité lorsque la peine unique demeure justifiée par les autres."
+      },
+      {
+        "h": "Limites",
+        "body": "La théorie ne joue que si la peine prononcée était encourue, dans sa nature comme dans son quantum, au titre de la qualification exacte : une peine excédant le maximum légal ou une peine complémentaire non prévue par le texte correct entraîne la cassation. Elle reste sans effet sur les intérêts civils, que l'erreur de qualification peut affecter. Et depuis que la peine doit être motivée, la chambre criminelle se montre plus réservée lorsque les juges ont fondé le quantum sur la gravité propre de l'infraction irrégulièrement retenue."
+      },
+      {
+        "h": "Portée",
+        "body": "Expression d'économie procédurale, la théorie est critiquée par une partie de la doctrine, qui y voit une atteinte à la fonction disciplinaire de la cassation et au droit du condamné à une déclaration de culpabilité exacte — l'infraction figurant au casier n'étant pas indifférente. Elle explique pourquoi un arrêt peut être rejeté tout en reconnaissant expressément que la qualification retenue était erronée."
+      }
+    ],
+    "seeAlso": "Voir aussi — défaut d'intérêt à agir · moyen inopérant · requalification (principe du contradictoire, CEDH Pélissier et Sassi c. France, 1999) · cumul idéal de qualifications · motivation de la peine (art. 485-1 CPP)"
+  },
+  "date": "2026-12-06",
+  "dateShort": "6 déc.",
+  "slot": "midi"
+}
