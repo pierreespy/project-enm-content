@@ -1,121 +1,121 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Attentat de la basilique de Nice : Brahim Aouissaoui rejugé à partir de demain devant la cour d'assises d'appel spécialement composée de Paris, la perpétuité réelle au cœur des débats",
-    "dek": "Condamné en première instance, le 26 février 2025, à la réclusion criminelle à perpétuité assortie d'une période de sûreté incompressible pour l'assassinat de trois personnes le 29 octobre 2020 dans la basilique Notre-Dame de l'Assomption, le Tunisien comparaît en appel du 7 au 18 décembre. Il ne conteste plus sa culpabilité : l'enjeu du procès est la peine, la « perpétuité réelle » ne laissant d'autre issue qu'un éventuel relèvement de la sûreté après trente ans d'exécution, à l'issue d'une procédure exceptionnelle devant le tribunal de l'application des peines.",
-    "source": "ICI Azur (France Bleu) · Nice Radio, déc. 2026",
-    "url": "https://www.ici.fr/provence-alpes-cote-d-azur/alpes-maritimes-06/nice/attentat-a-la-basilique-notre-dame-a-nice-brahim-aouissaoui-rejuge-la-perpetuite-reelle-au-coeur-du-proces-en-appel-8176668"
+    "title": "Cagnottes pour les enfants de Madagascar : l'influenceur Dylan Thiry jugé ce lundi à Paris pour abus de confiance, 255 021 € en cause",
+    "dek": "Renvoyé l'an dernier pour un supplément d'information, le procès s'ouvre à 13h30 devant la 12e chambre du tribunal correctionnel de Paris : le parquet reproche à l'influenceur d'avoir détourné, entre février 2022 et octobre 2023, des fonds collectés pour l'association « Pour nos enfants », en partie virés sur un compte personnel en Lituanie. Il conteste les faits et encourt cinq ans d'emprisonnement et 375 000 € d'amende.",
+    "source": "TJ Paris, 12e ch. corr., audience du 7 déc. 2026 · L'essentiel (Luxembourg)",
+    "url": "https://www.lessentiel.lu/fr/story/influenceur-du-luxembourg-dylan-qui-se-dit-victime-risque-jusqu-a-cinq-ans-de-prison-103677082"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Intermittents du spectacle : un arrêté du 4 décembre 2026, publié au Journal officiel de ce dimanche, agrée l'avenant n° 3 du 8 octobre 2026 qui modifie la liste des fonctions relevant de l'annexe VIII",
-      "summary": "En agréant cet avenant à la convention d'assurance chômage du 15 novembre 2024, l'arrêté rend obligatoire la nouvelle liste des intitulés de fonctions des techniciens et ouvriers du spectacle et de l'audiovisuel ouvrant droit au régime spécifique de l'annexe VIII — d'où l'intérêt, pour les employeurs, de reprendre sans tarder les intitulés portés sur les bulletins de paie et les attestations employeur mensuelles.",
-      "source": "Arrêté du 4 déc. 2026, JORF n° 0285 du 6 déc. 2026 · Kohen Avocats",
-      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/06/0285",
+      "title": "Budget de la Sécurité sociale 2027 : après l'échec de la CMP, le PLFSS revient ce lundi en nouvelle lecture devant l'Assemblée, sur la base du texte du Sénat",
+      "summary": "Les députés peuvent rétablir, supprimer ou réécrire chaque article lors des séances prévues les 7, 9 et 11 décembre, avant un retour au Sénat et une lecture définitive où l'Assemblée aura le dernier mot (art. 45, al. 4, de la Constitution).",
+      "source": "Conférence des présidents de l'AN, 1er déc. 2026 · NosParlementaires",
+      "url": "https://nosparlementaires.fr/actualites/plfss-2027-calendrier-examen-date-par-date",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Japon : le tribunal de la famille de Kobe ordonne à la ville d'Amagasaki d'enregistrer le mariage de deux femmes, une Japonaise et une Française, célébré en France en 2018 (déc. du 1er déc. 2026)",
-      "summary": "Le juge estime que l'article 24 de la Constitution japonaise ne réserve pas le mariage aux couples de sexe opposé et qu'un mariage valablement conclu à l'étranger par un ressortissant japonais n'est pas soumis aux exigences du code civil ni de la loi sur l'état civil ; la décision ne se prononce pas sur le mariage célébré au Japon, seul pays du G7 à ne pas reconnaître les unions de même sexe.",
-      "source": "Trib. famille de Kobe (Amagasaki), 1er déc. 2026 · The Japan Times, 4 déc. 2026",
-      "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/same-sex-marriage-abroad/",
+      "title": "Publicités télévisées pour de l'électroménager : statuant sur renvoi, la cour d'appel condamne Lidl à verser 23,05 millions d'euros à Carrefour pour concurrence déloyale et pratiques commerciales trompeuses",
+      "summary": "Le préjudice, porté à un montant sans commune mesure avec le 1,4 million alloué en première instance en 2021, intègre le coût de la campagne de riposte financée par Carrefour ; Lidl annonce un pourvoi en cassation (CA, 18 nov. 2026).",
+      "source": "CA (renvoi), 18 nov. 2026 · Le Club des juristes, 3 déc. 2026",
+      "url": "https://www.leclubdesjuristes.com/en-bref/lidl-condamne-pour-concurrence-deloyale-et-pratiques-commerciales-trompeuses-18831/",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Le droit de vote à 16 ans ? Le comment et le pourquoi » : pour Michel Verpeaux, la revendication portée par les lycéens mobilisés cet automne passe nécessairement par une révision de la Constitution",
-      "summary": "L'article 3 de la Constitution réservant l'électorat aux « nationaux français majeurs des deux sexes, jouissant de leurs droits civils et politiques », une loi ordinaire ne suffirait pas ; l'auteur souligne en outre l'incertitude des effets électoraux d'une réforme qui ouvrirait le scrutin à quelque 1,7 million de jeunes, sans garantie de participation.",
-      "source": "Michel Verpeaux, Le Club des juristes, déc. 2026",
-      "url": "https://www.leclubdesjuristes.com/droit/le-droit-de-vote-a-16-ans-le-comment-et-le-pourquoi-18833/",
+      "title": "« La rémunération de la presse par les plateformes numériques » : l'IREDIC décrypte le texte devenu la loi n° 2026-1086 du 26 novembre 2026 sur l'effectivité des droits voisins",
+      "summary": "Obligation pour les plateformes de transmettre les données nécessaires au calcul de la rémunération sous peine d'une amende jusqu'à 2 % du chiffre d'affaires mondial, rôle accru de l'Arcom et médiation de l'Autorité de la concurrence faute d'accord dans l'année : l'étude mesure le passage d'un droit de négocier à un droit d'être payé.",
+      "source": "IREDIC, 23 nov. 2026 · loi n° 2026-1086 du 26 nov. 2026",
+      "url": "https://iredic.fr/2026/11/23/la-remuneration-de-la-presse-par-les-plateformes-numeriques-la-proposition-de-loi-visant-a-renforcer-leffectivite-des-droits-voisins-des-editeurs-et-des-agences-de-presse/",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "6 décembre 1865 : la ratification par la Géorgie fait entrer en vigueur le XIIIe amendement, qui abolit l'esclavage aux États-Unis",
-      "summary": "Adopté par le Congrès en janvier 1865 sous l'impulsion de Lincoln, le texte atteint ce jour-là le seuil des trois quarts des États ; il prohibe l'esclavage et la servitude involontaire « sauf en punition d'un crime dont l'intéressé aura été dûment déclaré coupable », réserve qui servira de fondement au travail forcé des détenus dans le Sud ségrégationniste.",
-      "source": "National Archives (13th Amendment)",
-      "url": "https://www.archives.gov/milestone-documents/13th-amendment",
+      "title": "7 décembre 1815 : condamné à mort par la Chambre des pairs, le maréchal Ney est fusillé près de l'Observatoire, à Paris",
+      "summary": "Après l'incompétence déclarée par le conseil de guerre, la Chambre des pairs, érigée en cour de justice, le condamne à mort pour trahison à une très large majorité dans la nuit du 6 décembre ; la requête en révision déposée en 1831 par son avocat Dupin ouvrira un long débat sur sa réhabilitation.",
+      "source": "Sénat, archives de la Cour des pairs",
+      "url": "https://www.senat.fr/pair-de-france/ney_michelpf0052.html",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Lettre de relance des finances publiques : profiter des trente jours avant la mise en demeure de payer pour régler, demander un échéancier ou contester",
-      "summary": "La lettre de relance, envoyée en cas de première défaillance, ouvre un délai de trente jours au terme duquel le comptable peut adresser une mise en demeure de payer puis engager des saisies ; la majoration de 10 % de l'article 1730 du CGI étant déjà acquise, la contestation du bien-fondé de l'impôt relève de la réclamation contentieuse, et celle des poursuites du juge compétent après réclamation préalable.",
-      "source": "Kohen Avocats, 6 déc. 2026 (art. 1730 CGI ; L. 257-0 A et L. 281 LPF)",
-      "url": "https://kohenavocats.fr/2026/12/06/lettre-de-relance-finances-publiques-que-faire-avant-mise-en-demeure-de-payer-saisie/",
+      "title": "Mis en examen : depuis le 23 octobre 2026, la requête en nullité d'une garde à vue ou d'une perquisition doit être déposée dans un délai de quatre mois, et non plus six",
+      "summary": "La loi n° 2026-651 du 23 juillet 2026 a raccourci le délai de l'article 173-1 du code de procédure pénale et en fait courir le point de départ à la remise de la première copie du dossier : l'avocat doit demander cette copie et auditer les actes d'enquête sans attendre.",
+      "source": "Kohen Avocats · art. 173-1 CPP (loi n° 2026-651 du 23 juill. 2026, art. 9)",
+      "url": "https://kohenavocats.com/mis-examen-paris-annulation-garde-vue-perquisition-delai-4-mois-loi-23-juillet-2026/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Ukraine : cinq morts et une quarantaine de blessés en vingt-quatre heures dans la région de Zaporijjia, après une attaque massive de drones et de missiles russes",
-      "summary": "Volodymyr Zelensky fait état de 123 drones, 25 missiles de croisière et plusieurs missiles balistiques lancés dans la nuit ; à Zaporijjia, un drone a explosé près d'un sapin de Noël devant lequel des habitants étaient rassemblés, blessant cinq personnes dont deux enfants en bas âge.",
-      "source": "Euronews, 6 déc. 2026",
-      "url": "https://fr.euronews.com/2026/12/06/ukraine-cinq-morts-et-40-blesses-dans-des-frappes-russes-dans-le-sud-est-du-pays",
+      "title": "RDC : l'escalade de la violence dans l'Est rend « presque impossible » la lutte contre Ebola, alerte l'OMS",
+      "summary": "L'épidémie, la plus meurtrière de l'histoire du pays avec plus de 6 000 morts pour plus de 12 000 cas confirmés, se concentre à plus de 95 % en Ituri, dans le Haut-Uele et au Nord-Kivu, où l'OMS a dû évacuer ou repositionner 31 agents en une semaine.",
+      "source": "OMS · AFP, 6 déc. 2026 · La Libre",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/06/rdc-lescalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-JJHIVG3YLJCK3AB4CXUB4IUPZM/",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Peine justifiée",
-    "subtitle": "Procédure pénale · art. 598 du code de procédure pénale",
-    "defShort": "Théorie selon laquelle la Cour de cassation rejette le pourvoi, malgré une erreur dans la qualification ou dans le texte visé, lorsque la peine prononcée reste légalement encourue au titre de la qualification ou du texte exacts.",
+    "term": "Interversion de titre",
+    "subtitle": "Droit des biens · Articles 2266 à 2270 du code civil",
+    "defShort": "Changement, dans la cause de la possession, qui transforme un détenteur précaire (locataire, dépositaire, usufruitier…) en véritable possesseur, lui ouvrant ainsi la prescription acquisitive qui lui était jusque-là fermée.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "Le pourvoi en cassation n'est pas un recours dans l'intérêt de la loi au profit du condamné : il suppose un grief. Si les juges du fond ont retenu une qualification erronée, visé un texte inexact ou commis une erreur dans la déclaration de culpabilité, mais que la peine prononcée aurait pu l'être de la même manière sur le fondement correct, le condamné n'a pas d'intérêt à la cassation : la peine est « justifiée » et le moyen est déclaré inopérant."
+        "body": "Celui qui détient une chose pour autrui ne peut jamais la prescrire, « par quelque laps de temps que ce soit » (art. 2266) : sa détention est précaire, et cette précarité se transmet à ses héritiers (art. 2267). L'interversion de titre est la seule porte de sortie : à partir du moment où le titre est interverti, la détention devient possession à titre de propriétaire, et le délai de prescription acquisitive peut commencer à courir."
       },
       {
         "h": "Fondement",
-        "body": "Article 598 du code de procédure pénale : « Lorsque la peine prononcée est la même que celle portée par la loi qui s'applique à l'infraction, nul ne peut demander l'annulation de l'arrêt sous prétexte qu'il y aurait erreur dans la citation du texte de la loi. » La chambre criminelle en a fait, bien au-delà de la simple erreur de visa, une théorie générale couvrant l'erreur de qualification et, en cas de pluralité d'infractions, l'annulation d'une seule déclaration de culpabilité lorsque la peine unique demeure justifiée par les autres."
+        "body": "L'article 2268 admet deux causes, et deux seulement : une cause venant d'un tiers (le locataire achète le bien à une personne qu'il croit propriétaire, ou l'hérite d'elle) ou la contradiction opposée au droit du propriétaire (le dépositaire refuse ouvertement de restituer en se prétendant maître de la chose). L'article 2270 ferme toute autre voie : « on ne peut pas prescrire contre son titre », en ce sens que l'on ne peut point se changer à soi-même la cause de sa possession."
       },
       {
-        "h": "Limites",
-        "body": "La théorie ne joue que si la peine prononcée était encourue, dans sa nature comme dans son quantum, au titre de la qualification exacte : une peine excédant le maximum légal ou une peine complémentaire non prévue par le texte correct entraîne la cassation. Elle reste sans effet sur les intérêts civils, que l'erreur de qualification peut affecter. Et depuis que la peine doit être motivée, la chambre criminelle se montre plus réservée lorsque les juges ont fondé le quantum sur la gravité propre de l'infraction irrégulièrement retenue."
+        "h": "Cas visés",
+        "body": "La jurisprudence se montre exigeante : le simple fait de ne plus payer le loyer, de se comporter en maître ou d'effectuer des travaux ne suffit pas, car l'intention intime du détenteur est indifférente. La contradiction doit être un acte non équivoque, extérieur, dirigé contre le propriétaire et porté à sa connaissance — typiquement un refus judiciaire ou extrajudiciaire de restituer fondé sur une prétention de propriété. La preuve de l'interversion incombe à celui qui s'en prévaut."
       },
       {
         "h": "Portée",
-        "body": "Expression d'économie procédurale, la théorie est critiquée par une partie de la doctrine, qui y voit une atteinte à la fonction disciplinaire de la cassation et au droit du condamné à une déclaration de culpabilité exacte — l'infraction figurant au casier n'étant pas indifférente. Elle explique pourquoi un arrêt peut être rejeté tout en reconnaissant expressément que la qualification retenue était erronée."
+        "body": "La notion dépasse le droit civil. En droit pénal, l'abus de confiance (art. 314-1 C. pén.) suppose une remise précaire, et le détournement consiste précisément pour le détenteur à se comporter en propriétaire : c'est une interversion de possession frauduleuse, que le droit pénal réprime là où le droit civil, faute de contradiction régulière, refuse d'en tirer une prescription. Les deux disciplines partagent ainsi la même grille de lecture : détention précaire d'un côté, possession animo domini de l'autre."
       }
     ],
-    "seeAlso": "Voir aussi — défaut d'intérêt à agir · moyen inopérant · requalification (principe du contradictoire, CEDH Pélissier et Sassi c. France, 1999) · cumul idéal de qualifications · motivation de la peine (art. 485-1 CPP)"
+    "seeAlso": "Voir aussi — détention précaire (art. 2266 C. civ.) · animus domini · vices de la possession (art. 2261) · usucapion abrégée (art. 2272, al. 2) · abus de confiance (art. 314-1 C. pén.)"
   },
-  "date": "2026-12-06",
-  "dateShort": "6 déc.",
-  "slot": "midi",
+  "date": "2026-12-07",
+  "dateShort": "7 déc.",
+  "slot": "matin",
   "astro": {
-    "n": 97,
-    "title": "Combien de temps dure une étoile-trou noir ?",
-    "subtitle": "Le nombre d'objets qu'on observe dépend autant de la durée de leur phase que du nombre de ceux qui la traversent",
+    "n": 98,
+    "title": "La fin d'une étoile-trou noir",
+    "subtitle": "Quand l'enveloppe disparaît, le trou noir qu'elle cachait apparaît au grand jour",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Ce qu'un recensement mesure vraiment",
-        "body": "Un relevé du ciel (jour 65) compte les objets visibles à une époque donnée. Ce chiffre mêle deux choses : combien d'objets passent par une phase, et combien de temps chacun y reste. Une salle d'attente pleine peut signifier beaucoup de patients, ou des patients qu'on fait attendre longtemps. Or les petits points rouges (jour 88) sont nombreux dans l'univers jeune : on en compte environ cent fois plus que de quasars (jour 75) à la même époque. Pour interpréter ce chiffre, il faut donc savoir combien de temps dure une étoile-trou noir (jour 96)."
+        "h": "Une phase qui doit finir",
+        "body": "Une étoile-trou noir (jour 96) ne peut pas durer indéfiniment : les petits points rouges (jour 88) disparaissent presque tous de l'univers plus récent (jour 93), et leur cycle d'activité (jour 97) semble court. Quelque chose met donc fin à l'enveloppe. Les modèles envisagent deux issues, qui ne s'excluent pas. La première est l'épuisement : le trou noir avale peu à peu le gaz qui l'entoure, et l'enveloppe, privée de matière, s'amincit jusqu'à ne plus rien cacher. C'est la même logique que pour une étoile ordinaire, dont l'équilibre (jour 12) cède quand son combustible s'épuise."
       },
       {
-        "h": "Deux lectures possibles",
-        "body": "Si la phase est longue, quelques galaxies seulement la traversent, et chacune reste longtemps visible. Si elle est brève, il faut que presque toutes les jeunes galaxies y passent pour qu'on en voie autant au même moment. Les astronomes parlent de cycle d'activité : la fraction de sa vie qu'un objet passe dans une phase donnée. Un cycle court rend la phase banale ; un cycle long la rend exceptionnelle. Les petits points rouges disparaissent ensuite presque complètement (jour 93) : la phase a donc bien une fin."
+        "h": "Ou bien le souffle",
+        "body": "La seconde issue est plus brutale. En grossissant, le trou noir libère de plus en plus d'énergie (jour 83). Au-delà de la limite d'Eddington (jour 76), cette énergie ne se contente plus de chauffer l'enveloppe : elle la repousse vers l'extérieur. Les astronomes parlent alors de vent : un flux de gaz chassé loin du centre par l'énergie qui en sort. C'est une forme de rétroaction (jour 77) : le trou noir disperse lui-même le gaz qui le nourrissait et le dissimulait, et coupe du même coup sa propre croissance."
       },
       {
-        "h": "Ce que l'on sait aujourd'hui",
-        "body": "Les premiers modèles évaluent cette durée entre quelques millions et quelques dizaines de millions d'années : à l'échelle de l'univers, un instant. Si c'est exact, la plupart des trous noirs supermassifs (jour 50) auraient connu, jeunes, cette phase cachée. Mais l'estimation dépend de la stabilité de l'enveloppe, qui n'est pas démontrée, et reste une question ouverte (jour 34). L'enjeu est considérable : selon la réponse, les petits points rouges sont une curiosité, ou une étape par laquelle passe presque tout trou noir géant."
+        "h": "Ce que l'on verrait ensuite",
+        "body": "Dans les deux cas, une fois l'enveloppe dissipée, le disque d'accrétion (jour 75) n'est plus masqué : sa lumière intense et ses rayons X (jour 70) s'échappent librement. L'objet cesserait alors d'être un petit point rouge pour devenir un noyau actif de galaxie (jour 77), voire un quasar. Si ce scénario est juste, les astronomes devraient trouver des objets de transition, à moitié dévoilés. Leur recherche est en cours ; leur existence reste, à ce stade, une prédiction (jour 34)."
       }
     ],
     "keyTerms": [
       {
-        "term": "Cycle d'activité",
-        "def": "Fraction de sa vie qu'un objet passe dans une phase donnée ; plus elle est courte, plus il faut d'objets traversant cette phase pour en observer un nombre donné au même moment."
+        "term": "Vent (astrophysique)",
+        "def": "Flux de gaz chassé loin d'un astre par l'énergie qu'il rayonne ; autour d'un trou noir, il peut disperser la matière qui l'alimentait."
       }
     ],
-    "recap": "Le nombre de petits points rouges observés dépend de la durée de la phase d'étoile-trou noir : si elle est brève, comme le suggèrent les premiers modèles, presque tous les jeunes trous noirs géants ont dû la traverser.",
-    "next": "Demain — ce qui pourrait mettre fin à une étoile-trou noir : l'enveloppe qui se dissipe, et le trou noir qui apparaît au grand jour."
+    "recap": "Une étoile-trou noir prendrait fin soit parce que le trou noir épuise son enveloppe, soit parce qu'il la souffle par un vent ; dans les deux cas, il apparaîtrait ensuite comme un noyau actif ordinaire.",
+    "next": "Demain — les objets de transition : comment reconnaître un trou noir en train de sortir de son enveloppe."
   }
 }

@@ -1,0 +1,28 @@
+{
+  "n": 98,
+  "title": "La fin d'une étoile-trou noir",
+  "subtitle": "Quand l'enveloppe disparaît, le trou noir qu'elle cachait apparaît au grand jour",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Une phase qui doit finir",
+      "body": "Une étoile-trou noir (jour 96) ne peut pas durer indéfiniment : les petits points rouges (jour 88) disparaissent presque tous de l'univers plus récent (jour 93), et leur cycle d'activité (jour 97) semble court. Quelque chose met donc fin à l'enveloppe. Les modèles envisagent deux issues, qui ne s'excluent pas. La première est l'épuisement : le trou noir avale peu à peu le gaz qui l'entoure, et l'enveloppe, privée de matière, s'amincit jusqu'à ne plus rien cacher. C'est la même logique que pour une étoile ordinaire, dont l'équilibre (jour 12) cède quand son combustible s'épuise."
+    },
+    {
+      "h": "Ou bien le souffle",
+      "body": "La seconde issue est plus brutale. En grossissant, le trou noir libère de plus en plus d'énergie (jour 83). Au-delà de la limite d'Eddington (jour 76), cette énergie ne se contente plus de chauffer l'enveloppe : elle la repousse vers l'extérieur. Les astronomes parlent alors de vent : un flux de gaz chassé loin du centre par l'énergie qui en sort. C'est une forme de rétroaction (jour 77) : le trou noir disperse lui-même le gaz qui le nourrissait et le dissimulait, et coupe du même coup sa propre croissance."
+    },
+    {
+      "h": "Ce que l'on verrait ensuite",
+      "body": "Dans les deux cas, une fois l'enveloppe dissipée, le disque d'accrétion (jour 75) n'est plus masqué : sa lumière intense et ses rayons X (jour 70) s'échappent librement. L'objet cesserait alors d'être un petit point rouge pour devenir un noyau actif de galaxie (jour 77), voire un quasar. Si ce scénario est juste, les astronomes devraient trouver des objets de transition, à moitié dévoilés. Leur recherche est en cours ; leur existence reste, à ce stade, une prédiction (jour 34)."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Vent (astrophysique)",
+      "def": "Flux de gaz chassé loin d'un astre par l'énergie qu'il rayonne ; autour d'un trou noir, il peut disperser la matière qui l'alimentait."
+    }
+  ],
+  "recap": "Une étoile-trou noir prendrait fin soit parce que le trou noir épuise son enveloppe, soit parce qu'il la souffle par un vent ; dans les deux cas, il apparaîtrait ensuite comme un noyau actif ordinaire.",
+  "next": "Demain — les objets de transition : comment reconnaître un trou noir en train de sortir de son enveloppe."
+}

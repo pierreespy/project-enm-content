@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "count": 97,
+  "updated": "2026-12-07",
+  "count": 98,
   "lessons": [
     {
       "n": 1,
@@ -835,6 +835,14 @@
       "title": "Combien de temps dure une étoile-trou noir ?",
       "terms": [
         "Cycle d'activité"
+      ]
+    },
+    {
+      "n": 98,
+      "file": "astro/lessons/098-la-fin-d-une-etoile-trou-noir.json",
+      "title": "La fin d'une étoile-trou noir",
+      "terms": [
+        "Vent (astrophysique)"
       ]
     }
   ]
