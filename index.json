@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-07",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-07",
+      "slot": "midi",
+      "file": "editions/2026-12-07-midi.json",
+      "essentiel": "Apologie du terrorisme et refus de livrer une clé de déchiffrement : Omar Alsoumi, porte-parole d'Urgence Palestine, jugé ce lundi par le tribunal correctionnel de Paris",
+      "term": "Convention secrète de déchiffrement",
+      "rubriques": [
+        "AAH et ASS : une instruction de la CNAF confirme la fin, au 1er janvier 2027, du cumul transitoire ouvert par la loi de finances pour 2017",
+        "Casinos : la décision du directeur des finances publiques fixant l'abattement supplémentaire sur le produit brut des jeux n'est pas détachable de la procédure d'imposition (CE, 2 déc. 2026, n° 503859)",
+        "« Charte IA de la Cour de cassation : la méthode des trois cases » : Yassine Bouaïcha lit dans le texte de la haute juridiction un modèle de gouvernance transposable aux entreprises",
+        "7 décembre 1944 : à Chicago, 52 États signent la convention relative à l'aviation civile internationale, acte de naissance de l'OACI",
+        "Salarié de retour d'arrêt maladie : tant que la visite de reprise n'a pas eu lieu, le contrat reste suspendu et l'absence ne peut pas fonder un licenciement",
+        "Mobilisation de la jeunesse : Sébastien Lecornu présente cet après-midi à Matignon de nouvelles mesures pour les lycéens et les étudiants"
+      ]
+    },
     {
       "date": "2026-12-07",
       "slot": "matin",
