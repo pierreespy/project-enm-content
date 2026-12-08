@@ -1,0 +1,32 @@
+{
+  "n": 99,
+  "title": "Les objets de transition",
+  "subtitle": "Comment reconnaître un trou noir en train de sortir de son enveloppe",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Chercher l'entre-deux",
+      "body": "Si une étoile-trou noir (jour 96) finit par perdre son enveloppe (jour 98), on devrait trouver des astres saisis au milieu du passage : plus tout à fait des petits points rouges (jour 88), pas encore des noyaux actifs de galaxie ordinaires (jour 77). Les astronomes les appellent objets de transition : des astres qui portent à la fois des traits de l'état ancien et de l'état nouveau. Le problème est de les reconnaître, puisqu'on ne les voit jamais changer : la transformation prend bien plus longtemps qu'une vie humaine. Il faut donc des indices lisibles sur un seul cliché."
+    },
+    {
+      "h": "Premier indice : la couleur",
+      "body": "Un petit point rouge doit sa teinte à l'enveloppe, qui rougit la lumière du disque d'accrétion (jour 95). Si cette enveloppe s'amincit, une partie de la lumière du disque, très chaud, passe directement. Or la couleur d'un objet dit sa température (jour 13) : un gaz très chaud tire vers le bleu. Un objet de transition devrait donc mêler les deux, avec une lumière rouge dominante et une composante bleue qui pointe, accompagnée des premiers rayons X (jour 70), que l'enveloppe arrêtait jusque-là."
+    },
+    {
+      "h": "Second indice : des raies qui bleuissent",
+      "body": "Si l'enveloppe est soufflée par un vent (jour 98), le gaz chassé vers nous absorbe une partie de la lumière qui le traverse et y imprime des raies d'absorption (jour 94). Comme ce gaz s'approche, l'effet Doppler (jour 16) déplace ces raies vers les couleurs plus bleues : c'est le décalage vers le bleu, symétrique du décalage vers le rouge (jour 17). L'écart mesuré donne la vitesse du vent. Un petit point rouge dont les raies d'absorption bleuissent serait un candidat sérieux au statut d'objet de transition."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Objet de transition",
+      "def": "Astre qui présente à la fois des traits d'un état ancien et d'un état nouveau, et qu'on interprète comme saisi au milieu d'un changement trop lent pour être observé directement."
+    },
+    {
+      "term": "Décalage vers le bleu",
+      "def": "Déplacement des raies d'un spectre vers les couleurs plus bleues, signe que la source, ou le gaz qui absorbe sa lumière, se rapproche de nous."
+    }
+  ],
+  "recap": "Un trou noir qui sort de son enveloppe se trahirait par une lumière qui bleuit et par des raies d'absorption décalées vers le bleu, signature d'un vent dirigé vers nous.",
+  "next": "Demain — les premiers candidats : ce que Webb a peut-être déjà vu, et pourquoi la prudence s'impose."
+}

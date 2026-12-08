@@ -1,121 +1,125 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Apologie du terrorisme et refus de livrer une clé de déchiffrement : Omar Alsoumi, porte-parole d'Urgence Palestine, jugé ce lundi par le tribunal correctionnel de Paris",
-    "dek": "Après un premier renvoi en mai, le cofondateur du collectif répond de propos tenus en manifestation sur le « déluge d'Al-Aqsa », qualifiés d'apologie du terrorisme par le parquet, et du délit autonome de refus de remettre la convention secrète de déchiffrement de ses appareils. La défense plaide la liberté d'expression et la relaxe ; une mission internationale d'observation judiciaire suit l'audience.",
-    "source": "TJ Paris, audience correctionnelle du 7 déc. 2026 · CETIM",
-    "url": "https://www.cetim.ch/proces-domar-alsoumi-urgence-palestine-une-mission-internationale-dobservation-judiciaire/"
+    "title": "Loi d'un autre État membre : l'Assemblée plénière de la Cour de cassation s'arroge le contrôle de son interprétation lorsqu'elle entre dans le champ du droit de l'Union (Cass. ass. plén., 4 déc. 2026, n° 21-21.615, B+R)",
+    "dek": "Tirant les conséquences de la réponse de la CJUE à la question qu'elle lui avait renvoyée par son arrêt du 3 mai 2024, la formation la plus solennelle de la Cour abandonne, dans ce domaine, la jurisprudence qui laissait aux juges du fond l'interprétation de la loi étrangère sous la seule réserve de sa dénaturation : lorsque cette loi transpose une directive, l'obligation d'interprétation conforme impose un contrôle entier. L'arrêt d'appel, rendu dans un litige né d'un contrat de travail soumis à une loi étrangère, est cassé.",
+    "source": "Cass. ass. plén., 4 déc. 2026, arrêt n° 693 B+R, pourvoi n° 21-21.615 · Kohen Avocats",
+    "url": "https://kohenavocats.com/contrat-travail-anglais-loi-etrangere-ue-contester-cassation-4-decembre-2026/"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "AAH et ASS : une instruction de la CNAF confirme la fin, au 1er janvier 2027, du cumul transitoire ouvert par la loi de finances pour 2017",
-      "summary": "L'instruction technique IT-2026-235 organise la sortie d'environ 15 000 allocataires qui percevaient encore les deux prestations : l'AAH demeure, l'ASS cesse d'être versée, sauf modification de dernière minute portée par un amendement au projet de loi de finances pour 2027.",
-      "source": "CNAF, instruction technique IT-2026-235 · blog Landot, 1er déc. 2026",
-      "url": "https://www.caf.fr/sites/default/files/medias/cnaf/Nous_connaitre/qui%20sommes%20nous/Textes%20de%20r%C3%A9f%C3%A9rence/Circulaires/2026/IT-2026-235.pdf",
+      "title": "Budget de l'État pour 2027 : dernière ligne droite au Sénat, qui achève l'examen du PLF avant le vote solennel sur l'ensemble, prévu demain à partir de 16 h 30",
+      "summary": "Rejeté en première lecture par l'Assemblée nationale (458 voix contre, aucune pour, le 4 novembre), le texte a été adopté par les sénateurs pour sa partie recettes le 29 novembre ; le délai global de soixante-dix jours de l'article 47 de la Constitution expire le 17 décembre, date au-delà de laquelle les dispositions du projet peuvent être mises en vigueur par ordonnance.",
+      "source": "Sénat, projet de loi de finances pour 2027 · ordre du jour du 9 déc. 2026",
+      "url": "https://www.senat.fr/actualite/projet-de-loi-de-finances-pour-2027-8662.html",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Casinos : la décision du directeur des finances publiques fixant l'abattement supplémentaire sur le produit brut des jeux n'est pas détachable de la procédure d'imposition (CE, 2 déc. 2026, n° 503859)",
-      "summary": "Le Conseil d'État distingue : l'agrément préfectoral des dépenses éligibles peut être attaqué par la voie de l'excès de pouvoir, mais la fixation de l'abattement ne se conteste qu'à l'occasion du litige fiscal portant sur le prélèvement lui-même.",
-      "source": "CE, 8e et 3e ch. réunies, 2 déc. 2026, n° 503859, L'Imperial Palace",
-      "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-02/503859",
+      "title": "Vignes plantées sans autorisation : le juge répressif peut modérer l'amende fiscale, mais pas en dispenser totalement le prévenu (Cass. crim., 4 nov. 2026, n° 25-83.186, F-B)",
+      "summary": "La chambre criminelle casse, sur le seul chef de la dispense de peine, l'arrêt de la cour d'appel d'Orléans qui, après avoir confirmé la culpabilité pour plantation de vigne sans autorisation et défaut d'arrachage, avait exonéré la prévenue de toute sanction : la nature mixte, à la fois répressive et indemnitaire, de l'amende fiscale exclut la dispense prévue par le droit commun de la peine.",
+      "source": "Cass. crim., 4 nov. 2026, n° 25-83.186 · Dalloz actualité, 4 déc. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/impossibilite-pour-juge-penal-de-prononcer-une-dispense-totale-d-amende-fiscale-quand-regime-e",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Charte IA de la Cour de cassation : la méthode des trois cases » : Yassine Bouaïcha lit dans le texte de la haute juridiction un modèle de gouvernance transposable aux entreprises",
-      "summary": "Usages autorisés, usages encadrés, usages proscrits — dont toute production automatisée de décision, même sous contrôle du magistrat : l'auteur montre comment la charte, qui rappelle que le gain de temps ne dispense jamais de vérifier, peut servir de grille aux directions juridiques.",
-      "source": "Village de la Justice · Charte éthique IA de la Cour de cassation",
-      "url": "https://www.village-justice.com/articles/charte-cour-cassation-methode-des-trois-cases-une-lecon-pour-les-entreprises,59709.html",
+      "title": "« L'imprescriptibilité de l'action en nullité d'une société pour illicéité de son objet, entre passé et avenir » : le CREDA discute l'arrêt de la chambre commerciale du 25 novembre 2026",
+      "summary": "Saisie à l'initiative du barreau de Lyon contre une société d'assistance aux victimes accusée d'exercer illégalement le droit, la chambre commerciale juge que l'action en nullité fondée sur l'objet statutaire illicite échappe à toute prescription (n° 24-15.973) ; la lettre en souligne le coût pour la sécurité juridique et s'interroge sur la survie de la solution sous l'article 1844-10 réécrit par la réforme des nullités de 2025.",
+      "source": "Lettre du CREDA-sociétés n° 2026-19, CCI Paris Île-de-France, 2 déc. 2026",
+      "url": "https://www.cci-paris-idf.fr/prospective/creda/imprescriptibilite-action-nullite-pour-objet-social-illicite",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "7 décembre 1944 : à Chicago, 52 États signent la convention relative à l'aviation civile internationale, acte de naissance de l'OACI",
-      "summary": "Conclue au terme de cinq semaines de conférence, la convention pose le principe de la souveraineté complète et exclusive de chaque État sur l'espace aérien au-dessus de son territoire ; entrée en vigueur le 4 avril 1947, elle compte aujourd'hui 193 parties, et le 7 décembre est devenu la Journée de l'aviation civile internationale.",
-      "source": "OACI, Doc 7300 · Recueil des traités des Nations unies, vol. 15",
-      "url": "https://www.icao.int/fr/history-icao-and-chicago-convention",
+      "title": "8 décembre 1991 : dans la forêt de Belovej, la Russie, l'Ukraine et la Biélorussie constatent que « l'URSS, en tant que sujet de droit international, cesse d'exister » et fondent la CEI",
+      "summary": "Signé par Boris Eltsine, Leonid Kravtchouk et Stanislas Chouchkevitch, l'accord s'appuie sur la qualité des trois républiques de fondatrices du traité d'union de 1922 pour en tirer la dissolution ; contesté par les autorités fédérales, il est entériné par la conférence d'Alma-Ata le 21 décembre, et Mikhaïl Gorbatchev démissionne le 25.",
+      "source": "European Network Remembrance and Solidarity",
+      "url": "https://enrs.eu/news/belovezha-accords",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Salarié de retour d'arrêt maladie : tant que la visite de reprise n'a pas eu lieu, le contrat reste suspendu et l'absence ne peut pas fonder un licenciement",
-      "summary": "La chambre sociale le rappelle dans sa production de fin novembre : seule la visite du médecin du travail met fin à la suspension ; l'employeur doit donc la provoquer dès qu'il connaît la date de fin de l'arrêt (dans les huit jours de la reprise après 60 jours d'absence pour maladie ou 30 jours pour accident du travail, art. R. 4624-31 C. trav.), avant tout reproche d'absence injustifiée.",
-      "source": "Cass. soc., 25 nov. 2026, n° 25-11.956 · Open Lefebvre Dalloz, 7 déc. 2026",
-      "url": "https://open.lefebvre-dalloz.fr/actualites/droit-social/semaine-jurisprudence-sociale-cour-cassation_fb45f9005-152c-47f4-be44-68b164e7e85d",
+      "title": "Partage judiciaire : pour toute instance introduite à compter du 1er janvier 2027, avocat obligatoire jusque devant le notaire commis et délais de contestation à peine d'irrecevabilité",
+      "summary": "Le décret n° 2026-964 du 18 octobre 2026 enferme la mission du notaire dans un délai de dix-huit mois, prorogeable par périodes de six mois, et limite à deux mois le délai pour formuler des observations sur le projet d'état liquidatif : les assignations encore en préparation doivent intégrer ce nouveau calendrier, et les instances en cours peuvent y basculer par convention.",
+      "source": "Ananke Avocats · décret n° 2026-964 du 18 oct. 2026 (art. 1361 nouveau CPC)",
+      "url": "https://www.ananke-avocats.fr/articles/partage-judiciaire-nouvelles-regles-procedure-applicables-compter-1er-janvier-2027-28.htm",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Mobilisation de la jeunesse : Sébastien Lecornu présente cet après-midi à Matignon de nouvelles mesures pour les lycéens et les étudiants",
-      "summary": "Après deux mois de blocages et une première série d'annonces le 26 octobre (fin de Parcoursup programmée en 2028, 15 000 places dans le supérieur), le Premier ministre doit détailler à 15h30 des mesures appelées à entrer dans le budget 2027, la création de 60 000 places entre 2027 et 2029 étant évoquée.",
-      "source": "Matignon · franceinfo, 7 déc. 2026",
-      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html",
+      "title": "Fête des Lumières : le réseau de bus TCL encore perturbé ce mardi à Lyon, dernier jour de la grève lancée par l'intersyndicale de Keolis",
+      "summary": "La CGT, l'UNSA et la CFDT réclament 200 euros nets d'augmentation pour tous les salariés et dénoncent le manque de conducteurs, en plein temps fort de la fréquentation du réseau, qui culmine traditionnellement le soir du 8 décembre.",
+      "source": "LyonMag",
+      "url": "https://www.lyonmag.com/article/155125/fete-des-lumieres-a-lyon-les-syndicats-des-bus-tcl-appellent-a-quatre-jours-de-greve",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Convention secrète de déchiffrement",
-    "subtitle": "Droit pénal · Article 434-15-2 du code pénal",
-    "defShort": "Clé, code ou mot de passe permettant de rendre intelligibles des données transformées par un moyen de cryptologie, dont le refus de remise aux autorités judiciaires, par celui qui la connaît, constitue un délit autonome.",
+    "term": "Dénaturation de la loi étrangère",
+    "subtitle": "Droit international privé · Procédure de cassation · Cass. civ. 1re, 21 nov. 1961, Montefiore",
+    "defShort": "Seul grief par lequel, traditionnellement, la Cour de cassation acceptait de contrôler l'application d'une loi étrangère : le juge du fond qui méconnaît le sens clair et précis d'un texte étranger le dénature, alors que son interprétation d'un texte obscur échappe au contrôle.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "L'article 434-15-2 du code pénal punit de trois ans d'emprisonnement et de 270 000 € d'amende quiconque, ayant connaissance de la convention secrète de déchiffrement d'un moyen de cryptologie susceptible d'avoir été utilisé pour préparer, faciliter ou commettre un crime ou un délit, refuse de la remettre aux autorités judiciaires ou de la mettre en œuvre sur leurs réquisitions. La peine est portée à cinq ans et 450 000 € lorsque la remise aurait permis d'éviter la commission d'une infraction ou d'en limiter les effets."
+        "body": "La Cour de cassation juge le respect de la loi, c'est-à-dire de la loi française. La loi étrangère, même désignée par la règle de conflit, y est traitée de façon singulière : son interprétation relève du pouvoir souverain des juges du fond, comme une question de fait. Pour éviter que ceux-ci ne lui fassent dire le contraire de ce qu'elle dit, la Cour s'est réservé un contrôle minimal, calqué sur celui de la dénaturation des écrits : elle censure le juge qui méconnaît le sens clair et précis du texte étranger, et seulement lui."
       },
       {
         "h": "Fondement",
-        "body": "La notion se rattache à la définition du moyen de cryptologie donnée par l'article 29 de la loi n° 2004-575 du 21 juin 2004 (LCEN) : tout matériel ou logiciel conçu pour transformer des données à l'aide de conventions secrètes. Saisi d'une QPC, le Conseil constitutionnel a jugé le texte conforme (déc. n° 2018-696 QPC du 30 mars 2018) : l'obligation ne vise pas à obtenir des aveux, mais à permettre le déchiffrement de données déjà fixées sur un support, dont l'existence est établie, ce qui écarte la violation du droit de ne pas s'auto-incriminer."
+        "body": "Le principe remonte à l'arrêt Montefiore (Civ. 1re, 21 nov. 1961), qui transpose à la loi étrangère le grief de dénaturation forgé pour les contrats. Il se combine avec l'obligation, posée par les arrêts du 28 juin 2005 (Civ. 1re, Aubin ; Com., Itraco), pour le juge qui reconnaît applicable un droit étranger d'en rechercher la teneur, d'office ou à la demande d'une partie, et de donner au litige une solution conforme au droit positif étranger. La Cour contrôle donc que le juge a cherché ; elle ne contrôlait pas, au-delà de la dénaturation, ce qu'il a trouvé."
       },
       {
         "h": "Cas visés",
-        "body": "Le contentieux s'est cristallisé sur le code de déverrouillage du téléphone portable. Après des hésitations des juges du fond et une première cassation (Cass. crim., 13 oct. 2020, n° 20-80.150), l'Assemblée plénière a tranché (Cass. ass. plén., 7 nov. 2022, n° 21-83.146) : ce code constitue une convention secrète de déchiffrement lorsque l'appareil est équipé d'un moyen de cryptologie, ce que le juge doit vérifier, et une simple demande d'un enquêteur agissant sous le contrôle de l'autorité judiciaire vaut réquisition."
+        "body": "Il y a dénaturation lorsque le juge écarte un texte étranger dépourvu d'ambiguïté, lui ajoute une condition qu'il ne comporte pas ou en retient une lecture contraire à sa lettre. Il n'y en a pas lorsque le texte est obscur, qu'il appelle une interprétation, ou que la teneur du droit étranger résulte d'une jurisprudence ou d'une pratique : la lecture du juge du fond, fût-elle discutable, est alors souveraine. Le moyen doit citer précisément la disposition étrangère et le sens clair dont il se prévaut."
       },
       {
         "h": "Portée",
-        "body": "Le délit est autonome : il peut être retenu même si l'infraction principale n'est pas établie, dès lors que l'appareil est « susceptible » d'avoir servi à la commettre et que le prévenu connaissait le code. Il oblige ainsi à concilier efficacité de l'enquête numérique et garanties de la défense, notamment le droit de se taire, que la CEDH n'entend pas comme une protection des preuves existant indépendamment de la volonté du suspect."
+        "body": "L'arrêt d'Assemblée plénière du 4 décembre 2026 (n° 21-21.615) fait reculer ce modèle : lorsque la loi d'un autre État membre entre dans le champ du droit de l'Union, notamment parce qu'elle transpose une directive, l'obligation d'interprétation conforme interdit de laisser sa lecture au seul pouvoir souverain des juges du fond, et la Cour exerce un contrôle entier. Hors de ce champ, la dénaturation demeure le seul grief ouvert, ce qui fait coexister désormais deux régimes de contrôle de la loi étrangère."
       }
     ],
-    "seeAlso": "Voir aussi — moyen de cryptologie (art. 29 LCEN) · réquisitions judiciaires (art. 60-1 et 77-1-1 CPP) · mise au clair des données (art. 230-1 CPP) · droit de ne pas contribuer à sa propre incrimination · apologie du terrorisme (art. 421-2-5 C. pén.)"
+    "seeAlso": "Voir aussi — dénaturation des écrits (art. 1192 C. civ.) · office du juge et loi étrangère (Civ. 1re, 28 juin 2005) · certificat de coutume · interprétation conforme (art. 288 TFUE) · pouvoir souverain des juges du fond"
   },
-  "date": "2026-12-07",
-  "dateShort": "7 déc.",
-  "slot": "midi",
+  "date": "2026-12-08",
+  "dateShort": "8 déc.",
+  "slot": "matin",
   "astro": {
-    "n": 98,
-    "title": "La fin d'une étoile-trou noir",
-    "subtitle": "Quand l'enveloppe disparaît, le trou noir qu'elle cachait apparaît au grand jour",
+    "n": 99,
+    "title": "Les objets de transition",
+    "subtitle": "Comment reconnaître un trou noir en train de sortir de son enveloppe",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Une phase qui doit finir",
-        "body": "Une étoile-trou noir (jour 96) ne peut pas durer indéfiniment : les petits points rouges (jour 88) disparaissent presque tous de l'univers plus récent (jour 93), et leur cycle d'activité (jour 97) semble court. Quelque chose met donc fin à l'enveloppe. Les modèles envisagent deux issues, qui ne s'excluent pas. La première est l'épuisement : le trou noir avale peu à peu le gaz qui l'entoure, et l'enveloppe, privée de matière, s'amincit jusqu'à ne plus rien cacher. C'est la même logique que pour une étoile ordinaire, dont l'équilibre (jour 12) cède quand son combustible s'épuise."
+        "h": "Chercher l'entre-deux",
+        "body": "Si une étoile-trou noir (jour 96) finit par perdre son enveloppe (jour 98), on devrait trouver des astres saisis au milieu du passage : plus tout à fait des petits points rouges (jour 88), pas encore des noyaux actifs de galaxie ordinaires (jour 77). Les astronomes les appellent objets de transition : des astres qui portent à la fois des traits de l'état ancien et de l'état nouveau. Le problème est de les reconnaître, puisqu'on ne les voit jamais changer : la transformation prend bien plus longtemps qu'une vie humaine. Il faut donc des indices lisibles sur un seul cliché."
       },
       {
-        "h": "Ou bien le souffle",
-        "body": "La seconde issue est plus brutale. En grossissant, le trou noir libère de plus en plus d'énergie (jour 83). Au-delà de la limite d'Eddington (jour 76), cette énergie ne se contente plus de chauffer l'enveloppe : elle la repousse vers l'extérieur. Les astronomes parlent alors de vent : un flux de gaz chassé loin du centre par l'énergie qui en sort. C'est une forme de rétroaction (jour 77) : le trou noir disperse lui-même le gaz qui le nourrissait et le dissimulait, et coupe du même coup sa propre croissance."
+        "h": "Premier indice : la couleur",
+        "body": "Un petit point rouge doit sa teinte à l'enveloppe, qui rougit la lumière du disque d'accrétion (jour 95). Si cette enveloppe s'amincit, une partie de la lumière du disque, très chaud, passe directement. Or la couleur d'un objet dit sa température (jour 13) : un gaz très chaud tire vers le bleu. Un objet de transition devrait donc mêler les deux, avec une lumière rouge dominante et une composante bleue qui pointe, accompagnée des premiers rayons X (jour 70), que l'enveloppe arrêtait jusque-là."
       },
       {
-        "h": "Ce que l'on verrait ensuite",
-        "body": "Dans les deux cas, une fois l'enveloppe dissipée, le disque d'accrétion (jour 75) n'est plus masqué : sa lumière intense et ses rayons X (jour 70) s'échappent librement. L'objet cesserait alors d'être un petit point rouge pour devenir un noyau actif de galaxie (jour 77), voire un quasar. Si ce scénario est juste, les astronomes devraient trouver des objets de transition, à moitié dévoilés. Leur recherche est en cours ; leur existence reste, à ce stade, une prédiction (jour 34)."
+        "h": "Second indice : des raies qui bleuissent",
+        "body": "Si l'enveloppe est soufflée par un vent (jour 98), le gaz chassé vers nous absorbe une partie de la lumière qui le traverse et y imprime des raies d'absorption (jour 94). Comme ce gaz s'approche, l'effet Doppler (jour 16) déplace ces raies vers les couleurs plus bleues : c'est le décalage vers le bleu, symétrique du décalage vers le rouge (jour 17). L'écart mesuré donne la vitesse du vent. Un petit point rouge dont les raies d'absorption bleuissent serait un candidat sérieux au statut d'objet de transition."
       }
     ],
     "keyTerms": [
       {
-        "term": "Vent (astrophysique)",
-        "def": "Flux de gaz chassé loin d'un astre par l'énergie qu'il rayonne ; autour d'un trou noir, il peut disperser la matière qui l'alimentait."
+        "term": "Objet de transition",
+        "def": "Astre qui présente à la fois des traits d'un état ancien et d'un état nouveau, et qu'on interprète comme saisi au milieu d'un changement trop lent pour être observé directement."
+      },
+      {
+        "term": "Décalage vers le bleu",
+        "def": "Déplacement des raies d'un spectre vers les couleurs plus bleues, signe que la source, ou le gaz qui absorbe sa lumière, se rapproche de nous."
       }
     ],
-    "recap": "Une étoile-trou noir prendrait fin soit parce que le trou noir épuise son enveloppe, soit parce qu'il la souffle par un vent ; dans les deux cas, il apparaîtrait ensuite comme un noyau actif ordinaire.",
-    "next": "Demain — les objets de transition : comment reconnaître un trou noir en train de sortir de son enveloppe."
+    "recap": "Un trou noir qui sort de son enveloppe se trahirait par une lumière qui bleuit et par des raies d'absorption décalées vers le bleu, signature d'un vent dirigé vers nous.",
+    "next": "Demain — les premiers candidats : ce que Webb a peut-être déjà vu, et pourquoi la prudence s'impose."
   }
 }

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "count": 98,
+  "updated": "2026-12-08",
+  "count": 99,
   "lessons": [
     {
       "n": 1,
@@ -843,6 +843,15 @@
       "title": "La fin d'une étoile-trou noir",
       "terms": [
         "Vent (astrophysique)"
+      ]
+    },
+    {
+      "n": 99,
+      "file": "astro/lessons/099-les-objets-de-transition.json",
+      "title": "Les objets de transition",
+      "terms": [
+        "Objet de transition",
+        "Décalage vers le bleu"
       ]
     }
   ]

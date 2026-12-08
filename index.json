@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-07",
-  "updatedSlot": "midi",
-  "count": 32,
+  "updated": "2026-12-08",
+  "updatedSlot": "matin",
+  "count": 31,
   "editions": [
+    {
+      "date": "2026-12-08",
+      "slot": "matin",
+      "file": "editions/2026-12-08-matin.json",
+      "essentiel": "Loi d'un autre État membre : l'Assemblée plénière de la Cour de cassation s'arroge le contrôle de son interprétation lorsqu'elle entre dans le champ du droit de l'Union (Cass. ass. plén., 4 déc. 2026, n° 21-21.615, B+R)",
+      "term": "Dénaturation de la loi étrangère",
+      "rubriques": [
+        "Budget de l'État pour 2027 : dernière ligne droite au Sénat, qui achève l'examen du PLF avant le vote solennel sur l'ensemble, prévu demain à partir de 16 h 30",
+        "Vignes plantées sans autorisation : le juge répressif peut modérer l'amende fiscale, mais pas en dispenser totalement le prévenu (Cass. crim., 4 nov. 2026, n° 25-83.186, F-B)",
+        "« L'imprescriptibilité de l'action en nullité d'une société pour illicéité de son objet, entre passé et avenir » : le CREDA discute l'arrêt de la chambre commerciale du 25 novembre 2026",
+        "8 décembre 1991 : dans la forêt de Belovej, la Russie, l'Ukraine et la Biélorussie constatent que « l'URSS, en tant que sujet de droit international, cesse d'exister » et fondent la CEI",
+        "Partage judiciaire : pour toute instance introduite à compter du 1er janvier 2027, avocat obligatoire jusque devant le notaire commis et délais de contestation à peine d'irrecevabilité",
+        "Fête des Lumières : le réseau de bus TCL encore perturbé ce mardi à Lyon, dernier jour de la grève lancée par l'intersyndicale de Keolis"
+      ]
+    },
     {
       "date": "2026-12-07",
       "slot": "midi",
@@ -451,36 +466,6 @@
         "23 novembre 1407 : Louis d'Orléans, frère de Charles VI, est assassiné rue Vieille-du-Temple sur ordre de Jean sans Peur",
         "QPC hors les murs : le Conseil constitutionnel tient demain à Bobigny sa quatorzième audience délocalisée, sur la détention provisoire des parents et les frais de garde des animaux saisis",
         "Climat : après 49 heures de prolongation, la COP31 d'Antalya s'achève sans accord, l'Union européenne rejetant un texte muet sur la sortie des énergies fossiles"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "slot": "midi",
-      "file": "editions/2026-11-22-midi.json",
-      "essentiel": "Soupçons de fuites vers le RN : le préfet du Loiret Hugues Moutouh demande à être relevé de ses fonctions, au cœur d'une information judiciaire pour violation du secret de l'enquête",
-      "term": "Emploi à la décision du Gouvernement",
-      "rubriques": [
-        "Entrée en vigueur « dès publication » : le décret n° 2026-1068 du 20 novembre 2026 rend immédiatement applicable l'interdiction de déplacement des supporters lyonnais à Lille",
-        "Centre « Pausa » de Bayonne : le Conseil d'État annule la condamnation de l'État à rembourser 836 740 € à l'agglomération Pays basque",
-        "Accidentés de la route : l'indemnisation coûte trois fois plus cher qu'il y a vingt ans, et les assureurs dénoncent une « judiciarisation »",
-        "22 novembre 1963 : John F. Kennedy est assassiné à Dallas, et la commission Warren conclura à l'action d'un tireur isolé",
-        "Jurisprudence inventée par l'IA : la CEDH interdit pour deux ans à une avocate roumaine de représenter des requérants devant elle",
-        "Cargo échoué dans les Landes : le remorquage du Miro-G retardé par la météo, onze personnes hélitreuillées samedi soir"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "slot": "matin",
-      "file": "editions/2026-11-22-matin.json",
-      "essentiel": "Adoption après kafala : la Cour de cassation refuse de reconnaître une adoption plénière étrangère qui ne dit rien du consentement (Cass. 1re civ., 18 nov. 2026, FS-B)",
-      "term": "Effet atténué de l'ordre public international",
-      "rubriques": [
-        "Infiltration civile : le décret n° 2026-1061 du 18 novembre 2026 confie au SIAT l'évaluation des personnes appelées à devenir « infiltrés civils »",
-        "Abus de confiance et blanchiment de fraude fiscale : la chambre criminelle rectifie deux raisonnements d'une cour d'appel (Cass. crim., 18 nov. 2026, n° 25-85.828, B)",
-        "Finances publiques : la Cour des comptes recense 18 mesures susceptibles de rapporter de 32 à 38 milliards d'euros dès 2027",
-        "22 novembre 1975 : deux jours après la mort de Franco, Juan Carlos de Bourbon est proclamé roi d'Espagne devant les Cortes",
-        "Un avocat pour chaque enfant en assistance éducative : la loi n° 2026-630 entre en vigueur le 6 janvier 2027, et les barreaux alertent sur son financement",
-        "Sommet de Bruxelles : l'Union européenne et le Royaume-Uni d'Andy Burnham signent un accord de rapprochement qualifié d'« historique »"
       ]
     }
   ]
