@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-08",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-08",
+      "slot": "midi",
+      "file": "editions/2026-12-08-midi.json",
+      "essentiel": "Couple d'octogénaires mort à quinze jours d'intervalle à Chahaignes : le fils, son ex-compagne et le fils de celle-ci jugés depuis ce mardi par la cour d'assises de la Sarthe",
+      "term": "Indivisibilité de l'aveu judiciaire",
+      "rubriques": [
+        "Communes nouvelles : l'Assemblée adopte en première lecture la proposition de loi sénatoriale qui en facilite la création et le fonctionnement, en ajoutant une consultation des électeurs",
+        "Rémunération d'un dirigeant résident de France travaillant en partie à Londres : l'emploi s'exerce là où il est physiquement présent, non au siège de la société (CE, 2 déc. 2026, n° 505053)",
+        "« Le marché de l'IA juridique manque de vision » : une tribune déplore l'uniformité des offres des legaltechs et interroge la stratégie d'une filière soutenue par l'État",
+        "8 décembre 1864 : par l'encyclique Quanta cura et le Syllabus qui l'accompagne, Pie IX condamne quatre-vingts « erreurs » de la modernité, dont la liberté de conscience et la séparation de l'Église et de l'État",
+        "Référé fiscal : pas de dispense d'avocat pour contester l'ordonnance qui refuse les garanties offertes à l'appui d'un sursis de paiement (CE, 2 déc. 2026, n° 514604, mentionné aux tables)",
+        "Vague de froid : six départements du Nord-Est en vigilance jaune neige-verglas ce mardi, de l'Aisne à la Moselle"
+      ]
+    },
     {
       "date": "2026-12-08",
       "slot": "matin",
