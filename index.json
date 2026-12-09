@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-09",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-09",
+      "slot": "midi",
+      "file": "editions/2026-12-09-midi.json",
+      "essentiel": "Procès du canal Telegram « Femmeblancherie » : neuf nouveaux membres de la mouvance masculiniste comparaissent depuis ce mercredi devant la 17e chambre du tribunal correctionnel de Paris",
+      "term": "Provocation à la preuve",
+      "rubriques": [
+        "Sport : le décret n° 2026-1135 du 7 décembre 2026, publié au Journal officiel de ce mercredi, fixe le nouveau règlement disciplinaire type des fédérations sportives agréées",
+        "Testing à l'entrée d'une discothèque : pour la CEDH, l'opération qui a permis de condamner l'exploitant pour discrimination n'est pas une provocation policière (SEJAC c. France, 3 déc. 2026)",
+        "« Procédure orale en appel : les conclusions échappent au formalisme de l'article 954 » : Kenneth Kponou lit dans un arrêt publié de la deuxième chambre civile un rappel à l'ordre adressé aux cours d'appel",
+        "9 décembre 1948 : à Paris, l'Assemblée générale des Nations unies adopte la Convention pour la prévention et la répression du crime de génocide",
+        "Frais de déplacement des agents publics : la majoration temporaire de 3,2 % des indemnités kilométriques ne couvre que les trajets effectués jusqu'au 31 décembre 2026",
+        "Croissance : Roland Lescure abaisse la prévision du gouvernement à 0,2 % pour 2026 et 0,5 % pour 2027, mais maintient l'objectif d'un déficit public à 5 %"
+      ]
+    },
     {
       "date": "2026-12-09",
       "slot": "matin",
