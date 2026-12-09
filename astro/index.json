@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "count": 99,
+  "updated": "2026-12-09",
+  "count": 100,
   "lessons": [
     {
       "n": 1,
@@ -852,6 +852,14 @@
       "terms": [
         "Objet de transition",
         "Décalage vers le bleu"
+      ]
+    },
+    {
+      "n": 100,
+      "file": "astro/lessons/100-les-premiers-candidats.json",
+      "title": "Les premiers candidats",
+      "terms": [
+        "Candidat (astrophysique)"
       ]
     }
   ]

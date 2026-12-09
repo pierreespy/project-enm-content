@@ -1,125 +1,121 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Couple d'octogénaires mort à quinze jours d'intervalle à Chahaignes : le fils, son ex-compagne et le fils de celle-ci jugés depuis ce mardi par la cour d'assises de la Sarthe",
-    "dek": "Alain Pacouret et Monique Calippe, 84 ans, sont morts fin 2023 et début 2024 dans leur maison du sud de la Sarthe ; l'accusation reproche à Alexandre Pacouret et Stéphanie Valès de les avoir séquestrés, maltraités et dépouillés de leurs économies avant de les tuer, le fils de l'accusée étant poursuivi pour séquestration. Stéphanie Valès, qui avait reconnu en garde à vue avoir étranglé Monique Calippe sans intention de la tuer, est revenue sur ses aveux ; Alexandre Pacouret nie toute implication. Verdict attendu le 16 décembre.",
-    "source": "Cour d'assises de la Sarthe, Le Mans, 8-16 déc. 2026 · ICI Maine",
-    "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-maine/ca-a-ete-un-choc-le-proces-du-double-assassinat-d-un-couple-d-octogenaires-ravive-le-traumatisme-a-chahaignes-2527432"
+    "title": "Ordinateur d'un avocat remis au juge par un tiers : la chambre criminelle impose toutes les garanties de la perquisition en cabinet (Cass. crim., 8 déc. 2026, n° 26-81.095, publié au Bulletin)",
+    "dek": "Le juge d'instruction avait obtenu de l'ancienne associée d'un avocat collaborateur, mis en cause, la remise de l'ordinateur professionnel qu'elle lui avait confié ; la chambre de l'instruction d'Amiens avait refusé d'annuler la mesure et l'expertise qui en découlait. Cassation, au visa de l'article 8 de la Convention européenne et de l'article 56-1 du code de procédure pénale : si cette remise n'entre pas dans la lettre du texte, ses effets sont ceux d'une perquisition, et le juge, qui connaissait la qualité d'avocat de l'utilisateur, devait faire intervenir le bâtonnier, lui ouvrir la faculté d'opposition et, le cas échéant, l'arbitrage du juge des libertés et de la détention.",
+    "source": "Cass. crim., 8 déc. 2026, n° 26-81.095, formation de section, publié au Bulletin · Kohen Avocats",
+    "url": "https://kohenavocats.com/perquisition-cabinet-avocat-ordinateur-remis-tiers-secret-professionnel/"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Communes nouvelles : l'Assemblée adopte en première lecture la proposition de loi sénatoriale qui en facilite la création et le fonctionnement, en ajoutant une consultation des électeurs",
-      "summary": "Votée lundi après-midi par 75 voix contre 9 (texte adopté n° 393), la proposition d'Agnès Canayer et Sonia de La Provôté repousse notamment au 1er septembre 2027 la date limite de rattachement cantonal de certaines communes nouvelles de 3 500 à 3 999 habitants et ouvre aux communes historiques l'expérimentation des antennes d'officine de pharmacie ; le texte, modifié, repart au Sénat.",
-      "source": "Assemblée nationale, séance du 7 déc. 2026 · scrutin sur l'ensemble",
-      "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/adoption-de-la-proposition-de-loi-visant-a-faciliter-la-creation-et-le-fonctionnement-des-communes-nouvelles",
+      "title": "Nucléaire : le décret n° 2026-1131 du 7 décembre 2026, publié au Journal officiel d'hier, autorise la création des installations Penly 3 et Penly 4, deux réacteurs EPR2 en Seine-Maritime",
+      "summary": "Premier décret d'autorisation de création du programme EPR2, le texte fixe à vingt ans à compter de sa publication le délai imparti à EDF pour le premier chargement en combustible de chaque réacteur, et lève l'obstacle qui interdisait jusqu'ici d'engager la construction des bâtiments nucléaires, les seuls travaux préparatoires ayant été couverts par l'autorisation environnementale de 2024.",
+      "source": "Décret n° 2026-1131 du 7 déc. 2026, JORF n° 0286 du 8 déc. 2026",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201842",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Rémunération d'un dirigeant résident de France travaillant en partie à Londres : l'emploi s'exerce là où il est physiquement présent, non au siège de la société (CE, 2 déc. 2026, n° 505053)",
-      "summary": "Interprétant l'article 15 de la convention fiscale franco-britannique du 19 juin 2008, le Conseil d'État juge que la présomption de rattachement des fonctions de direction à l'État du siège ne joue que s'il n'est pas établi que ces fonctions ont été effectivement exercées dans un autre État, et renvoie l'affaire à la cour administrative d'appel de Paris.",
-      "source": "CE, 8e et 3e ch. réunies, 2 déc. 2026, n° 505053",
-      "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-02/505053",
+      "title": "Servitude de passage : le bail emphytéotique consenti sur le fonds dominant ne décharge pas son propriétaire des frais d'entretien que le titre met à sa charge (Cass. 3e civ., 3 déc. 2026, n° 25-11.369, publié)",
+      "summary": "Rejetant le pourvoi formé contre un arrêt de la cour d'appel d'Aix-en-Provence, la troisième chambre civile juge, au visa des articles 697 et 698 du code civil, que le propriétaire du fonds servant conserve son action contre le propriétaire du fonds dominant pour l'arriéré comme pour les factures à venir, même si ce fonds a été donné à bail emphytéotique et que ce bail est publié.",
+      "source": "Cass. 3e civ., 3 déc. 2026, n° 25-11.369, publié au Bulletin",
+      "url": "https://www.courdecassation.fr/decision/6b1141246c2e177812821d1b",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Le marché de l'IA juridique manque de vision » : une tribune déplore l'uniformité des offres des legaltechs et interroge la stratégie d'une filière soutenue par l'État",
-      "summary": "Constatant que la plupart des acteurs proposent des outils de recherche et de rédaction quasi interchangeables, l'auteur, qui prend l'exemple de Doctrine et évoque l'initiative France Legaltech pilotée par la DGE du ministère de l'Économie, reproche à la filière de privilégier l'imitation à la différenciation et de manquer d'une vision de long terme sur ce que l'IA doit apporter aux professionnels du droit.",
-      "source": "Village de la Justice, tribune, 5 déc. 2026",
-      "url": "https://www.village-justice.com/articles/tribune-marche-juridique-manque-vision,60499.html",
+      "title": "« Legal privilege à la française : précisions réglementaires et incertitudes persistantes » : Maxime Barba passe au crible les deux décrets du 17 novembre 2026 sur la confidentialité des consultations des juristes d'entreprise",
+      "summary": "Les décrets n° 2026-1054 et 2026-1055, pris pour l'application de la loi n° 2026-122 du 23 février 2026, règlent le classement et l'intégrité des consultations, la procédure de contestation et la formation éthique quinquennale des juristes ; le commentaire salue les clarifications mais relève les zones grises d'un dispositif qui protège l'entreprise, non le juriste, et réserve les pouvoirs d'enquête des autorités de l'Union, à trois semaines de son entrée en vigueur.",
+      "source": "Dalloz actualité, 8 déc. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/legal-privilege-francaise-precisions-reglementaires-et-incertitudes-persistantes",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "8 décembre 1864 : par l'encyclique Quanta cura et le Syllabus qui l'accompagne, Pie IX condamne quatre-vingts « erreurs » de la modernité, dont la liberté de conscience et la séparation de l'Église et de l'État",
-      "summary": "Publié trois mois après la convention de septembre par laquelle Napoléon III s'engageait à retirer ses troupes de Rome, le Syllabus range parmi les propositions condamnées l'idée que le pontife romain doive « se réconcilier et transiger avec le progrès, le libéralisme et la civilisation moderne » ; sa publication est d'abord interdite en France, où il nourrira durablement l'anticléricalisme républicain jusqu'à la loi de 1905.",
-      "source": "Encyclopædia Britannica · texte de l'encyclique sur vatican.va",
-      "url": "https://www.britannica.com/topic/Syllabus-of-Errors",
+      "title": "9 décembre 1905 : la loi concernant la séparation des Églises et de l'État est promulguée, et « la République ne reconnaît, ne salarie ni ne subventionne aucun culte »",
+      "summary": "Rapportée par Aristide Briand, votée par la Chambre en juillet puis par le Sénat le 6 décembre, la loi met fin au régime concordataire de 1801 en garantissant, à son article 1er, la liberté de conscience et le libre exercice des cultes sous les seules restrictions de l'ordre public ; elle ne s'applique toujours pas en Alsace-Moselle, et sa date est devenue celle de la journée nationale de la laïcité.",
+      "source": "Vie publique, « La loi du 9 décembre 1905 de séparation des Églises et de l'État »",
+      "url": "https://www.vie-publique.fr/fiches/271400-la-loi-du-9-decembre-1905-de-separation-des-eglises-et-de-letat",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Référé fiscal : pas de dispense d'avocat pour contester l'ordonnance qui refuse les garanties offertes à l'appui d'un sursis de paiement (CE, 2 déc. 2026, n° 514604, mentionné aux tables)",
-      "summary": "Saisi par une société redressée à l'impôt sur les sociétés au titre de 2016 à 2018, le Conseil d'État rappelle qu'aucune disposition du code de justice administrative ni du livre des procédures fiscales ne dispense le contribuable du ministère d'avocat à ce stade, et que la recevabilité de la demande au juge du référé fiscal reste subordonnée à la consignation d'un dixième des impôts contestés (art. L. 279 LPF).",
-      "source": "CE, 8e et 3e ch. réunies, 2 déc. 2026, n° 514604 · Mispelon Avocats, veille du 30 nov. au 4 déc. 2026",
-      "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-02/514604",
+      "title": "Plainte avec constitution de partie civile en diffamation : la prescription de trois mois est suspendue tant que le réquisitoire du parquet n'a pas été versé au dossier (Cass. crim., 8 déc. 2026, n° 26-80.036)",
+      "summary": "Censurant la chambre de l'instruction de Basse-Terre, qui avait constaté la prescription après un non-lieu, la chambre criminelle combine l'article 65 de la loi du 29 juillet 1881 et l'article 9-3 du code de procédure pénale : la partie civile ne pouvant agir pendant ce temps de transmission interne, le délai est suspendu de plein droit ; le conseil de la victime doit néanmoins dater précisément ce versement et relancer par un acte interruptif utile dans chaque fenêtre de trois mois.",
+      "source": "Cass. crim., 8 déc. 2026, n° 26-80.036 · Kohen Avocats",
+      "url": "https://kohenavocats.com/plainte-diffamation-delai-prescription-3-mois-suspendu-versement-requisitoire-cassation-8-decembre-2026/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Vague de froid : six départements du Nord-Est en vigilance jaune neige-verglas ce mardi, de l'Aisne à la Moselle",
-      "summary": "L'Aisne, les Ardennes, la Marne, la Meurthe-et-Moselle, la Meuse et la Moselle sont concernés surtout entre 15 heures et minuit, alors que les minimales descendent de -2 à -5 °C du Nord-Est au Centre-Est et que des pluies verglaçantes et brouillards givrants sont redoutés dans la soirée.",
-      "source": "Météo-France · CNews, 8 déc. 2026",
-      "url": "https://www.cnews.fr/france/2026-12-08/neige-verglas-voici-les-6-departements-places-en-vigilance-jaune-ce-mardi-1968229",
+      "title": "BCE : son chef économiste Philip Lane juge presque acquise une hausse des taux le 17 décembre, de 2,50 % à 2,75 %, et écarte toute aide à la France sans plan budgétaire solide",
+      "summary": "Dans un entretien au Monde publié hier, il précise que la banque centrale n'interviendrait sur la dette française qu'en cas de panique injustifiée des marchés, et non si les taux montent sous l'effet de l'incertitude politique et budgétaire ; la hausse porterait à 75 points de base le resserrement engagé depuis juin.",
+      "source": "BCE, entretien de Philip Lane avec Le Monde, 8 déc. 2026",
+      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.fr.html",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Indivisibilité de l'aveu judiciaire",
-    "subtitle": "Droit civil · Droit de la preuve · Article 1383-2 du Code civil",
-    "defShort": "Règle selon laquelle celui qui invoque l'aveu fait en justice par son adversaire doit le prendre tout entier : il ne peut en retenir la part qui lui est favorable et écarter les restrictions ou explications dont l'auteur l'a assorti.",
+    "term": "Obligation propter rem",
+    "subtitle": "Droit civil des biens · Articles 698 et 699 du Code civil",
+    "defShort": "Obligation dont le débiteur est désigné non par sa personne mais par sa qualité de titulaire d'un droit réel sur une chose : elle pèse sur quiconque détient ce droit, se transmet avec lui et cesse, en principe, quand on s'en défait.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "L'aveu judiciaire — la déclaration par laquelle une partie reconnaît, devant le juge saisi du litige, un fait de nature à produire contre elle des conséquences juridiques — fait pleine foi contre son auteur. Mais cette force probante a une contrepartie : l'aveu ne peut être divisé contre celui qui l'a fait. Si le défendeur déclare « j'ai bien reçu ces 10 000 euros, mais à titre de don », le demandeur ne peut retenir la remise des fonds pour prouver le prêt et rejeter l'intention libérale : il doit accepter l'aveu tel quel ou prouver autrement."
+        "body": "Littéralement « obligation à cause de la chose », l'obligation propter rem — ou obligation réelle — est une catégorie hybride : c'est une véritable dette, exécutable sur l'ensemble du patrimoine du débiteur, mais son débiteur est déterminé par la chose. Est tenu celui qui est propriétaire, ou titulaire d'un droit réel, au moment où l'obligation doit être exécutée. Elle suit le bien entre les mains des acquéreurs successifs sans qu'aucune cession de dette soit nécessaire, ce qui la distingue de l'obligation personnelle ordinaire."
       },
       {
         "h": "Fondement",
-        "body": "L'ancien article 1356 du Code civil, devenu l'article 1383-2 depuis l'ordonnance du 10 février 2016, dispose que l'aveu judiciaire fait foi contre celui qui l'a fait, qu'il ne peut être divisé contre son auteur et qu'il est irrévocable, sauf erreur de fait. La règle procède de l'idée que l'aveu est un mode de preuve parfait parce qu'il émane de la partie elle-même : la loyauté interdit d'en faire un instrument tronqué. Elle ne vaut que pour l'aveu judiciaire ; l'aveu extrajudiciaire, dont la valeur probante est laissée à l'appréciation du juge (art. 1383-1), n'y est pas soumis."
+        "body": "Le code ne la nomme pas, mais en offre l'archétype en matière de servitudes : l'article 698 met les frais des ouvrages nécessaires à l'usage de la servitude à la charge du propriétaire du fonds dominant, sauf stipulation contraire du titre, et l'article 699 permet au propriétaire du fonds servant tenu par le titre de faire ces ouvrages de s'en affranchir en abandonnant le fonds assujetti. La doctrine (Ginossar, Scapel) en a tiré une théorie générale ; la jurisprudence la mobilise pour les charges de copropriété, les obligations de clôture ou de bornage et les clauses environnementales de l'article L. 132-3 du code de l'environnement."
       },
       {
         "h": "Cas visés",
-        "body": "La doctrine distingue l'aveu pur et simple, l'aveu qualifié et l'aveu complexe. L'aveu qualifié reconnaît le fait en lui donnant une autre nature (« j'ai reçu la somme, mais en don ») : il est indivisible. L'aveu complexe reconnaît le fait et y ajoute un fait distinct, postérieur, qui en neutralise les effets (« j'ai emprunté, mais j'ai remboursé ») : la jurisprudence l'admet en principe indivisible, mais autorise le juge à le diviser lorsque le fait ajouté est invraisemblable ou contredit par d'autres éléments de preuve. Les déclarations sans lien avec le fait avoué, enfin, peuvent toujours être écartées."
+        "body": "Charges de copropriété dues par le copropriétaire en titre à la date d'exigibilité ; frais d'entretien d'une servitude mis par le titre à la charge du fonds dominant ou servant ; contribution aux frais de bornage ou de mur mitoyen ; obligations réelles environnementales souscrites depuis 2016. L'arrêt de la troisième chambre civile du 3 décembre 2026 (n° 25-11.369) en illustre la logique : la charge suit la propriété du fonds dominant, et non son occupant, si bien que la conclusion d'un bail emphytéotique ne la transfère pas à l'emphytéote."
       },
       {
         "h": "Portée",
-        "body": "L'indivisibilité est une règle de preuve légale, propre au procès civil où les modes de preuve sont hiérarchisés. Le procès pénal en prend le contre-pied : selon l'article 428 du Code de procédure pénale, l'aveu, comme tout élément de preuve, est laissé à la libre appréciation des juges, qui peuvent en retenir une partie, l'écarter s'il est rétracté ou contredit, et le confronter aux autres charges. C'est pourquoi des aveux de garde à vue sur lesquels l'accusé revient à l'audience ne lient jamais une cour d'assises, qui forme son intime conviction sur l'ensemble du dossier."
+        "body": "Son trait le plus singulier est la faculté d'abandon, ou déguerpissement : parce que la dette est attachée à la chose, le débiteur peut s'en libérer pour l'avenir en renonçant au bien ou au droit qui la fonde (art. 699 ; art. 656 pour le mur mitoyen). Cette faculté ne couvre pas les dettes déjà échues, qui restent personnelles. La qualification commande aussi la question de la transmission : l'acquéreur répond des échéances postérieures à son acquisition, le vendeur de celles qui étaient exigibles avant, sauf convention contraire entre eux, inopposable au créancier."
       }
     ],
-    "seeAlso": "Voir aussi — aveu extrajudiciaire (art. 1383-1 C. civ.) · serment décisoire (art. 1385 C. civ.) · liberté de la preuve en matière pénale (art. 427 CPP) · commencement de preuve par écrit"
+    "seeAlso": "Voir aussi — déguerpissement (art. 699 et 656 C. civ.) · obligation réelle environnementale (art. L. 132-3 C. env.) · charges de copropriété (art. 10 L. 10 juill. 1965) · servitude du fait de l'homme (art. 686 C. civ.) · droit réel de jouissance spéciale"
   },
-  "date": "2026-12-08",
-  "dateShort": "8 déc.",
-  "slot": "midi",
+  "date": "2026-12-09",
+  "dateShort": "9 déc.",
+  "slot": "matin",
   "astro": {
-    "n": 99,
-    "title": "Les objets de transition",
-    "subtitle": "Comment reconnaître un trou noir en train de sortir de son enveloppe",
+    "n": 100,
+    "title": "Les premiers candidats",
+    "subtitle": "Ce que Webb a peut-être déjà vu, et pourquoi un indice ne fait pas une preuve",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Chercher l'entre-deux",
-        "body": "Si une étoile-trou noir (jour 96) finit par perdre son enveloppe (jour 98), on devrait trouver des astres saisis au milieu du passage : plus tout à fait des petits points rouges (jour 88), pas encore des noyaux actifs de galaxie ordinaires (jour 77). Les astronomes les appellent objets de transition : des astres qui portent à la fois des traits de l'état ancien et de l'état nouveau. Le problème est de les reconnaître, puisqu'on ne les voit jamais changer : la transformation prend bien plus longtemps qu'une vie humaine. Il faut donc des indices lisibles sur un seul cliché."
+        "h": "Des indices déjà sur les clichés",
+        "body": "Les deux signatures décrites hier, une lumière qui bleuit et des raies d'absorption décalées vers le bleu (jour 99), ne sont pas restées théoriques. En passant au crible des centaines de petits points rouges (jour 88), des équipes ont relevé des objets dont la couleur ou les raies vont dans ce sens, et quelques-uns d'où partent des rayons X (jour 70) que l'enveloppe aurait dû arrêter. Ce sont des candidats : des objets qui correspondent au portrait attendu, sans qu'on puisse encore affirmer qu'ils en sont."
       },
       {
-        "h": "Premier indice : la couleur",
-        "body": "Un petit point rouge doit sa teinte à l'enveloppe, qui rougit la lumière du disque d'accrétion (jour 95). Si cette enveloppe s'amincit, une partie de la lumière du disque, très chaud, passe directement. Or la couleur d'un objet dit sa température (jour 13) : un gaz très chaud tire vers le bleu. Un objet de transition devrait donc mêler les deux, avec une lumière rouge dominante et une composante bleue qui pointe, accompagnée des premiers rayons X (jour 70), que l'enveloppe arrêtait jusque-là."
+        "h": "Pourquoi la couleur ne suffit pas",
+        "body": "Le premier écueil tient à la couleur elle-même. La plupart des petits points rouges présentent déjà, aux longueurs d'onde les plus courtes, une petite composante bleue : leur lumière, rouge dans l'ensemble, remonte vers le bleu à une extrémité. Un excès de bleu ne distingue donc pas à coup sûr un objet en transition d'un point rouge ordinaire. Il peut aussi venir d'ailleurs : de jeunes étoiles chaudes dans la galaxie hôte, ou une seconde galaxie qui se trouve, par hasard, dans la même direction et superpose sa lumière."
       },
       {
-        "h": "Second indice : des raies qui bleuissent",
-        "body": "Si l'enveloppe est soufflée par un vent (jour 98), le gaz chassé vers nous absorbe une partie de la lumière qui le traverse et y imprime des raies d'absorption (jour 94). Comme ce gaz s'approche, l'effet Doppler (jour 16) déplace ces raies vers les couleurs plus bleues : c'est le décalage vers le bleu, symétrique du décalage vers le rouge (jour 17). L'écart mesuré donne la vitesse du vent. Un petit point rouge dont les raies d'absorption bleuissent serait un candidat sérieux au statut d'objet de transition."
+        "h": "La règle du faisceau",
+        "body": "Les astronomes procèdent donc comme un juge face à des indices graves mais isolés : aucun ne suffit seul, la conviction naît de leur concordance. Un candidat sérieux doit réunir la couleur, les raies décalées vers le bleu et les rayons X, et chaque indice doit résister aux explications concurrentes. Il faut enfin du nombre : si ces objets sont bien des étapes d'une même histoire, leur proportion parmi les petits points rouges doit correspondre à la durée de la transition. Un cas unique ne dit rien de cette proportion."
       }
     ],
     "keyTerms": [
       {
-        "term": "Objet de transition",
-        "def": "Astre qui présente à la fois des traits d'un état ancien et d'un état nouveau, et qu'on interprète comme saisi au milieu d'un changement trop lent pour être observé directement."
-      },
-      {
-        "term": "Décalage vers le bleu",
-        "def": "Déplacement des raies d'un spectre vers les couleurs plus bleues, signe que la source, ou le gaz qui absorbe sa lumière, se rapproche de nous."
+        "term": "Candidat (astrophysique)",
+        "def": "Objet dont les observations correspondent au portrait attendu d'une catégorie d'astres, mais dont l'appartenance à cette catégorie n'est pas encore établie faute d'indices suffisants ou concordants."
       }
     ],
-    "recap": "Un trou noir qui sort de son enveloppe se trahirait par une lumière qui bleuit et par des raies d'absorption décalées vers le bleu, signature d'un vent dirigé vers nous.",
-    "next": "Demain — les premiers candidats : ce que Webb a peut-être déjà vu, et pourquoi la prudence s'impose."
+    "recap": "Webb a repéré des objets qui ressemblent à des étoiles-trous noirs en train de perdre leur enveloppe, mais seule la concordance de plusieurs indices, sur un nombre suffisant d'objets, permettra de le confirmer.",
+    "next": "Demain — compter pour comprendre : ce que la proportion d'objets de transition dirait de la durée du passage."
   }
 }

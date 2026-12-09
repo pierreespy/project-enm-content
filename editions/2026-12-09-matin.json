@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Ordinateur d'un avocat remis au juge par un tiers : la chambre criminelle impose toutes les garanties de la perquisition en cabinet (Cass. crim., 8 déc. 2026, n° 26-81.095, publié au Bulletin)",
+    "dek": "Le juge d'instruction avait obtenu de l'ancienne associée d'un avocat collaborateur, mis en cause, la remise de l'ordinateur professionnel qu'elle lui avait confié ; la chambre de l'instruction d'Amiens avait refusé d'annuler la mesure et l'expertise qui en découlait. Cassation, au visa de l'article 8 de la Convention européenne et de l'article 56-1 du code de procédure pénale : si cette remise n'entre pas dans la lettre du texte, ses effets sont ceux d'une perquisition, et le juge, qui connaissait la qualité d'avocat de l'utilisateur, devait faire intervenir le bâtonnier, lui ouvrir la faculté d'opposition et, le cas échéant, l'arbitrage du juge des libertés et de la détention.",
+    "source": "Cass. crim., 8 déc. 2026, n° 26-81.095, formation de section, publié au Bulletin · Kohen Avocats",
+    "url": "https://kohenavocats.com/perquisition-cabinet-avocat-ordinateur-remis-tiers-secret-professionnel/"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Nucléaire : le décret n° 2026-1131 du 7 décembre 2026, publié au Journal officiel d'hier, autorise la création des installations Penly 3 et Penly 4, deux réacteurs EPR2 en Seine-Maritime",
+      "summary": "Premier décret d'autorisation de création du programme EPR2, le texte fixe à vingt ans à compter de sa publication le délai imparti à EDF pour le premier chargement en combustible de chaque réacteur, et lève l'obstacle qui interdisait jusqu'ici d'engager la construction des bâtiments nucléaires, les seuls travaux préparatoires ayant été couverts par l'autorisation environnementale de 2024.",
+      "source": "Décret n° 2026-1131 du 7 déc. 2026, JORF n° 0286 du 8 déc. 2026",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201842",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Servitude de passage : le bail emphytéotique consenti sur le fonds dominant ne décharge pas son propriétaire des frais d'entretien que le titre met à sa charge (Cass. 3e civ., 3 déc. 2026, n° 25-11.369, publié)",
+      "summary": "Rejetant le pourvoi formé contre un arrêt de la cour d'appel d'Aix-en-Provence, la troisième chambre civile juge, au visa des articles 697 et 698 du code civil, que le propriétaire du fonds servant conserve son action contre le propriétaire du fonds dominant pour l'arriéré comme pour les factures à venir, même si ce fonds a été donné à bail emphytéotique et que ce bail est publié.",
+      "source": "Cass. 3e civ., 3 déc. 2026, n° 25-11.369, publié au Bulletin",
+      "url": "https://www.courdecassation.fr/decision/6b1141246c2e177812821d1b",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« Legal privilege à la française : précisions réglementaires et incertitudes persistantes » : Maxime Barba passe au crible les deux décrets du 17 novembre 2026 sur la confidentialité des consultations des juristes d'entreprise",
+      "summary": "Les décrets n° 2026-1054 et 2026-1055, pris pour l'application de la loi n° 2026-122 du 23 février 2026, règlent le classement et l'intégrité des consultations, la procédure de contestation et la formation éthique quinquennale des juristes ; le commentaire salue les clarifications mais relève les zones grises d'un dispositif qui protège l'entreprise, non le juriste, et réserve les pouvoirs d'enquête des autorités de l'Union, à trois semaines de son entrée en vigueur.",
+      "source": "Dalloz actualité, 8 déc. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/legal-privilege-francaise-precisions-reglementaires-et-incertitudes-persistantes",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "9 décembre 1905 : la loi concernant la séparation des Églises et de l'État est promulguée, et « la République ne reconnaît, ne salarie ni ne subventionne aucun culte »",
+      "summary": "Rapportée par Aristide Briand, votée par la Chambre en juillet puis par le Sénat le 6 décembre, la loi met fin au régime concordataire de 1801 en garantissant, à son article 1er, la liberté de conscience et le libre exercice des cultes sous les seules restrictions de l'ordre public ; elle ne s'applique toujours pas en Alsace-Moselle, et sa date est devenue celle de la journée nationale de la laïcité.",
+      "source": "Vie publique, « La loi du 9 décembre 1905 de séparation des Églises et de l'État »",
+      "url": "https://www.vie-publique.fr/fiches/271400-la-loi-du-9-decembre-1905-de-separation-des-eglises-et-de-letat",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Plainte avec constitution de partie civile en diffamation : la prescription de trois mois est suspendue tant que le réquisitoire du parquet n'a pas été versé au dossier (Cass. crim., 8 déc. 2026, n° 26-80.036)",
+      "summary": "Censurant la chambre de l'instruction de Basse-Terre, qui avait constaté la prescription après un non-lieu, la chambre criminelle combine l'article 65 de la loi du 29 juillet 1881 et l'article 9-3 du code de procédure pénale : la partie civile ne pouvant agir pendant ce temps de transmission interne, le délai est suspendu de plein droit ; le conseil de la victime doit néanmoins dater précisément ce versement et relancer par un acte interruptif utile dans chaque fenêtre de trois mois.",
+      "source": "Cass. crim., 8 déc. 2026, n° 26-80.036 · Kohen Avocats",
+      "url": "https://kohenavocats.com/plainte-diffamation-delai-prescription-3-mois-suspendu-versement-requisitoire-cassation-8-decembre-2026/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "BCE : son chef économiste Philip Lane juge presque acquise une hausse des taux le 17 décembre, de 2,50 % à 2,75 %, et écarte toute aide à la France sans plan budgétaire solide",
+      "summary": "Dans un entretien au Monde publié hier, il précise que la banque centrale n'interviendrait sur la dette française qu'en cas de panique injustifiée des marchés, et non si les taux montent sous l'effet de l'incertitude politique et budgétaire ; la hausse porterait à 75 points de base le resserrement engagé depuis juin.",
+      "source": "BCE, entretien de Philip Lane avec Le Monde, 8 déc. 2026",
+      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.fr.html",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Obligation propter rem",
+    "subtitle": "Droit civil des biens · Articles 698 et 699 du Code civil",
+    "defShort": "Obligation dont le débiteur est désigné non par sa personne mais par sa qualité de titulaire d'un droit réel sur une chose : elle pèse sur quiconque détient ce droit, se transmet avec lui et cesse, en principe, quand on s'en défait.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "Littéralement « obligation à cause de la chose », l'obligation propter rem — ou obligation réelle — est une catégorie hybride : c'est une véritable dette, exécutable sur l'ensemble du patrimoine du débiteur, mais son débiteur est déterminé par la chose. Est tenu celui qui est propriétaire, ou titulaire d'un droit réel, au moment où l'obligation doit être exécutée. Elle suit le bien entre les mains des acquéreurs successifs sans qu'aucune cession de dette soit nécessaire, ce qui la distingue de l'obligation personnelle ordinaire."
+      },
+      {
+        "h": "Fondement",
+        "body": "Le code ne la nomme pas, mais en offre l'archétype en matière de servitudes : l'article 698 met les frais des ouvrages nécessaires à l'usage de la servitude à la charge du propriétaire du fonds dominant, sauf stipulation contraire du titre, et l'article 699 permet au propriétaire du fonds servant tenu par le titre de faire ces ouvrages de s'en affranchir en abandonnant le fonds assujetti. La doctrine (Ginossar, Scapel) en a tiré une théorie générale ; la jurisprudence la mobilise pour les charges de copropriété, les obligations de clôture ou de bornage et les clauses environnementales de l'article L. 132-3 du code de l'environnement."
+      },
+      {
+        "h": "Cas visés",
+        "body": "Charges de copropriété dues par le copropriétaire en titre à la date d'exigibilité ; frais d'entretien d'une servitude mis par le titre à la charge du fonds dominant ou servant ; contribution aux frais de bornage ou de mur mitoyen ; obligations réelles environnementales souscrites depuis 2016. L'arrêt de la troisième chambre civile du 3 décembre 2026 (n° 25-11.369) en illustre la logique : la charge suit la propriété du fonds dominant, et non son occupant, si bien que la conclusion d'un bail emphytéotique ne la transfère pas à l'emphytéote."
+      },
+      {
+        "h": "Portée",
+        "body": "Son trait le plus singulier est la faculté d'abandon, ou déguerpissement : parce que la dette est attachée à la chose, le débiteur peut s'en libérer pour l'avenir en renonçant au bien ou au droit qui la fonde (art. 699 ; art. 656 pour le mur mitoyen). Cette faculté ne couvre pas les dettes déjà échues, qui restent personnelles. La qualification commande aussi la question de la transmission : l'acquéreur répond des échéances postérieures à son acquisition, le vendeur de celles qui étaient exigibles avant, sauf convention contraire entre eux, inopposable au créancier."
+      }
+    ],
+    "seeAlso": "Voir aussi — déguerpissement (art. 699 et 656 C. civ.) · obligation réelle environnementale (art. L. 132-3 C. env.) · charges de copropriété (art. 10 L. 10 juill. 1965) · servitude du fait de l'homme (art. 686 C. civ.) · droit réel de jouissance spéciale"
+  },
+  "date": "2026-12-09",
+  "dateShort": "9 déc.",
+  "slot": "matin"
+}

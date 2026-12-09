@@ -1,0 +1,28 @@
+{
+  "n": 100,
+  "title": "Les premiers candidats",
+  "subtitle": "Ce que Webb a peut-être déjà vu, et pourquoi un indice ne fait pas une preuve",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Des indices déjà sur les clichés",
+      "body": "Les deux signatures décrites hier, une lumière qui bleuit et des raies d'absorption décalées vers le bleu (jour 99), ne sont pas restées théoriques. En passant au crible des centaines de petits points rouges (jour 88), des équipes ont relevé des objets dont la couleur ou les raies vont dans ce sens, et quelques-uns d'où partent des rayons X (jour 70) que l'enveloppe aurait dû arrêter. Ce sont des candidats : des objets qui correspondent au portrait attendu, sans qu'on puisse encore affirmer qu'ils en sont."
+    },
+    {
+      "h": "Pourquoi la couleur ne suffit pas",
+      "body": "Le premier écueil tient à la couleur elle-même. La plupart des petits points rouges présentent déjà, aux longueurs d'onde les plus courtes, une petite composante bleue : leur lumière, rouge dans l'ensemble, remonte vers le bleu à une extrémité. Un excès de bleu ne distingue donc pas à coup sûr un objet en transition d'un point rouge ordinaire. Il peut aussi venir d'ailleurs : de jeunes étoiles chaudes dans la galaxie hôte, ou une seconde galaxie qui se trouve, par hasard, dans la même direction et superpose sa lumière."
+    },
+    {
+      "h": "La règle du faisceau",
+      "body": "Les astronomes procèdent donc comme un juge face à des indices graves mais isolés : aucun ne suffit seul, la conviction naît de leur concordance. Un candidat sérieux doit réunir la couleur, les raies décalées vers le bleu et les rayons X, et chaque indice doit résister aux explications concurrentes. Il faut enfin du nombre : si ces objets sont bien des étapes d'une même histoire, leur proportion parmi les petits points rouges doit correspondre à la durée de la transition. Un cas unique ne dit rien de cette proportion."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Candidat (astrophysique)",
+      "def": "Objet dont les observations correspondent au portrait attendu d'une catégorie d'astres, mais dont l'appartenance à cette catégorie n'est pas encore établie faute d'indices suffisants ou concordants."
+    }
+  ],
+  "recap": "Webb a repéré des objets qui ressemblent à des étoiles-trous noirs en train de perdre leur enveloppe, mais seule la concordance de plusieurs indices, sur un nombre suffisant d'objets, permettra de le confirmer.",
+  "next": "Demain — compter pour comprendre : ce que la proportion d'objets de transition dirait de la durée du passage."
+}
