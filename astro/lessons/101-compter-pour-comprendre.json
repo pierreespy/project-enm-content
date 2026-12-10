@@ -1,0 +1,28 @@
+{
+  "n": 101,
+  "title": "Compter pour comprendre",
+  "subtitle": "Ce que la proportion d'objets de transition dirait de la durée du passage",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Un instantané qui contient une durée",
+      "body": "On ne voit jamais un astre changer : la transformation d'une étoile-trou noir (jour 96) prend bien plus longtemps qu'une vie humaine. Mais on voit beaucoup d'astres à la fois. Un relevé du ciel (jour 65) est un instantané pris sur une population entière, où chaque objet est saisi à un moment différent de son histoire. Or plus une étape dure, plus on a de chances de surprendre un objet en train de la traverser. Le nombre d'objets pris dans une étape renseigne donc sur la durée de cette étape, sans qu'il soit nécessaire d'en suivre un seul."
+    },
+    {
+      "h": "La règle de proportion",
+      "body": "Une comparaison aide à le voir. Qu'on photographie au hasard une salle d'audience sur une journée entière : si l'on y surprend presque toujours des plaidoiries et rarement le prononcé du délibéré, on en déduit que les unes durent bien plus longtemps que l'autre, sans avoir chronométré personne. De même, si les objets de transition (jour 99) représentent, disons, un centième des petits points rouges (jour 88), la transition durerait environ un centième de la vie d'une étoile-trou noir (jour 97). C'est ce que les astronomes appellent le cycle de service : la fraction du temps qu'un objet passe dans un état donné."
+    },
+    {
+      "h": "Les conditions du raisonnement",
+      "body": "La règle n'est fiable qu'à deux conditions. Il faut d'abord que tous les objets suivent bien la même histoire : si certains petits points rouges ne sortent jamais de leur enveloppe, la proportion mélange deux populations. Il faut ensuite compter juste : un objet de transition plus pâle, donc plus difficile à repérer, serait sous-représenté dans le relevé, et la durée sous-estimée. C'est pourquoi les candidats (jour 100) ne valent qu'en nombre : un cas isolé ne permet aucun décompte."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Cycle de service",
+      "def": "Fraction du temps qu'un astre passe dans un état donné, que l'on estime par la proportion d'objets observés dans cet état au sein d'une population qui suit la même évolution."
+    }
+  ],
+  "recap": "Faute de voir un astre changer, on compte : la part des objets saisis dans une étape mesure la part de leur vie que dure cette étape, à condition qu'ils suivent tous la même histoire et qu'on les détecte tous aussi bien.",
+  "next": "Demain — se tromper en comptant : le biais de sélection, ou pourquoi les objets les plus brillants trompent sur la population entière."
+}

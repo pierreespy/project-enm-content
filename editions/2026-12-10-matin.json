@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Fin du « devoir conjugal » : l'Assemblée nationale adopte à l'unanimité le texte de la commission mixte paritaire, le Sénat doit voter définitivement le 17 décembre",
+    "dek": "Les députés ont approuvé hier le texte de compromis qui complète l'article 215 du code civil : la communauté de vie entre époux ne crée aucune obligation d'entretenir des relations sexuelles. La disposition qui visait l'article 242, pour interdire de fonder un divorce pour faute sur l'absence de relations intimes, a en revanche disparu : supprimée par le Sénat, elle n'a pas été rétablie en CMP, si bien que la cohérence avec la jurisprudence sur le divorce pour faute restera l'affaire du juge.",
+    "source": "AFP / France 24, 9 déc. 2026 · Assemblée nationale, texte de la CMP sur la proposition de loi visant à mettre fin au devoir conjugal",
+    "url": "https://www.france24.com/fr/info-en-continu/20261209-devoir-conjugal-l-assembl%C3%A9e-vote-pour-en-finir-avec-une-obligation-sexuelle-dans-le-mariage"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Faux en art : l'Assemblée adopte en première lecture la réforme de la loi Bardoux de 1895, remplacée par un délit de fraude artistique inscrit au code du patrimoine",
+      "summary": "La proposition de loi du sénateur Bernard Fialaire, votée par le Sénat en mars 2023, punit la fraude artistique de cinq ans d'emprisonnement et 375 000 € d'amende (dix ans et un million d'euros en bande organisée), vise désormais aussi les fausses provenances et les faux certificats, et se voit adjoindre par les députés un volet civil ; modifiée, elle repart au Sénat en deuxième lecture.",
+      "source": "Assemblée nationale, 1re lecture, 4 déc. 2026 · NosParlementaires",
+      "url": "https://nosparlementaires.fr/actualites/faux-en-art-loi-bardoux-1895-assemblee-peines-faussaires",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Indivision successorale outre-mer : le tribunal qui autorise, malgré l'opposition d'un héritier, la vente ou le partage voulu par la majorité doit vérifier l'absence d'atteinte excessive aux droits des autres indivisaires (Cass. 1re civ., 9 déc. 2026, n° 24-22.771, publié)",
+      "summary": "Statuant sur l'article 2 de la loi « Letchimy » du 27 décembre 2018, qui permet aux indivisaires titulaires de plus de la moitié des droits de vendre ou de partager un bien successoral situé dans les collectivités d'outre-mer concernées, la première chambre civile précise l'office du juge saisi par l'opposant : le contrôle porte sur l'atteinte excessive aux droits des autres indivisaires, critère légal que le tribunal doit examiner concrètement.",
+      "source": "Cass. 1re civ., 9 déc. 2026, n° 24-22.771, publié au Bulletin · Kohen Avocats",
+      "url": "https://kohenavocats.com/loi-letchimy-heritier-oppose-vente-partage-tribunal-atteinte-excessive-cassation-9-decembre-2026/",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« Dignité humaine, risque pénal et pratiques sexuelles collectives : les nouvelles frontières de la police administrative » : Dalloz actualité commente la décision « Z Machine » du Conseil d'État",
+      "summary": "Revenant sur la fermeture administrative d'un établissement parisien organisant des rencontres sexuelles collectives payantes (CE, 15 juill. 2026, n° 513080), le commentaire montre comment le juge, dans la lignée de Morsang-sur-Orge, refuse de s'arrêter au consentement des participantes et fonde la mesure sur deux motifs autonomes : l'atteinte à la dignité, composante de l'ordre public, et la prévention d'infractions pénales.",
+      "source": "Dalloz actualité, flash Administratif",
+      "url": "https://www.dalloz-actualite.fr/flash/dignite-humaine-risque-penal-et-pratiques-sexuelles-collectives-nouvelles-frontieres-de-police",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "10 décembre 1982 : à Montego Bay, en Jamaïque, la convention des Nations unies sur le droit de la mer est ouverte à la signature et recueille 119 signatures le premier jour",
+      "summary": "Fruit de neuf ans de négociations, cette « constitution des océans » fixe la mer territoriale à douze milles, consacre la zone économique exclusive de deux cents milles, érige les grands fonds en patrimoine commun de l'humanité confié à l'Autorité internationale des fonds marins et crée le Tribunal international du droit de la mer de Hambourg ; elle n'entrera en vigueur qu'en 1994.",
+      "source": "Nations unies, Division des affaires maritimes et du droit de la mer",
+      "url": "https://www.un.org/depts/los/convention_agreements/convention_historical_perspective.htm",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Créancier saisissant face à la procédure collective du bailleur : la saisie-attribution des loyers pratiquée avant le jugement d'ouverture continue de capter les loyers échus après (Cass., 9 déc. 2026, n° 25-20.001, publié)",
+      "summary": "Sur le fondement de l'article L. 211-2 du code des procédures civiles d'exécution, l'effet attributif immédiat s'étend aux échéances à venir d'une créance à exécution successive, et le jugement d'ouverture est sans incidence sur lui ; pour le créancier, le réflexe est donc de saisir tôt les loyers entre les mains du locataire ou du mandataire de gestion, et pour l'administrateur ou le liquidateur, de ne pas compter sur ces loyers dans la trésorerie de la procédure.",
+      "source": "Cass., 9 déc. 2026, n° 25-20.001, publié au Bulletin · Kohen Avocats",
+      "url": "https://kohenavocats.fr/2026/12/09/saisie-attribution-loyers-mandat-gestion-jugement-ouverture-creance-execution-successive-9-decembre-2026/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Budget de la Sécurité sociale 2027 : après le 49.3 engagé par Sébastien Lecornu, les deux motions de censure déposées par la gauche seront débattues vendredi, le RN en arbitre",
+      "summary": "Le Premier ministre a engagé mardi la responsabilité du gouvernement sur la première partie du PLFSS ; il lui faudra recourir trois fois au 49.3 pour chacun des deux budgets, chaque fois exposé à la censure, alors que l'exécutif espère une adoption définitive avant Noël.",
+      "source": "France 24, 8 déc. 2026",
+      "url": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Condition purement potestative",
+    "subtitle": "Droit des obligations · Article 1304-2 du Code civil",
+    "defShort": "Condition dont la réalisation dépend de la seule volonté du débiteur, de sorte qu'il reste libre de s'engager ou non : l'obligation contractée sous une telle condition est nulle, car elle n'oblige en réalité personne.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "La condition est potestative lorsque sa réalisation dépend du pouvoir (potestas) d'une partie. Le droit ne la condamne pas en bloc : il distingue la condition purement potestative (« si je veux »), qui dépend du seul arbitraire du débiteur, de la condition simplement potestative, qui dépend aussi de circonstances extérieures que le débiteur ne maîtrise pas entièrement (« si je vends ma maison », « si je déménage »), et de la condition mixte, qui dépend à la fois de la volonté d'une partie et de celle d'un tiers. Seule la première est prohibée."
+      },
+      {
+        "h": "Fondement",
+        "body": "Depuis l'ordonnance du 10 février 2016, l'article 1304-2 dispose qu'est nulle l'obligation contractée sous une condition dont la réalisation dépend de la seule volonté du débiteur, cette nullité ne pouvant être invoquée lorsque l'obligation a été exécutée en connaissance de cause. Le texte reprend l'ancien article 1174, mais le recentre sur la volonté du débiteur : une condition qui dépend de la seule volonté du créancier n'est pas visée, puisqu'elle ne prive pas l'engagement de sérieux. La sanction frappe l'obligation entière, et non la seule clause."
+      },
+      {
+        "h": "Cas visés",
+        "body": "La jurisprudence en restreint fortement le champ. Elle refuse la qualification aux stipulations qui touchent la durée ou les modalités de l'engagement plutôt que son existence : c'est ce que rappelle la chambre commerciale le 9 décembre 2026 (n° 24-18.179, publié), à propos d'une clause permettant au seul locataire de résilier par anticipation un contrat à durée déterminée, qui « n'affecte que la durée du lien contractuel et non l'existence même de l'obligation ». De même, la promesse unilatérale, le pacte de préférence ou la vente à l'essai échappent à la prohibition, la liberté laissée à l'une des parties faisant l'objet même de l'accord."
+      },
+      {
+        "h": "Portée",
+        "body": "La notion sert surtout de repoussoir : en pratique, l'argument de la potestativité échoue presque toujours, et le contentieux des clauses discrétionnaires se déplace vers d'autres outils, l'abus dans l'exercice d'une prérogative contractuelle, le déséquilibre significatif (art. 1171 C. civ. et L. 442-1 C. com.) ou la clause privant de sa substance l'obligation essentielle (art. 1170). Le rédacteur prudent encadre donc la faculté de sortie (préavis, indemnité, motifs) moins pour la sauver de l'article 1304-2 que de ces mécanismes."
+      }
+    ],
+    "seeAlso": "Voir aussi — condition simplement potestative · condition mixte · condition casuelle (art. 1304 C. civ.) · condition réputée accomplie (art. 1304-3) · clause de dédit · faculté de résiliation unilatérale"
+  },
+  "date": "2026-12-10",
+  "dateShort": "10 déc.",
+  "slot": "matin"
+}

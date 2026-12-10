@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-09",
-  "updatedSlot": "midi",
-  "count": 32,
+  "updated": "2026-12-10",
+  "updatedSlot": "matin",
+  "count": 31,
   "editions": [
+    {
+      "date": "2026-12-10",
+      "slot": "matin",
+      "file": "editions/2026-12-10-matin.json",
+      "essentiel": "Fin du « devoir conjugal » : l'Assemblée nationale adopte à l'unanimité le texte de la commission mixte paritaire, le Sénat doit voter définitivement le 17 décembre",
+      "term": "Condition purement potestative",
+      "rubriques": [
+        "Faux en art : l'Assemblée adopte en première lecture la réforme de la loi Bardoux de 1895, remplacée par un délit de fraude artistique inscrit au code du patrimoine",
+        "Indivision successorale outre-mer : le tribunal qui autorise, malgré l'opposition d'un héritier, la vente ou le partage voulu par la majorité doit vérifier l'absence d'atteinte excessive aux droits des autres indivisaires (Cass. 1re civ., 9 déc. 2026, n° 24-22.771, publié)",
+        "« Dignité humaine, risque pénal et pratiques sexuelles collectives : les nouvelles frontières de la police administrative » : Dalloz actualité commente la décision « Z Machine » du Conseil d'État",
+        "10 décembre 1982 : à Montego Bay, en Jamaïque, la convention des Nations unies sur le droit de la mer est ouverte à la signature et recueille 119 signatures le premier jour",
+        "Créancier saisissant face à la procédure collective du bailleur : la saisie-attribution des loyers pratiquée avant le jugement d'ouverture continue de capter les loyers échus après (Cass., 9 déc. 2026, n° 25-20.001, publié)",
+        "Budget de la Sécurité sociale 2027 : après le 49.3 engagé par Sébastien Lecornu, les deux motions de censure déposées par la gauche seront débattues vendredi, le RN en arbitre"
+      ]
+    },
     {
       "date": "2026-12-09",
       "slot": "midi",
@@ -451,36 +466,6 @@
         "25 novembre 1915 : Albert Einstein présente à l'Académie de Prusse les équations définitives de la relativité générale",
         "Renvoi après cassation : la partie qui ne comparaît pas devant la juridiction de renvoi reste tenue par ses conclusions antérieures",
         "Violences faites aux femmes : rassemblements partout en France ce mercredi soir, avant les grandes marches du samedi 28 novembre"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "slot": "midi",
-      "file": "editions/2026-11-24-midi.json",
-      "essentiel": "Mort de Nahel : la cour d'appel de Versailles renvoie finalement le policier devant la cour d'assises des Hauts-de-Seine pour meurtre",
-      "term": "Effet de purge de la décision de mise en accusation",
-      "rubriques": [
-        "Relance et décentralisation du logement : l'Assemblée nationale procède cet après-midi au vote solennel sur le projet de loi, adopté par le Sénat en juillet",
-        "Surendettement : la recevabilité du dossier ne remet pas en cause une saisie-attribution antérieure dont l'effet attributif était déjà acquis (Cass. 2e civ., 19 nov. 2026, n° 24-10.115, B)",
-        "« Empêchement administratif individuel de manifester : quel régime ? » : pour Didier Truchet, l'usage des MICAS contre des manifestants relève du détournement de procédure",
-        "24 novembre 1832 : la Caroline du Sud adopte l'ordonnance de nullification et déclare inapplicables sur son sol les tarifs douaniers fédéraux",
-        "Surendettement des personnes âgées : recevabilité devant la commission, prise en compte des frais de dépendance et d'hébergement, préservation du logement",
-        "Pharmacie : Sanofi annonce le rachat de l'américain Insmed pour environ 41 milliards de dollars, la plus grosse acquisition de son histoire"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "slot": "matin",
-      "file": "editions/2026-11-24-matin.json",
-      "essentiel": "Contribution des laboratoires pharmaceutiques : le Conseil constitutionnel censure la validation rétroactive, pour 2014 à 2024, des sommes versées par l'industrie",
-      "term": "Droit de repentir",
-      "rubriques": [
-        "Loi de finances de fin de gestion pour 2026 : le Sénat examine cet après-midi les conclusions de la commission mixte paritaire, avant de reprendre le PLF 2027",
-        "Congé triennal pour démolir et reconstruire : le bailleur commercial ne peut, en cours d'instance, substituer à ce motif la dangerosité de l'immeuble (Cass. 3e civ., 19 nov. 2026, n° 25-17.299, B)",
-        "« QPC : premier arrivé, seul servi (sauf vraie nouveauté) » : le gel des questions sérielles décrypté",
-        "24 novembre 1859 : Charles Darwin publie à Londres De l'origine des espèces",
-        "Élections au Conseil national des barreaux : les avocats votent ce mardi, en ligne, de 5 h à 22 h, pour la mandature 2027-2029",
-        "Choose France – Édition France : 273 projets et 42,5 milliards d'euros d'investissements annoncés par les entreprises françaises"
       ]
     }
   ]
