@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-10",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-10",
+      "slot": "midi",
+      "file": "editions/2026-12-10-midi.json",
+      "essentiel": "Peines planchers pour les violences contre policiers, gendarmes et pompiers : le Sénat examine cet après-midi une proposition de loi que sa propre commission des lois n'a pas adoptée",
+      "term": "Possession d'état conforme au titre",
+      "rubriques": [
+        "Violences en santé : un décret publié ce jeudi au Journal officiel crée la « Plateforme CNVS », fichier national de signalement des violences subies par les soignants",
+        "Mère seule ayant eu recours à une PMA et reconnaissance de complaisance par un tiers : le juge qui rejette sa contestation doit mettre en balance l'intérêt de l'enfant et celui de la mère (Cass. 1re civ., 9 déc. 2026, n° 25-19.297)",
+        "« Navi Pillay, prix Nobel de la paix 2026 : le droit international contre la loi du plus fort » : The Conversation analyse la portée d'une distinction remise ce jeudi à Oslo",
+        "10 décembre 1948 : au palais de Chaillot, l'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme",
+        "Honoraires d'avocat payés sans réserve : sans mention du temps passé et du taux horaire, les factures ne rendent pas le paiement irrévocable (Cass. 2e civ., 26 nov. 2026, n° 25-13.140, publié)",
+        "Budget de l'État 2027 : adopté par le Sénat (188 voix contre 123), le projet de loi de finances voit la commission mixte paritaire échouer en une heure et repart à l'Assemblée"
+      ]
+    },
     {
       "date": "2026-12-10",
       "slot": "matin",

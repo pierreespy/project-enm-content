@@ -1,95 +1,95 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Fin du « devoir conjugal » : l'Assemblée nationale adopte à l'unanimité le texte de la commission mixte paritaire, le Sénat doit voter définitivement le 17 décembre",
-    "dek": "Les députés ont approuvé hier le texte de compromis qui complète l'article 215 du code civil : la communauté de vie entre époux ne crée aucune obligation d'entretenir des relations sexuelles. La disposition qui visait l'article 242, pour interdire de fonder un divorce pour faute sur l'absence de relations intimes, a en revanche disparu : supprimée par le Sénat, elle n'a pas été rétablie en CMP, si bien que la cohérence avec la jurisprudence sur le divorce pour faute restera l'affaire du juge.",
-    "source": "AFP / France 24, 9 déc. 2026 · Assemblée nationale, texte de la CMP sur la proposition de loi visant à mettre fin au devoir conjugal",
-    "url": "https://www.france24.com/fr/info-en-continu/20261209-devoir-conjugal-l-assembl%C3%A9e-vote-pour-en-finir-avec-une-obligation-sexuelle-dans-le-mariage"
+    "title": "Peines planchers pour les violences contre policiers, gendarmes et pompiers : le Sénat examine cet après-midi une proposition de loi que sa propre commission des lois n'a pas adoptée",
+    "dek": "La proposition de loi n° 124 (2026-2027) entend rétablir, douze ans après leur suppression en 2014, des peines minimales pour les crimes et les délits punis d'au moins trois ans commis contre les membres de la force publique et les sapeurs-pompiers. Faute de texte adopté en commission le 2 décembre, c'est la version initiale qui est discutée en séance, sur le rapport de Jacqueline Eustache-Brinio : tout l'enjeu sera de concilier l'automaticité recherchée avec le principe d'individualisation des peines.",
+    "source": "Sénat, séance publique du 10 déc. 2026 · proposition de loi n° 124 (2026-2027) · rapport n° 219 de la commission des lois",
+    "url": "https://www.senat.fr/leg/ppl26-124.html"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Faux en art : l'Assemblée adopte en première lecture la réforme de la loi Bardoux de 1895, remplacée par un délit de fraude artistique inscrit au code du patrimoine",
-      "summary": "La proposition de loi du sénateur Bernard Fialaire, votée par le Sénat en mars 2023, punit la fraude artistique de cinq ans d'emprisonnement et 375 000 € d'amende (dix ans et un million d'euros en bande organisée), vise désormais aussi les fausses provenances et les faux certificats, et se voit adjoindre par les députés un volet civil ; modifiée, elle repart au Sénat en deuxième lecture.",
-      "source": "Assemblée nationale, 1re lecture, 4 déc. 2026 · NosParlementaires",
-      "url": "https://nosparlementaires.fr/actualites/faux-en-art-loi-bardoux-1895-assemblee-peines-faussaires",
+      "title": "Violences en santé : un décret publié ce jeudi au Journal officiel crée la « Plateforme CNVS », fichier national de signalement des violences subies par les soignants",
+      "summary": "Pris après avis de la CNIL rendu le 12 novembre 2026, le décret n° 2026-1146 du 8 décembre 2026 autorise un traitement de données destiné à recueillir et orienter les signalements de violences effectués par les professionnels de santé et les personnels des structures sanitaires et médico-sociales, au profit de la coordination nationale sur les violences en santé.",
+      "source": "JORF n° 0288 du 10 déc. 2026, texte n° 35",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222785",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Indivision successorale outre-mer : le tribunal qui autorise, malgré l'opposition d'un héritier, la vente ou le partage voulu par la majorité doit vérifier l'absence d'atteinte excessive aux droits des autres indivisaires (Cass. 1re civ., 9 déc. 2026, n° 24-22.771, publié)",
-      "summary": "Statuant sur l'article 2 de la loi « Letchimy » du 27 décembre 2018, qui permet aux indivisaires titulaires de plus de la moitié des droits de vendre ou de partager un bien successoral situé dans les collectivités d'outre-mer concernées, la première chambre civile précise l'office du juge saisi par l'opposant : le contrôle porte sur l'atteinte excessive aux droits des autres indivisaires, critère légal que le tribunal doit examiner concrètement.",
-      "source": "Cass. 1re civ., 9 déc. 2026, n° 24-22.771, publié au Bulletin · Kohen Avocats",
-      "url": "https://kohenavocats.com/loi-letchimy-heritier-oppose-vente-partage-tribunal-atteinte-excessive-cassation-9-decembre-2026/",
+      "title": "Mère seule ayant eu recours à une PMA et reconnaissance de complaisance par un tiers : le juge qui rejette sa contestation doit mettre en balance l'intérêt de l'enfant et celui de la mère (Cass. 1re civ., 9 déc. 2026, n° 25-19.297)",
+      "summary": "Rappelant que la paternité établie par reconnaissance se conteste en prouvant que son auteur n'est pas le père (art. 332, al. 2, C. civ.) et que l'action, ingérence dans la vie privée et familiale, poursuit le but légitime de l'accès de l'enfant à ses origines, la première chambre civile exige, au titre de l'article 8 de la Convention européenne, une pesée concrète des intérêts concurrents en présence.",
+      "source": "Cass. 1re civ., 9 déc. 2026, n° 25-19.297",
+      "url": "https://www.courdecassation.fr/decision/6b192dd16c2e177812c63ca1",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Dignité humaine, risque pénal et pratiques sexuelles collectives : les nouvelles frontières de la police administrative » : Dalloz actualité commente la décision « Z Machine » du Conseil d'État",
-      "summary": "Revenant sur la fermeture administrative d'un établissement parisien organisant des rencontres sexuelles collectives payantes (CE, 15 juill. 2026, n° 513080), le commentaire montre comment le juge, dans la lignée de Morsang-sur-Orge, refuse de s'arrêter au consentement des participantes et fonde la mesure sur deux motifs autonomes : l'atteinte à la dignité, composante de l'ordre public, et la prévention d'infractions pénales.",
-      "source": "Dalloz actualité, flash Administratif",
-      "url": "https://www.dalloz-actualite.fr/flash/dignite-humaine-risque-penal-et-pratiques-sexuelles-collectives-nouvelles-frontieres-de-police",
+      "title": "« Navi Pillay, prix Nobel de la paix 2026 : le droit international contre la loi du plus fort » : The Conversation analyse la portée d'une distinction remise ce jeudi à Oslo",
+      "summary": "À travers le parcours de l'ancienne présidente du Tribunal pénal international pour le Rwanda, juge à la Cour pénale internationale (2003-2008) puis haute-commissaire des Nations unies aux droits de l'homme (2008-2014), l'analyse lit le choix du comité Nobel comme une défense des juridictions internationales au moment où leurs juges font l'objet de sanctions.",
+      "source": "The Conversation France · cérémonie d'Oslo, 10 déc. 2026",
+      "url": "https://theconversation.com/navi-pillay-prix-nobel-de-la-paix-2026-le-droit-international-contre-la-loi-du-plus-fort-294072",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "10 décembre 1982 : à Montego Bay, en Jamaïque, la convention des Nations unies sur le droit de la mer est ouverte à la signature et recueille 119 signatures le premier jour",
-      "summary": "Fruit de neuf ans de négociations, cette « constitution des océans » fixe la mer territoriale à douze milles, consacre la zone économique exclusive de deux cents milles, érige les grands fonds en patrimoine commun de l'humanité confié à l'Autorité internationale des fonds marins et crée le Tribunal international du droit de la mer de Hambourg ; elle n'entrera en vigueur qu'en 1994.",
-      "source": "Nations unies, Division des affaires maritimes et du droit de la mer",
-      "url": "https://www.un.org/depts/los/convention_agreements/convention_historical_perspective.htm",
+      "title": "10 décembre 1948 : au palais de Chaillot, l'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme",
+      "summary": "Adoptée par 48 voix, sans opposition et avec 8 abstentions (résolution 217 A (III)), la Déclaration, à laquelle René Cassin a pris une part décisive, n'a pas de force obligatoire par elle-même mais a inspiré les deux Pactes de 1966 et la Convention européenne des droits de l'homme ; sa date d'adoption est devenue la Journée des droits de l'homme.",
+      "source": "Nations unies, Déclaration universelle des droits de l'homme",
+      "url": "https://www.un.org/fr/universal-declaration-human-rights/",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Créancier saisissant face à la procédure collective du bailleur : la saisie-attribution des loyers pratiquée avant le jugement d'ouverture continue de capter les loyers échus après (Cass., 9 déc. 2026, n° 25-20.001, publié)",
-      "summary": "Sur le fondement de l'article L. 211-2 du code des procédures civiles d'exécution, l'effet attributif immédiat s'étend aux échéances à venir d'une créance à exécution successive, et le jugement d'ouverture est sans incidence sur lui ; pour le créancier, le réflexe est donc de saisir tôt les loyers entre les mains du locataire ou du mandataire de gestion, et pour l'administrateur ou le liquidateur, de ne pas compter sur ces loyers dans la trésorerie de la procédure.",
-      "source": "Cass., 9 déc. 2026, n° 25-20.001, publié au Bulletin · Kohen Avocats",
-      "url": "https://kohenavocats.fr/2026/12/09/saisie-attribution-loyers-mandat-gestion-jugement-ouverture-creance-execution-successive-9-decembre-2026/",
+      "title": "Honoraires d'avocat payés sans réserve : sans mention du temps passé et du taux horaire, les factures ne rendent pas le paiement irrévocable (Cass. 2e civ., 26 nov. 2026, n° 25-13.140, publié)",
+      "summary": "En l'absence de convention d'honoraires, des factures réglées après service rendu et détaillant les diligences ne suffisent pas à fermer la contestation devant le bâtonnier : la deuxième chambre civile censure le premier président qui n'a pas recherché si elles indiquaient le temps consacré et le taux horaire appliqué, sans régularisation possible a posteriori.",
+      "source": "Dalloz actualité, 10 déc. 2026 · Cass. 2e civ., 26 nov. 2026, n° 25-13.140",
+      "url": "https://www.dalloz-actualite.fr/flash/facturation-des-honoraires-sans-taux-horaire-ni-decompte-des-heures-pas-d-irrevocabilite-du-pa",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Budget de la Sécurité sociale 2027 : après le 49.3 engagé par Sébastien Lecornu, les deux motions de censure déposées par la gauche seront débattues vendredi, le RN en arbitre",
-      "summary": "Le Premier ministre a engagé mardi la responsabilité du gouvernement sur la première partie du PLFSS ; il lui faudra recourir trois fois au 49.3 pour chacun des deux budgets, chaque fois exposé à la censure, alors que l'exécutif espère une adoption définitive avant Noël.",
-      "source": "France 24, 8 déc. 2026",
-      "url": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
+      "title": "Budget de l'État 2027 : adopté par le Sénat (188 voix contre 123), le projet de loi de finances voit la commission mixte paritaire échouer en une heure et repart à l'Assemblée",
+      "summary": "Remanié par la majorité sénatoriale, qui y a ajouté 3,5 milliards d'euros d'économies, le texte revient en nouvelle lecture devant les députés, où un nouveau recours au 49.3 est jugé probable, le gouvernement visant une adoption définitive avant Noël.",
+      "source": "Légifiscal, 10 déc. 2026 · Sénat, scrutin n° 251 du 9 déc. 2026",
+      "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Condition purement potestative",
-    "subtitle": "Droit des obligations · Article 1304-2 du Code civil",
-    "defShort": "Condition dont la réalisation dépend de la seule volonté du débiteur, de sorte qu'il reste libre de s'engager ou non : l'obligation contractée sous une telle condition est nulle, car elle n'oblige en réalité personne.",
+    "term": "Possession d'état conforme au titre",
+    "subtitle": "Droit de la filiation · Articles 311-1, 333 et 334 du Code civil",
+    "defShort": "Situation dans laquelle la filiation vécue (l'enfant traité, nommé et reconnu comme celui de son parent) coïncide avec la filiation établie par l'acte de naissance ou la reconnaissance : elle restreint le cercle des personnes admises à contester le lien, raccourcit le délai d'action et, au bout de cinq ans, rend la filiation incontestable sauf par le ministère public.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "La condition est potestative lorsque sa réalisation dépend du pouvoir (potestas) d'une partie. Le droit ne la condamne pas en bloc : il distingue la condition purement potestative (« si je veux »), qui dépend du seul arbitraire du débiteur, de la condition simplement potestative, qui dépend aussi de circonstances extérieures que le débiteur ne maîtrise pas entièrement (« si je vends ma maison », « si je déménage »), et de la condition mixte, qui dépend à la fois de la volonté d'une partie et de celle d'un tiers. Seule la première est prohibée."
+        "body": "La possession d'état est la filiation vécue. Elle s'établit par une réunion suffisante de faits révélant le lien (art. 311-1 C. civ.), que la doctrine regroupe classiquement en trois éléments : le tractatus (la personne a été traitée comme l'enfant de ceux dont on la dit issue et les a traités comme ses parents), le nomen (elle porte leur nom) et la fama (la famille, la société et l'autorité publique la reconnaissent comme telle). Elle doit être continue, paisible, publique et non équivoque (art. 311-2). Elle est dite « conforme au titre » lorsqu'elle concorde avec le titre, c'est-à-dire l'acte de naissance ou l'acte de reconnaissance."
       },
       {
         "h": "Fondement",
-        "body": "Depuis l'ordonnance du 10 février 2016, l'article 1304-2 dispose qu'est nulle l'obligation contractée sous une condition dont la réalisation dépend de la seule volonté du débiteur, cette nullité ne pouvant être invoquée lorsque l'obligation a été exécutée en connaissance de cause. Le texte reprend l'ancien article 1174, mais le recentre sur la volonté du débiteur : une condition qui dépend de la seule volonté du créancier n'est pas visée, puisqu'elle ne prive pas l'engagement de sérieux. La sanction frappe l'obligation entière, et non la seule clause."
+        "body": "Depuis l'ordonnance du 4 juillet 2005, le régime des actions en contestation dépend de cette conformité. Lorsqu'elle existe, seuls l'enfant, l'un de ses père et mère ou celui qui se prétend le parent véritable peuvent agir, dans un délai de cinq ans à compter du jour où la possession d'état a cessé ou du décès du parent dont le lien est contesté (art. 333, al. 1er). Surtout, nul, à l'exception du ministère public, ne peut plus contester la filiation lorsque la possession d'état conforme au titre a duré au moins cinq ans depuis la naissance ou la reconnaissance (art. 333, al. 2). À défaut de conformité, l'action est ouverte à tout intéressé dans le délai de droit commun de dix ans (art. 334 et 321)."
       },
       {
         "h": "Cas visés",
-        "body": "La jurisprudence en restreint fortement le champ. Elle refuse la qualification aux stipulations qui touchent la durée ou les modalités de l'engagement plutôt que son existence : c'est ce que rappelle la chambre commerciale le 9 décembre 2026 (n° 24-18.179, publié), à propos d'une clause permettant au seul locataire de résilier par anticipation un contrat à durée déterminée, qui « n'affecte que la durée du lien contractuel et non l'existence même de l'obligation ». De même, la promesse unilatérale, le pacte de préférence ou la vente à l'essai échappent à la prohibition, la liberté laissée à l'une des parties faisant l'objet même de l'accord."
+        "body": "Le mécanisme joue d'abord contre les reconnaissances de complaisance : l'homme qui a reconnu l'enfant d'une autre et l'a élevé pendant cinq ans ne peut plus revenir sur son engagement, quand bien même l'expertise biologique l'exclurait. Le ministère public conserve en revanche une action autonome si des indices tirés des actes eux-mêmes rendent la filiation invraisemblable ou en cas de fraude à la loi (art. 336). La possession d'état peut aussi être constatée par un acte de notoriété délivré par le juge (art. 317) et constitue alors un mode autonome d'établissement de la filiation."
       },
       {
         "h": "Portée",
-        "body": "La notion sert surtout de repoussoir : en pratique, l'argument de la potestativité échoue presque toujours, et le contentieux des clauses discrétionnaires se déplace vers d'autres outils, l'abus dans l'exercice d'une prérogative contractuelle, le déséquilibre significatif (art. 1171 C. civ. et L. 442-1 C. com.) ou la clause privant de sa substance l'obligation essentielle (art. 1170). Le rédacteur prudent encadre donc la faculté de sortie (préavis, indemnité, motifs) moins pour la sauver de l'article 1304-2 que de ces mécanismes."
+        "body": "La règle traduit un arbitrage assumé du législateur entre vérité biologique et vérité sociologique : passé un temps, la stabilité du lien vécu l'emporte. Mais ce verrou est désormais soumis au contrôle de conventionnalité : la Cour de cassation admet que l'application de la fin de non-recevoir ou des délais de contestation soit confrontée, au cas par cas, au droit au respect de la vie privée et familiale (art. 8 Conv. EDH), ce qui oblige le juge à mettre en balance le droit de connaître ses origines, la sécurité juridique et l'intérêt de l'enfant, comme le rappelle encore l'arrêt du 9 décembre 2026 (n° 25-19.297)."
       }
     ],
-    "seeAlso": "Voir aussi — condition simplement potestative · condition mixte · condition casuelle (art. 1304 C. civ.) · condition réputée accomplie (art. 1304-3) · clause de dédit · faculté de résiliation unilatérale"
+    "seeAlso": "Voir aussi — acte de notoriété (art. 317 C. civ.) · reconnaissance de complaisance · action en contestation de paternité (art. 332) · action du ministère public (art. 336) · présomption de paternité (art. 312) · contrôle de proportionnalité in concreto"
   },
   "date": "2026-12-10",
   "dateShort": "10 déc.",
-  "slot": "matin",
+  "slot": "midi",
   "astro": {
     "n": 101,
     "title": "Compter pour comprendre",
