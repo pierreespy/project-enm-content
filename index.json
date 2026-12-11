@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-11",
-  "updatedSlot": "matin",
-  "count": 31,
+  "updatedSlot": "midi",
+  "count": 32,
   "editions": [
+    {
+      "date": "2026-12-11",
+      "slot": "midi",
+      "file": "editions/2026-12-11-midi.json",
+      "essentiel": "Documents volés à un patron marseillais : le tribunal correctionnel de Marseille rend cet après-midi son jugement contre le député LFI Sébastien Delogu, contre qui cinq ans d'inéligibilité avec exécution provisoire ont été requis",
+      "term": "Cassation par voie de conséquence",
+      "rubriques": [
+        "Pension alimentaire : le Sénat adopte à l'unanimité (343 voix) un abattement pouvant atteindre 2 410 € par an et par enfant pour le parent qui la reçoit, le texte repart à l'Assemblée",
+        "Fait tiré de la vie personnelle du salarié : il peut fonder un licenciement pour faute grave dès lors qu'il constitue aussi un manquement à une obligation découlant du contrat de travail (Cass. soc., 9 déc. 2026, n° 25-14.912, publié)",
+        "« Concentrations sous les seuils : après le temps des alertes, celui des sanctions » : retour sur la première condamnation d'un rachat non notifiable au titre du droit des ententes",
+        "11 décembre 1792 : Louis XVI comparaît pour la première fois devant la Convention nationale, constituée en juridiction pour le juger",
+        "Devant la cour de renvoi : la cassation du rejet de la demande en nullité du licenciement atteint nécessairement le chef qui déclare ce licenciement fondé, même si le dispositif de l'arrêt de cassation ne le vise pas (Cass. soc., 9 déc. 2026, n° 25-10.457, publié)",
+        "Budget de la Sécurité sociale 2027 : sans les voix du RN, les deux motions de censure de la gauche échouent (125 et 172 voix pour, 288 requises) et Sébastien Lecornu engage aussitôt un nouveau 49.3"
+      ]
+    },
     {
       "date": "2026-12-11",
       "slot": "matin",

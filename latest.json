@@ -1,95 +1,95 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Nullités de procédure devant le tribunal correctionnel : le Conseil constitutionnel censure la forclusion de l'article 385 du code de procédure pénale, faute d'exception pour l'irrégularité que le prévenu ne pouvait pas connaître",
-    "dek": "Saisi par la chambre criminelle le 7 octobre, le Conseil a déclaré contraire à la Constitution, hier, le dernier alinéa de l'article 385 dans sa rédaction issue de la loi « narcotrafic » du 13 juin 2025, qui imposait de soulever les exceptions de nullité avant toute défense au fond sans réserver le cas d'un vice révélé après ce moment. Selon les premiers commentaires, la version visée n'étant plus en vigueur depuis le 23 octobre 2026, la question de l'abrogation ne se posait pas ; reste à mesurer comment la décision pourra être invoquée dans les instances non définitivement jugées.",
-    "source": "Cons. const., 10 déc. 2026, n° 2026-1240 QPC",
-    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261240QPC.htm"
+    "title": "Documents volés à un patron marseillais : le tribunal correctionnel de Marseille rend cet après-midi son jugement contre le député LFI Sébastien Delogu, contre qui cinq ans d'inéligibilité avec exécution provisoire ont été requis",
+    "dek": "Poursuivi pour recel de vol et atteinte à la vie privée après avoir diffusé, en septembre 2024, des documents emportés lors de l'intrusion de syndicalistes dans le bureau du dirigeant d'une entreprise de nettoyage en plein conflit social, le député des Bouches-du-Rhône s'était vu requérir le 21 octobre deux ans d'emprisonnement avec sursis, 10 000 € d'amende et cinq ans d'inéligibilité exécutoires immédiatement. Après l'affaire Le Pen, la décision dira une nouvelle fois comment le juge correctionnel use de l'exécution provisoire d'une peine d'inéligibilité à l'égard d'un parlementaire en exercice.",
+    "source": "T. corr. Marseille, délibéré du 11 déc. 2026 · CNews",
+    "url": "https://www.cnews.fr/france/2026-12-11/sebastien-delogu-et-laffaire-des-documents-caches-le-depute-lfi-risque-deux-ans"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Nationalisation d'ArcelorMittal France : le Sénat rejette de nouveau, par 230 voix contre 114, la proposition de loi adoptée par les députés",
-      "summary": "Examiné en deuxième lecture, le texte, qui confiait à une commission le soin de fixer le prix de rachat de la société par l'État, connaît le même sort qu'en février 2026 face à une majorité sénatoriale et à un gouvernement qui jugent la nationalisation inadaptée au sauvetage de la sidérurgie française.",
-      "source": "Sénat, séance du 10 déc. 2026 · Politique Matin",
-      "url": "https://www.politiquematin.fr/senat-rejet-nationalisation-arcelormittal-france-scrutin-254-10-decembre-2026",
+      "title": "Pension alimentaire : le Sénat adopte à l'unanimité (343 voix) un abattement pouvant atteindre 2 410 € par an et par enfant pour le parent qui la reçoit, le texte repart à l'Assemblée",
+      "summary": "Réécrite par les sénateurs, la proposition de loi relative à la charge fiscale de la pension alimentaire réserve l'allègement aux foyers dont le revenu net global n'excède pas 36 000 € sans alourdir l'imposition du parent débiteur, contrairement à la version initiale, et vise une application dès les revenus de 2026, sous réserve de la navette.",
+      "source": "Sénat, séance du 9 déc. 2026 · Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/societe/mamans-solos-le-senat-adopte-un-allegement-fiscal-sur-les-pensions-alimentaires",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Affaire du maire de Val d'Isère : le Conseil constitutionnel valide l'inéligibilité des « entrepreneurs de services municipaux » au conseil municipal (Cons. const., 10 déc. 2026, n° 2026-1239 QPC)",
-      "summary": "Renvoyée par le Conseil d'État le 12 octobre après l'annulation d'une élection pour un contrat de déneigement, la question est tranchée par une déclaration de conformité : la notion est jugée suffisamment précise au regard de la jurisprudence constante du Conseil d'État, qui exige une participation régulière au service, et l'atteinte au droit d'éligibilité est proportionnée, l'inéligibilité ne jouant que dans les communes où le service est exécuté et pour une activité exercée depuis moins de six mois.",
-      "source": "Cons. const., 10 déc. 2026, n° 2026-1239 QPC",
-      "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261239QPC.htm",
+      "title": "Fait tiré de la vie personnelle du salarié : il peut fonder un licenciement pour faute grave dès lors qu'il constitue aussi un manquement à une obligation découlant du contrat de travail (Cass. soc., 9 déc. 2026, n° 25-14.912, publié)",
+      "summary": "La chambre sociale rejette le pourvoi du salarié et rappelle que le principe d'immunité disciplinaire de la vie personnelle cède lorsque le comportement reproché, même commis hors du temps et du lieu de travail, se rattache à la vie professionnelle par la violation d'une obligation contractuelle, au premier rang desquelles l'obligation de loyauté.",
+      "source": "Cass. soc., 9 déc. 2026, n° 25-14.912 · Kohen Avocats",
+      "url": "https://kohenavocats.com/licenciement-faute-grave-vie-personnelle-obligation-loyaute-salarie/",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« La preuve des actes juridiques à l'épreuve du droit transitoire » : Dalloz actualité commente le premier arrêt de la Cour de cassation sur l'article 1379 du code civil",
-      "summary": "Mai-Lan Dinh analyse l'arrêt de la chambre commerciale du 25 novembre 2026, qui se prononce pour la première fois sur l'application dans le temps de la présomption de fiabilité des copies issue de l'ordonnance du 10 février 2016, et montre que la question de la loi applicable à la preuve d'un acte conclu avant la réforme commande directement le sort des copies produites en justice.",
-      "source": "Dalloz actualité, flash Affaires, 9 déc. 2026",
-      "url": "https://www.dalloz-actualite.fr/flash/preuve-des-actes-juridiques-l-epreuve-du-droit-transitoire",
+      "title": "« Concentrations sous les seuils : après le temps des alertes, celui des sanctions » : retour sur la première condamnation d'un rachat non notifiable au titre du droit des ententes",
+      "summary": "Dans la décision n° 26-D-10, l'Autorité de la concurrence, saisie d'office, applique l'article L. 420-1 du code de commerce à la prise de contrôle d'un concurrent dans le traitement des déchets d'activités de soins à La Réunion, dans le sillage de l'arrêt Towercast de la CJUE, et ne prononce qu'une amende symbolique d'un euro pour chacune des parties : un signal plus qu'une sanction, mais qui oblige désormais à auditer le risque concurrentiel des petites acquisitions.",
+      "source": "Picart Avocats · Aut. conc., déc. n° 26-D-10 du 22 oct. 2026",
+      "url": "https://www.picart-law.com/blog/concentrations-sous-les-seuils-apres-le-temps-des-alertes-celui-des-sanctions/",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "11 décembre 1997 : à Kyoto, la troisième conférence des parties à la convention-cadre des Nations unies sur les changements climatiques adopte le protocole qui porte son nom",
-      "summary": "Premier instrument à fixer des engagements chiffrés et juridiquement contraignants de réduction des gaz à effet de serre, le protocole impose aux pays industrialisés de son annexe B une baisse moyenne d'environ 5 % par rapport à 1990 sur la période 2008-2012, crée des mécanismes de flexibilité, dont un marché d'échange de quotas, et n'entrera en vigueur qu'en février 2005, sans les États-Unis.",
-      "source": "CCNUCC, « What is the Kyoto Protocol? »",
-      "url": "https://unfccc.int/kyoto_protocol",
+      "title": "11 décembre 1792 : Louis XVI comparaît pour la première fois devant la Convention nationale, constituée en juridiction pour le juger",
+      "summary": "Après la lecture de l'acte énonçant les crimes imputés à « Louis Capet », le président Barère l'interroge point par point ; l'accusé, qui nie ou invoque la Constitution de 1791 et son inviolabilité, obtient un conseil, Malesherbes, Tronchet et de Sèze, dont ce dernier plaidera le 26 décembre devant une assemblée réunissant les qualités d'accusateur et de juge.",
+      "source": "Ministère de la Justice, « Le procès de Louis XVI »",
+      "url": "https://www.justice.gouv.fr/actualites/actualite/proces-louis-xvi",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Réserves de réception non levées : le promoteur condamné envers les acquéreurs reste maître de l'ouvrage et dispose de dix ans à compter de la réception pour se retourner contre les entreprises (Cass. 3e civ., 10 déc. 2026, n° 22-21.058, publié)",
-      "summary": "Pour le promoteur, l'expiration de l'année de parfait achèvement ne ferme donc pas la porte des recours contre les constructeurs : le réflexe est de conserver le procès-verbal de réception et ses réserves, de dater précisément la réception, point de départ du délai décennal, et d'appeler les entreprises en garantie sans attendre l'issue de l'action des acquéreurs.",
-      "source": "Cass. 3e civ., 10 déc. 2026, n° 22-21.058, publié au Bulletin · Kohen Avocats",
-      "url": "https://kohenavocats.fr/2026/12/10/reserves-non-levees-apres-un-an-dix-ans-agir-constructeurs-cour-de-cassation/",
+      "title": "Devant la cour de renvoi : la cassation du rejet de la demande en nullité du licenciement atteint nécessairement le chef qui déclare ce licenciement fondé, même si le dispositif de l'arrêt de cassation ne le vise pas (Cass. soc., 9 déc. 2026, n° 25-10.457, publié)",
+      "summary": "La chambre sociale censure la cour de renvoi qui avait jugé irrecevable, comme tranchée définitivement, la contestation de la cause réelle et sérieuse : pour le praticien, il faut ressaisir la juridiction de renvoi de l'ensemble des demandes subsidiaires liées au chef cassé par un lien de dépendance nécessaire, sans se laisser enfermer par la lettre du dispositif.",
+      "source": "Village de la Justice · X. Berjot",
+      "url": "https://www.village-justice.com/articles/renvoi-apres-cassation-censure-rejet-nullite-licenciement-etend-decision-sur,60600.html",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Commerce : les Vingt-Sept donnent leur feu vert à la signature de l'accord de libre-échange entre l'Union européenne et l'Inde, attendue le 16 décembre",
-      "summary": "Le Conseil de l'UE a autorisé la Commission à signer le traité et approuvé son application provisoire, qui n'interviendra qu'après l'achèvement des procédures internes des deux parties ; l'accord, qui réduit fortement les droits sur les vins, spiritueux et l'huile d'olive européens mais exclut le bœuf, le poulet, le riz et le sucre, devra encore être approuvé par le Parlement européen.",
-      "source": "Agra, 10 déc. 2026",
-      "url": "https://www.agra.fr/articles/ue-inde-le-conseil-de-lue-ouvre-la-voie-la-signature-de-laccord-commercial",
+      "title": "Budget de la Sécurité sociale 2027 : sans les voix du RN, les deux motions de censure de la gauche échouent (125 et 172 voix pour, 288 requises) et Sébastien Lecornu engage aussitôt un nouveau 49.3",
+      "summary": "Visant le recours à l'article 49, alinéa 3, sur la première partie du PLFSS, la motion des insoumis, écologistes et communistes puis celle des socialistes ont été rejetées ce vendredi matin, le gouvernement enchaînant dans la foulée sur la suite du texte, ce qui ouvre la voie à de nouvelles motions la semaine prochaine.",
+      "source": "LCP · Assemblée nationale, séance du 11 déc. 2026",
+      "url": "https://lcp.fr/actualites/budget-de-la-securite-sociale-une-premiere-motion-de-censure-de-gauche-rejetee-par-l",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Purge des nullités",
-    "subtitle": "Procédure pénale · Articles 174, 175, 179, 385 et 595 du Code de procédure pénale",
-    "defShort": "Effet par lequel certaines étapes de la procédure pénale rendent irrecevable, pour l'avenir, toute contestation des irrégularités antérieures : passé ce cap, le vice n'est pas réparé, il ne peut simplement plus être invoqué.",
+    "term": "Cassation par voie de conséquence",
+    "subtitle": "Procédure civile · Articles 624 et 625 du code de procédure civile",
+    "defShort": "Extension automatique des effets d'une cassation au-delà du seul chef expressément censuré : aux autres dispositions de la décision cassée qui en dépendent nécessairement (art. 624) et aux décisions distinctes qui en sont la suite, l'application ou l'exécution (art. 625, al. 2).",
     "fiche": [
       {
         "h": "En bref",
-        "body": "La procédure pénale organise la contestation des actes irréguliers par fenêtres successives. Chaque fois qu'une fenêtre se ferme, les nullités qui pouvaient y être soulevées sont « purgées » : l'acte vicié demeure au dossier et produit ses effets, car la partie a perdu le droit de le critiquer. La purge n'est donc pas une régularisation, mais une forclusion : elle sanctionne l'inaction de la partie au nom de la stabilité de la procédure et de la loyauté des débats, en interdisant de garder un moyen de nullité en réserve pour l'abattre au moment le plus opportun."
+        "body": "La cassation n'atteint en principe que ce que vise le dispositif de l'arrêt qui la prononce. Mais deux mécanismes en étendent la portée sans qu'il soit besoin de le dire : à l'intérieur de la décision attaquée, la cassation emporte les chefs unis au chef censuré par un lien d'indivisibilité ou de dépendance nécessaire ; à l'extérieur, elle anéantit de plein droit les décisions qui reposent sur la décision cassée."
       },
       {
         "h": "Fondement",
-        "body": "Le mécanisme est échelonné. Pendant l'information, lorsque la chambre de l'instruction est saisie, tous les moyens pris de la nullité de la procédure qui lui est transmise doivent lui être proposés, faute de quoi les parties ne sont plus recevables à en faire état, sauf ceux qu'elles ne pouvaient connaître (art. 174). L'avis de fin d'information ouvre un ultime délai pour déposer des requêtes (art. 175). L'ordonnance de renvoi devenue définitive couvre ensuite les vices de la procédure antérieure (art. 179 et 385, al. 1er), comme l'arrêt de mise en accusation devant la cour d'assises (art. 595). Devant le tribunal correctionnel saisi directement, les exceptions de nullité doivent être soulevées avant toute défense au fond (art. 385, dernier al.)."
+        "body": "Article 624 du code de procédure civile : « La portée de la cassation est déterminée par le dispositif de l'arrêt qui la prononce. Elle s'étend également à l'ensemble des dispositions du jugement cassé ayant un lien d'indivisibilité ou de dépendance nécessaire. » Article 625, alinéa 2 : la cassation « entraîne, sans qu'il y ait lieu à une nouvelle décision, l'annulation par voie de conséquence de toute décision qui est la suite, l'application ou l'exécution du jugement cassé ou qui s'y rattache par un lien de dépendance nécessaire »."
       },
       {
         "h": "Cas visés",
-        "body": "La purge frappe en principe les nullités d'ordre privé comme celles d'ordre public : le prévenu renvoyé par une ordonnance définitive ne peut plus contester devant le tribunal une perquisition ou une garde à vue de l'information, sauf si l'ordonnance a été rendue sans respect des formalités de l'article 175. Sa limite tient à la connaissance du vice : une partie ne peut être forclose pour n'avoir pas soulevé ce qu'elle ignorait. C'est précisément cette réserve, absente de la rédaction de 2025 du dernier alinéa de l'article 385, qui a conduit le Conseil constitutionnel à la censurer le 10 décembre 2026 (n° 2026-1240 QPC)."
+        "body": "Cassation du chef sur la responsabilité qui emporte celui sur la réparation ; cassation du rejet de la nullité d'un licenciement qui emporte le chef le déclarant fondé (Cass. soc., 9 déc. 2026, n° 25-10.457) ; arrêt rendu sur le fond après un arrêt avant dire droit ensuite cassé ; décision sur la liquidation d'une astreinte après cassation de la décision qui l'avait ordonnée. La partie peut aussi le soulever devant la Cour de cassation par un moyen dit « de cassation par voie de conséquence », sans critique propre de la décision dépendante."
       },
       {
         "h": "Portée",
-        "body": "Pour la défense, la purge commande un calendrier : lire le dossier dès son accès, déposer les requêtes dans les délais de l'instruction et, en correctionnelle, soulever toutes les exceptions in limine litis par conclusions écrites. Pour l'accusation, elle sécurise la procédure en transformant progressivement le dossier en socle incontestable. Le juge constitutionnel admet ce mécanisme au nom de la bonne administration de la justice, mais seulement s'il laisse au justiciable une possibilité effective de faire valoir l'irrégularité, c'est-à-dire s'il réserve le vice révélé tardivement."
+        "body": "L'annulation de l'article 625 opère de plein droit : nul besoin de former un pourvoi contre la décision dépendante, qui tombe avec celle dont elle procède, et les sommes versées en exécution deviennent restituables. Pour le plaideur devant la juridiction de renvoi, l'enjeu est décisif : un chef qu'il croyait définitivement jugé peut être rouvert, et il doit ressaisir le juge de toutes les prétentions liées au chef cassé, faute de quoi elles seront tranchées sans lui."
       }
     ],
-    "seeAlso": "Voir aussi — exception de nullité in limine litis (art. 385) · nullité d'ordre public / d'intérêt privé · grief (art. 802) · avis de fin d'information (art. 175) · ordonnance de renvoi · forclusion"
+    "seeAlso": "Voir aussi — portée de la cassation (art. 624 CPC) · juridiction de renvoi (art. 631 et s. CPC) · effet dévolutif · autorité de la chose jugée · cassation sans renvoi (art. L. 411-3 COJ)"
   },
   "date": "2026-12-11",
   "dateShort": "11 déc.",
-  "slot": "matin",
+  "slot": "midi",
   "astro": {
     "n": 102,
     "title": "Se tromper en comptant : le biais de sélection",
