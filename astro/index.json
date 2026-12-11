@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10",
-  "count": 101,
+  "updated": "2026-12-11",
+  "count": 102,
   "lessons": [
     {
       "n": 1,
@@ -868,6 +868,15 @@
       "title": "Compter pour comprendre",
       "terms": [
         "Cycle de service"
+      ]
+    },
+    {
+      "n": 102,
+      "file": "astro/lessons/102-le-biais-de-selection.json",
+      "title": "Se tromper en comptant : le biais de sélection",
+      "terms": [
+        "Biais de sélection",
+        "Biais de Malmquist"
       ]
     }
   ]

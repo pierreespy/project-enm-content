@@ -1,0 +1,32 @@
+{
+  "n": 102,
+  "title": "Se tromper en comptant : le biais de sélection",
+  "subtitle": "Pourquoi les objets les plus brillants donnent une image fausse de la population entière",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "On ne compte que ce qu'on voit",
+      "body": "Hier, compter les objets saisis dans une étape permettait d'en déduire la durée (jour 101), à condition de les détecter tous aussi bien. Cette condition n'est presque jamais remplie. Un télescope (jour 31) ne recueille qu'une quantité limitée de lumière : en dessous d'un certain éclat (jour 41), un objet lui échappe. Un relevé du ciel (jour 65) ne contient donc pas tous les objets d'une région, mais seulement ceux qui sont assez brillants vus d'ici. Quand cette sélection déforme l'image de la population, on parle de biais de sélection : un écart systématique entre l'échantillon observé et la population réelle, dû à la manière dont l'échantillon a été constitué."
+    },
+    {
+      "h": "Plus on regarde loin, plus on trie",
+      "body": "Le tri s'aggrave avec la distance. Tout près, même un astre peu lumineux paraît assez éclatant pour être repéré. Très loin, seuls les plus lumineux (jour 41) franchissent le seuil. Un relevé profond contient donc, aux grandes distances, uniquement l'élite des objets. Si l'on n'y prend garde, on conclura à tort que les objets lointains, donc anciens (jour 5), étaient en moyenne plus lumineux que ceux d'aujourd'hui. Ce piège porte un nom, le biais de Malmquist, d'après l'astronome suédois qui l'a décrit dans les années 1920 pour les étoiles."
+    },
+    {
+      "h": "Corriger plutôt que renoncer",
+      "body": "La parade ressemble à celle d'un statisticien face à un sondage réalisé seulement auprès des personnes joignables : on ne jette pas les réponses, on estime ce que les absents auraient répondu. Les astronomes calculent, pour chaque distance, la part des objets qui échappe au relevé, puis rétablissent les proportions. Pour les petits points rouges (jour 88), la question est concrète : si les objets de transition (jour 99) sont plus pâles, leur nombre réel, donc la durée du passage, est plus grand que le décompte brut."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Biais de sélection",
+      "def": "Écart systématique entre un échantillon observé et la population réelle, dû à la manière dont l'échantillon a été constitué, par exemple parce que seuls les objets assez brillants ont été détectés."
+    },
+    {
+      "term": "Biais de Malmquist",
+      "def": "Forme de biais de sélection propre aux relevés limités en éclat : aux grandes distances, seuls les objets les plus lumineux sont détectés, ce qui fait paraître les objets lointains plus lumineux en moyenne qu'ils ne le sont."
+    }
+  ],
+  "recap": "Un relevé ne retient que les objets assez brillants pour être vus, et d'autant moins qu'ils sont loin : tout décompte doit être corrigé de ce tri avant d'en tirer une conclusion sur la population entière.",
+  "next": "Demain — la complétude d'un relevé : comment les astronomes mesurent ce qu'ils ont manqué, en cachant de faux objets dans leurs propres images."
+}

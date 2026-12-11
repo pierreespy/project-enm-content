@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-10",
-  "updatedSlot": "midi",
-  "count": 32,
+  "updated": "2026-12-11",
+  "updatedSlot": "matin",
+  "count": 31,
   "editions": [
+    {
+      "date": "2026-12-11",
+      "slot": "matin",
+      "file": "editions/2026-12-11-matin.json",
+      "essentiel": "Nullités de procédure devant le tribunal correctionnel : le Conseil constitutionnel censure la forclusion de l'article 385 du code de procédure pénale, faute d'exception pour l'irrégularité que le prévenu ne pouvait pas connaître",
+      "term": "Purge des nullités",
+      "rubriques": [
+        "Nationalisation d'ArcelorMittal France : le Sénat rejette de nouveau, par 230 voix contre 114, la proposition de loi adoptée par les députés",
+        "Affaire du maire de Val d'Isère : le Conseil constitutionnel valide l'inéligibilité des « entrepreneurs de services municipaux » au conseil municipal (Cons. const., 10 déc. 2026, n° 2026-1239 QPC)",
+        "« La preuve des actes juridiques à l'épreuve du droit transitoire » : Dalloz actualité commente le premier arrêt de la Cour de cassation sur l'article 1379 du code civil",
+        "11 décembre 1997 : à Kyoto, la troisième conférence des parties à la convention-cadre des Nations unies sur les changements climatiques adopte le protocole qui porte son nom",
+        "Réserves de réception non levées : le promoteur condamné envers les acquéreurs reste maître de l'ouvrage et dispose de dix ans à compter de la réception pour se retourner contre les entreprises (Cass. 3e civ., 10 déc. 2026, n° 22-21.058, publié)",
+        "Commerce : les Vingt-Sept donnent leur feu vert à la signature de l'accord de libre-échange entre l'Union européenne et l'Inde, attendue le 16 décembre"
+      ]
+    },
     {
       "date": "2026-12-10",
       "slot": "midi",
@@ -451,36 +466,6 @@
         "26 novembre 1974 : Simone Veil monte à la tribune de l'Assemblée nationale pour défendre le projet de loi sur l'interruption volontaire de grossesse",
         "Appel d'une ordonnance de non-lieu déclaré tardif : la partie civile peut former un nouvel appel si la notification de l'ordonnance était irrégulière (Cass. crim., 24 nov. 2026, n° 25-86.272, B)",
         "Budget européen 2028-2034 : les Vingt-Sept réunis ce jeudi à Bruxelles, Emmanuel Macron refusant « un euro » de moins pour la politique agricole commune"
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "slot": "midi",
-      "file": "editions/2026-11-25-midi.json",
-      "essentiel": "Fausse rétractation de Ziad Takieddine : Nicolas Sarkozy et Carla Bruni renvoyés devant le tribunal correctionnel de Paris, notamment pour association de malfaiteurs",
-      "term": "Conversion de l'acte authentique imparfait",
-      "rubriques": [
-        "Statut de l'élu : le décret n° 2026-1078 du 23 novembre 2026 fixe les conditions d'attribution du label « employeur partenaire de la démocratie locale »",
-        "« End the Cage Age » : le Tribunal de l'Union juge que la Commission s'est illégalement abstenue de fixer un nouveau calendrier pour la sortie des cages (T-151/24)",
-        "Affaire Apollonia : Dalloz actualité commente l'« appréciation stricte de l'intérêt du notaire à l'acte » retenue par les arrêts du 4 novembre 2026",
-        "25 novembre 1120 : le naufrage de la Blanche-Nef au large de Barfleur emporte l'héritier d'Henri Ier Beauclerc et ouvre la crise de succession anglaise",
-        "Élections au CNB : après un incident technique sur la plateforme de vote, le scrutin a été prolongé jusqu'à ce mercredi midi, proclamation des résultats à 15 h",
-        "Quantum Act : la Commission européenne présente sa stratégie quantique, assortie d'un projet de fonds souverain qui pourrait mobiliser jusqu'à 50 milliards d'euros"
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "slot": "matin",
-      "file": "editions/2026-11-25-matin.json",
-      "essentiel": "Migrations « instrumentalisées » : la Grande Chambre de la CEDH admet que les États refoulent à leur frontière les migrants envoyés par la Biélorussie",
-      "term": "Présomption de protection équivalente",
-      "rubriques": [
-        "Projet de loi logement : adopté par 362 voix contre 118, le texte sort de l'Assemblée sans l'interdiction progressive de louer les « passoires » énergétiques",
-        "Bail commercial conclu sans les diagnostics et annexes obligatoires : pas de nullité de plein droit (Cass. 3e civ., 19 nov. 2026, n° 25-17.245, B)",
-        "Analyses du Conseil d'État du 1er au 15 novembre 2026 : abrogation des actes réglementaires illégaux et sanction disciplinaire non transmissible au cessionnaire",
-        "25 novembre 1915 : Albert Einstein présente à l'Académie de Prusse les équations définitives de la relativité générale",
-        "Renvoi après cassation : la partie qui ne comparaît pas devant la juridiction de renvoi reste tenue par ses conclusions antérieures",
-        "Violences faites aux femmes : rassemblements partout en France ce mercredi soir, avant les grandes marches du samedi 28 novembre"
       ]
     }
   ]

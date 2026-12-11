@@ -1,121 +1,125 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Peines planchers pour les violences contre policiers, gendarmes et pompiers : le Sénat examine cet après-midi une proposition de loi que sa propre commission des lois n'a pas adoptée",
-    "dek": "La proposition de loi n° 124 (2026-2027) entend rétablir, douze ans après leur suppression en 2014, des peines minimales pour les crimes et les délits punis d'au moins trois ans commis contre les membres de la force publique et les sapeurs-pompiers. Faute de texte adopté en commission le 2 décembre, c'est la version initiale qui est discutée en séance, sur le rapport de Jacqueline Eustache-Brinio : tout l'enjeu sera de concilier l'automaticité recherchée avec le principe d'individualisation des peines.",
-    "source": "Sénat, séance publique du 10 déc. 2026 · proposition de loi n° 124 (2026-2027) · rapport n° 219 de la commission des lois",
-    "url": "https://www.senat.fr/leg/ppl26-124.html"
+    "title": "Nullités de procédure devant le tribunal correctionnel : le Conseil constitutionnel censure la forclusion de l'article 385 du code de procédure pénale, faute d'exception pour l'irrégularité que le prévenu ne pouvait pas connaître",
+    "dek": "Saisi par la chambre criminelle le 7 octobre, le Conseil a déclaré contraire à la Constitution, hier, le dernier alinéa de l'article 385 dans sa rédaction issue de la loi « narcotrafic » du 13 juin 2025, qui imposait de soulever les exceptions de nullité avant toute défense au fond sans réserver le cas d'un vice révélé après ce moment. Selon les premiers commentaires, la version visée n'étant plus en vigueur depuis le 23 octobre 2026, la question de l'abrogation ne se posait pas ; reste à mesurer comment la décision pourra être invoquée dans les instances non définitivement jugées.",
+    "source": "Cons. const., 10 déc. 2026, n° 2026-1240 QPC",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261240QPC.htm"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Violences en santé : un décret publié ce jeudi au Journal officiel crée la « Plateforme CNVS », fichier national de signalement des violences subies par les soignants",
-      "summary": "Pris après avis de la CNIL rendu le 12 novembre 2026, le décret n° 2026-1146 du 8 décembre 2026 autorise un traitement de données destiné à recueillir et orienter les signalements de violences effectués par les professionnels de santé et les personnels des structures sanitaires et médico-sociales, au profit de la coordination nationale sur les violences en santé.",
-      "source": "JORF n° 0288 du 10 déc. 2026, texte n° 35",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222785",
+      "title": "Nationalisation d'ArcelorMittal France : le Sénat rejette de nouveau, par 230 voix contre 114, la proposition de loi adoptée par les députés",
+      "summary": "Examiné en deuxième lecture, le texte, qui confiait à une commission le soin de fixer le prix de rachat de la société par l'État, connaît le même sort qu'en février 2026 face à une majorité sénatoriale et à un gouvernement qui jugent la nationalisation inadaptée au sauvetage de la sidérurgie française.",
+      "source": "Sénat, séance du 10 déc. 2026 · Politique Matin",
+      "url": "https://www.politiquematin.fr/senat-rejet-nationalisation-arcelormittal-france-scrutin-254-10-decembre-2026",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Mère seule ayant eu recours à une PMA et reconnaissance de complaisance par un tiers : le juge qui rejette sa contestation doit mettre en balance l'intérêt de l'enfant et celui de la mère (Cass. 1re civ., 9 déc. 2026, n° 25-19.297)",
-      "summary": "Rappelant que la paternité établie par reconnaissance se conteste en prouvant que son auteur n'est pas le père (art. 332, al. 2, C. civ.) et que l'action, ingérence dans la vie privée et familiale, poursuit le but légitime de l'accès de l'enfant à ses origines, la première chambre civile exige, au titre de l'article 8 de la Convention européenne, une pesée concrète des intérêts concurrents en présence.",
-      "source": "Cass. 1re civ., 9 déc. 2026, n° 25-19.297",
-      "url": "https://www.courdecassation.fr/decision/6b192dd16c2e177812c63ca1",
+      "title": "Affaire du maire de Val d'Isère : le Conseil constitutionnel valide l'inéligibilité des « entrepreneurs de services municipaux » au conseil municipal (Cons. const., 10 déc. 2026, n° 2026-1239 QPC)",
+      "summary": "Renvoyée par le Conseil d'État le 12 octobre après l'annulation d'une élection pour un contrat de déneigement, la question est tranchée par une déclaration de conformité : la notion est jugée suffisamment précise au regard de la jurisprudence constante du Conseil d'État, qui exige une participation régulière au service, et l'atteinte au droit d'éligibilité est proportionnée, l'inéligibilité ne jouant que dans les communes où le service est exécuté et pour une activité exercée depuis moins de six mois.",
+      "source": "Cons. const., 10 déc. 2026, n° 2026-1239 QPC",
+      "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261239QPC.htm",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Navi Pillay, prix Nobel de la paix 2026 : le droit international contre la loi du plus fort » : The Conversation analyse la portée d'une distinction remise ce jeudi à Oslo",
-      "summary": "À travers le parcours de l'ancienne présidente du Tribunal pénal international pour le Rwanda, juge à la Cour pénale internationale (2003-2008) puis haute-commissaire des Nations unies aux droits de l'homme (2008-2014), l'analyse lit le choix du comité Nobel comme une défense des juridictions internationales au moment où leurs juges font l'objet de sanctions.",
-      "source": "The Conversation France · cérémonie d'Oslo, 10 déc. 2026",
-      "url": "https://theconversation.com/navi-pillay-prix-nobel-de-la-paix-2026-le-droit-international-contre-la-loi-du-plus-fort-294072",
+      "title": "« La preuve des actes juridiques à l'épreuve du droit transitoire » : Dalloz actualité commente le premier arrêt de la Cour de cassation sur l'article 1379 du code civil",
+      "summary": "Mai-Lan Dinh analyse l'arrêt de la chambre commerciale du 25 novembre 2026, qui se prononce pour la première fois sur l'application dans le temps de la présomption de fiabilité des copies issue de l'ordonnance du 10 février 2016, et montre que la question de la loi applicable à la preuve d'un acte conclu avant la réforme commande directement le sort des copies produites en justice.",
+      "source": "Dalloz actualité, flash Affaires, 9 déc. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/preuve-des-actes-juridiques-l-epreuve-du-droit-transitoire",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "10 décembre 1948 : au palais de Chaillot, l'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme",
-      "summary": "Adoptée par 48 voix, sans opposition et avec 8 abstentions (résolution 217 A (III)), la Déclaration, à laquelle René Cassin a pris une part décisive, n'a pas de force obligatoire par elle-même mais a inspiré les deux Pactes de 1966 et la Convention européenne des droits de l'homme ; sa date d'adoption est devenue la Journée des droits de l'homme.",
-      "source": "Nations unies, Déclaration universelle des droits de l'homme",
-      "url": "https://www.un.org/fr/universal-declaration-human-rights/",
+      "title": "11 décembre 1997 : à Kyoto, la troisième conférence des parties à la convention-cadre des Nations unies sur les changements climatiques adopte le protocole qui porte son nom",
+      "summary": "Premier instrument à fixer des engagements chiffrés et juridiquement contraignants de réduction des gaz à effet de serre, le protocole impose aux pays industrialisés de son annexe B une baisse moyenne d'environ 5 % par rapport à 1990 sur la période 2008-2012, crée des mécanismes de flexibilité, dont un marché d'échange de quotas, et n'entrera en vigueur qu'en février 2005, sans les États-Unis.",
+      "source": "CCNUCC, « What is the Kyoto Protocol? »",
+      "url": "https://unfccc.int/kyoto_protocol",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Honoraires d'avocat payés sans réserve : sans mention du temps passé et du taux horaire, les factures ne rendent pas le paiement irrévocable (Cass. 2e civ., 26 nov. 2026, n° 25-13.140, publié)",
-      "summary": "En l'absence de convention d'honoraires, des factures réglées après service rendu et détaillant les diligences ne suffisent pas à fermer la contestation devant le bâtonnier : la deuxième chambre civile censure le premier président qui n'a pas recherché si elles indiquaient le temps consacré et le taux horaire appliqué, sans régularisation possible a posteriori.",
-      "source": "Dalloz actualité, 10 déc. 2026 · Cass. 2e civ., 26 nov. 2026, n° 25-13.140",
-      "url": "https://www.dalloz-actualite.fr/flash/facturation-des-honoraires-sans-taux-horaire-ni-decompte-des-heures-pas-d-irrevocabilite-du-pa",
+      "title": "Réserves de réception non levées : le promoteur condamné envers les acquéreurs reste maître de l'ouvrage et dispose de dix ans à compter de la réception pour se retourner contre les entreprises (Cass. 3e civ., 10 déc. 2026, n° 22-21.058, publié)",
+      "summary": "Pour le promoteur, l'expiration de l'année de parfait achèvement ne ferme donc pas la porte des recours contre les constructeurs : le réflexe est de conserver le procès-verbal de réception et ses réserves, de dater précisément la réception, point de départ du délai décennal, et d'appeler les entreprises en garantie sans attendre l'issue de l'action des acquéreurs.",
+      "source": "Cass. 3e civ., 10 déc. 2026, n° 22-21.058, publié au Bulletin · Kohen Avocats",
+      "url": "https://kohenavocats.fr/2026/12/10/reserves-non-levees-apres-un-an-dix-ans-agir-constructeurs-cour-de-cassation/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Budget de l'État 2027 : adopté par le Sénat (188 voix contre 123), le projet de loi de finances voit la commission mixte paritaire échouer en une heure et repart à l'Assemblée",
-      "summary": "Remanié par la majorité sénatoriale, qui y a ajouté 3,5 milliards d'euros d'économies, le texte revient en nouvelle lecture devant les députés, où un nouveau recours au 49.3 est jugé probable, le gouvernement visant une adoption définitive avant Noël.",
-      "source": "Légifiscal, 10 déc. 2026 · Sénat, scrutin n° 251 du 9 déc. 2026",
-      "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html",
+      "title": "Commerce : les Vingt-Sept donnent leur feu vert à la signature de l'accord de libre-échange entre l'Union européenne et l'Inde, attendue le 16 décembre",
+      "summary": "Le Conseil de l'UE a autorisé la Commission à signer le traité et approuvé son application provisoire, qui n'interviendra qu'après l'achèvement des procédures internes des deux parties ; l'accord, qui réduit fortement les droits sur les vins, spiritueux et l'huile d'olive européens mais exclut le bœuf, le poulet, le riz et le sucre, devra encore être approuvé par le Parlement européen.",
+      "source": "Agra, 10 déc. 2026",
+      "url": "https://www.agra.fr/articles/ue-inde-le-conseil-de-lue-ouvre-la-voie-la-signature-de-laccord-commercial",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Possession d'état conforme au titre",
-    "subtitle": "Droit de la filiation · Articles 311-1, 333 et 334 du Code civil",
-    "defShort": "Situation dans laquelle la filiation vécue (l'enfant traité, nommé et reconnu comme celui de son parent) coïncide avec la filiation établie par l'acte de naissance ou la reconnaissance : elle restreint le cercle des personnes admises à contester le lien, raccourcit le délai d'action et, au bout de cinq ans, rend la filiation incontestable sauf par le ministère public.",
+    "term": "Purge des nullités",
+    "subtitle": "Procédure pénale · Articles 174, 175, 179, 385 et 595 du Code de procédure pénale",
+    "defShort": "Effet par lequel certaines étapes de la procédure pénale rendent irrecevable, pour l'avenir, toute contestation des irrégularités antérieures : passé ce cap, le vice n'est pas réparé, il ne peut simplement plus être invoqué.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "La possession d'état est la filiation vécue. Elle s'établit par une réunion suffisante de faits révélant le lien (art. 311-1 C. civ.), que la doctrine regroupe classiquement en trois éléments : le tractatus (la personne a été traitée comme l'enfant de ceux dont on la dit issue et les a traités comme ses parents), le nomen (elle porte leur nom) et la fama (la famille, la société et l'autorité publique la reconnaissent comme telle). Elle doit être continue, paisible, publique et non équivoque (art. 311-2). Elle est dite « conforme au titre » lorsqu'elle concorde avec le titre, c'est-à-dire l'acte de naissance ou l'acte de reconnaissance."
+        "body": "La procédure pénale organise la contestation des actes irréguliers par fenêtres successives. Chaque fois qu'une fenêtre se ferme, les nullités qui pouvaient y être soulevées sont « purgées » : l'acte vicié demeure au dossier et produit ses effets, car la partie a perdu le droit de le critiquer. La purge n'est donc pas une régularisation, mais une forclusion : elle sanctionne l'inaction de la partie au nom de la stabilité de la procédure et de la loyauté des débats, en interdisant de garder un moyen de nullité en réserve pour l'abattre au moment le plus opportun."
       },
       {
         "h": "Fondement",
-        "body": "Depuis l'ordonnance du 4 juillet 2005, le régime des actions en contestation dépend de cette conformité. Lorsqu'elle existe, seuls l'enfant, l'un de ses père et mère ou celui qui se prétend le parent véritable peuvent agir, dans un délai de cinq ans à compter du jour où la possession d'état a cessé ou du décès du parent dont le lien est contesté (art. 333, al. 1er). Surtout, nul, à l'exception du ministère public, ne peut plus contester la filiation lorsque la possession d'état conforme au titre a duré au moins cinq ans depuis la naissance ou la reconnaissance (art. 333, al. 2). À défaut de conformité, l'action est ouverte à tout intéressé dans le délai de droit commun de dix ans (art. 334 et 321)."
+        "body": "Le mécanisme est échelonné. Pendant l'information, lorsque la chambre de l'instruction est saisie, tous les moyens pris de la nullité de la procédure qui lui est transmise doivent lui être proposés, faute de quoi les parties ne sont plus recevables à en faire état, sauf ceux qu'elles ne pouvaient connaître (art. 174). L'avis de fin d'information ouvre un ultime délai pour déposer des requêtes (art. 175). L'ordonnance de renvoi devenue définitive couvre ensuite les vices de la procédure antérieure (art. 179 et 385, al. 1er), comme l'arrêt de mise en accusation devant la cour d'assises (art. 595). Devant le tribunal correctionnel saisi directement, les exceptions de nullité doivent être soulevées avant toute défense au fond (art. 385, dernier al.)."
       },
       {
         "h": "Cas visés",
-        "body": "Le mécanisme joue d'abord contre les reconnaissances de complaisance : l'homme qui a reconnu l'enfant d'une autre et l'a élevé pendant cinq ans ne peut plus revenir sur son engagement, quand bien même l'expertise biologique l'exclurait. Le ministère public conserve en revanche une action autonome si des indices tirés des actes eux-mêmes rendent la filiation invraisemblable ou en cas de fraude à la loi (art. 336). La possession d'état peut aussi être constatée par un acte de notoriété délivré par le juge (art. 317) et constitue alors un mode autonome d'établissement de la filiation."
+        "body": "La purge frappe en principe les nullités d'ordre privé comme celles d'ordre public : le prévenu renvoyé par une ordonnance définitive ne peut plus contester devant le tribunal une perquisition ou une garde à vue de l'information, sauf si l'ordonnance a été rendue sans respect des formalités de l'article 175. Sa limite tient à la connaissance du vice : une partie ne peut être forclose pour n'avoir pas soulevé ce qu'elle ignorait. C'est précisément cette réserve, absente de la rédaction de 2025 du dernier alinéa de l'article 385, qui a conduit le Conseil constitutionnel à la censurer le 10 décembre 2026 (n° 2026-1240 QPC)."
       },
       {
         "h": "Portée",
-        "body": "La règle traduit un arbitrage assumé du législateur entre vérité biologique et vérité sociologique : passé un temps, la stabilité du lien vécu l'emporte. Mais ce verrou est désormais soumis au contrôle de conventionnalité : la Cour de cassation admet que l'application de la fin de non-recevoir ou des délais de contestation soit confrontée, au cas par cas, au droit au respect de la vie privée et familiale (art. 8 Conv. EDH), ce qui oblige le juge à mettre en balance le droit de connaître ses origines, la sécurité juridique et l'intérêt de l'enfant, comme le rappelle encore l'arrêt du 9 décembre 2026 (n° 25-19.297)."
+        "body": "Pour la défense, la purge commande un calendrier : lire le dossier dès son accès, déposer les requêtes dans les délais de l'instruction et, en correctionnelle, soulever toutes les exceptions in limine litis par conclusions écrites. Pour l'accusation, elle sécurise la procédure en transformant progressivement le dossier en socle incontestable. Le juge constitutionnel admet ce mécanisme au nom de la bonne administration de la justice, mais seulement s'il laisse au justiciable une possibilité effective de faire valoir l'irrégularité, c'est-à-dire s'il réserve le vice révélé tardivement."
       }
     ],
-    "seeAlso": "Voir aussi — acte de notoriété (art. 317 C. civ.) · reconnaissance de complaisance · action en contestation de paternité (art. 332) · action du ministère public (art. 336) · présomption de paternité (art. 312) · contrôle de proportionnalité in concreto"
+    "seeAlso": "Voir aussi — exception de nullité in limine litis (art. 385) · nullité d'ordre public / d'intérêt privé · grief (art. 802) · avis de fin d'information (art. 175) · ordonnance de renvoi · forclusion"
   },
-  "date": "2026-12-10",
-  "dateShort": "10 déc.",
-  "slot": "midi",
+  "date": "2026-12-11",
+  "dateShort": "11 déc.",
+  "slot": "matin",
   "astro": {
-    "n": 101,
-    "title": "Compter pour comprendre",
-    "subtitle": "Ce que la proportion d'objets de transition dirait de la durée du passage",
+    "n": 102,
+    "title": "Se tromper en comptant : le biais de sélection",
+    "subtitle": "Pourquoi les objets les plus brillants donnent une image fausse de la population entière",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Un instantané qui contient une durée",
-        "body": "On ne voit jamais un astre changer : la transformation d'une étoile-trou noir (jour 96) prend bien plus longtemps qu'une vie humaine. Mais on voit beaucoup d'astres à la fois. Un relevé du ciel (jour 65) est un instantané pris sur une population entière, où chaque objet est saisi à un moment différent de son histoire. Or plus une étape dure, plus on a de chances de surprendre un objet en train de la traverser. Le nombre d'objets pris dans une étape renseigne donc sur la durée de cette étape, sans qu'il soit nécessaire d'en suivre un seul."
+        "h": "On ne compte que ce qu'on voit",
+        "body": "Hier, compter les objets saisis dans une étape permettait d'en déduire la durée (jour 101), à condition de les détecter tous aussi bien. Cette condition n'est presque jamais remplie. Un télescope (jour 31) ne recueille qu'une quantité limitée de lumière : en dessous d'un certain éclat (jour 41), un objet lui échappe. Un relevé du ciel (jour 65) ne contient donc pas tous les objets d'une région, mais seulement ceux qui sont assez brillants vus d'ici. Quand cette sélection déforme l'image de la population, on parle de biais de sélection : un écart systématique entre l'échantillon observé et la population réelle, dû à la manière dont l'échantillon a été constitué."
       },
       {
-        "h": "La règle de proportion",
-        "body": "Une comparaison aide à le voir. Qu'on photographie au hasard une salle d'audience sur une journée entière : si l'on y surprend presque toujours des plaidoiries et rarement le prononcé du délibéré, on en déduit que les unes durent bien plus longtemps que l'autre, sans avoir chronométré personne. De même, si les objets de transition (jour 99) représentent, disons, un centième des petits points rouges (jour 88), la transition durerait environ un centième de la vie d'une étoile-trou noir (jour 97). C'est ce que les astronomes appellent le cycle de service : la fraction du temps qu'un objet passe dans un état donné."
+        "h": "Plus on regarde loin, plus on trie",
+        "body": "Le tri s'aggrave avec la distance. Tout près, même un astre peu lumineux paraît assez éclatant pour être repéré. Très loin, seuls les plus lumineux (jour 41) franchissent le seuil. Un relevé profond contient donc, aux grandes distances, uniquement l'élite des objets. Si l'on n'y prend garde, on conclura à tort que les objets lointains, donc anciens (jour 5), étaient en moyenne plus lumineux que ceux d'aujourd'hui. Ce piège porte un nom, le biais de Malmquist, d'après l'astronome suédois qui l'a décrit dans les années 1920 pour les étoiles."
       },
       {
-        "h": "Les conditions du raisonnement",
-        "body": "La règle n'est fiable qu'à deux conditions. Il faut d'abord que tous les objets suivent bien la même histoire : si certains petits points rouges ne sortent jamais de leur enveloppe, la proportion mélange deux populations. Il faut ensuite compter juste : un objet de transition plus pâle, donc plus difficile à repérer, serait sous-représenté dans le relevé, et la durée sous-estimée. C'est pourquoi les candidats (jour 100) ne valent qu'en nombre : un cas isolé ne permet aucun décompte."
+        "h": "Corriger plutôt que renoncer",
+        "body": "La parade ressemble à celle d'un statisticien face à un sondage réalisé seulement auprès des personnes joignables : on ne jette pas les réponses, on estime ce que les absents auraient répondu. Les astronomes calculent, pour chaque distance, la part des objets qui échappe au relevé, puis rétablissent les proportions. Pour les petits points rouges (jour 88), la question est concrète : si les objets de transition (jour 99) sont plus pâles, leur nombre réel, donc la durée du passage, est plus grand que le décompte brut."
       }
     ],
     "keyTerms": [
       {
-        "term": "Cycle de service",
-        "def": "Fraction du temps qu'un astre passe dans un état donné, que l'on estime par la proportion d'objets observés dans cet état au sein d'une population qui suit la même évolution."
+        "term": "Biais de sélection",
+        "def": "Écart systématique entre un échantillon observé et la population réelle, dû à la manière dont l'échantillon a été constitué, par exemple parce que seuls les objets assez brillants ont été détectés."
+      },
+      {
+        "term": "Biais de Malmquist",
+        "def": "Forme de biais de sélection propre aux relevés limités en éclat : aux grandes distances, seuls les objets les plus lumineux sont détectés, ce qui fait paraître les objets lointains plus lumineux en moyenne qu'ils ne le sont."
       }
     ],
-    "recap": "Faute de voir un astre changer, on compte : la part des objets saisis dans une étape mesure la part de leur vie que dure cette étape, à condition qu'ils suivent tous la même histoire et qu'on les détecte tous aussi bien.",
-    "next": "Demain — se tromper en comptant : le biais de sélection, ou pourquoi les objets les plus brillants trompent sur la population entière."
+    "recap": "Un relevé ne retient que les objets assez brillants pour être vus, et d'autant moins qu'ils sont loin : tout décompte doit être corrigé de ce tri avant d'en tirer une conclusion sur la population entière.",
+    "next": "Demain — la complétude d'un relevé : comment les astronomes mesurent ce qu'ils ont manqué, en cachant de faux objets dans leurs propres images."
   }
 }
