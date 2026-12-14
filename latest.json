@@ -1,95 +1,95 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Meurtre de Vanesa, 14 ans, à Tonneins : quatre ans après les faits, Romain Chevrel comparaît à partir de ce lundi devant la cour d'assises du Lot-et-Garonne à Agen pour enlèvement, viol et meurtre",
-    "dek": "Jugé jusqu'à vendredi, l'accusé, 35 ans, avait reconnu dès son interpellation avoir enlevé l'adolescente à la sortie de son collège en novembre 2022, puis l'avoir violée et tuée ; il encourt la réclusion criminelle à perpétuité. Les débats devraient revenir sur son passé judiciaire, une condamnation prononcée en 2006, alors qu'il avait 15 ans, pour agression sexuelle sur un autre mineur, et sur le suivi dont il avait fait l'objet depuis.",
-    "source": "Cour d'assises du Lot-et-Garonne, 14-18 déc. 2026 · Ouest-France",
-    "url": "https://www.ouest-france.fr/societe/justice/quatre-ans-apres-le-meurtre-de-vanesa-14-ans-le-proces-devant-la-cour-dassis-de-romain-chevrel-souvre-lundi-a-agen-1af40e70-f5de-11f1-b219-3f5f3696a494"
+    "title": "Village d'enfants de Riaumont : six religieux jugés depuis ce lundi devant le tribunal correctionnel de Béthune pour des violences aggravées sur près de quarante mineurs entre 2007 et 2019",
+    "dek": "Au terme de sept ans d'enquête et quelque 300 auditions, les prévenus, qui contestent toute violence institutionnelle, encourent cinq ans d'emprisonnement ; le procès doit durer deux jours, un rapport parlementaire de 2025 ayant qualifié de « systémiques » les violences commises dans cette communauté du Pas-de-Calais.",
+    "source": "France 3 Hauts-de-France, 14 déc. 2026 · Tribunal correctionnel de Béthune",
+    "url": "https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/lens/riaumont-n-est-pas-un-bagne-le-proces-de-6-religieux-accuses-de-violences-sur-mineurs-s-ouvre-ce-lundi-a-bethune-3465782.html"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Projet de loi relatif à la protection des enfants : après l'adoption des conclusions de la CMP par l'Assemblée (321 voix contre 5), le Sénat doit se prononcer jeudi en lecture définitive",
-      "summary": "Le texte, sur lequel députés et sénateurs se sont accordés en commission mixte paritaire le 3 décembre, a été percuté pendant la navette par l'affaire Lyhanna, et les députés de La France insoumise annoncent déjà une saisine du Conseil constitutionnel une fois le vote final acquis, le 17 décembre.",
-      "source": "Dalloz actualité, flash Pénal, déc. 2026",
-      "url": "https://www.dalloz-actualite.fr/flash/une-loi-protection-de-l-enfance-percutee-par-l-affaire-lyhanna",
+      "title": "Prime de Noël : le décret n° 2026-1162 du 12 décembre 2026, publié au Journal officiel du 13 décembre, fixe l'aide exceptionnelle de fin d'année à 152,45 € pour une personne seule, versée à compter de demain",
+      "summary": "L'aide bénéficie aux allocataires du RSA, de l'allocation de solidarité spécifique, de la prime forfaitaire pour reprise d'activité et de l'allocation équivalent retraite, un second décret (n° 2026-1163) prévoyant un montant spécifique de 76,23 € à Mayotte.",
+      "source": "Décret n° 2026-1162 du 12 déc. 2026, JORF n° 0291 du 13 déc. 2026",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241327",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Expertise du CSE pour l'introduction de nouvelles technologies : le comité n'a pas à démontrer de conséquences sur la santé, la sécurité ou les conditions de travail (Cass. soc., 9 déc. 2026, n° 24-22.856, publié)",
-      "summary": "À propos du déploiement d'un logiciel SIRH, la chambre sociale distingue ce cas de recours à l'expert habilité de celui du projet important modifiant les conditions de travail, et écarte l'argument de l'employeur qui subordonnait l'expertise à la preuve de répercussions concrètes pour les salariés.",
-      "source": "Cass. soc., 9 déc. 2026, n° 24-22.856, publié au Bulletin · Voltaire Avocats",
-      "url": "https://www.voltaire-avocats.com/fr/expertises-decidees-par-le-cse-quel-office-du-juge/",
+      "title": "Renouvellement d'une inscription hypothécaire : la demande peut être déposée jusqu'à minuit le dernier jour, y compris par télétransmission notariale, même après la fermeture du service de la publicité foncière (Cass. 3e civ., 10 déc. 2026, n° 24-16.096)",
+      "summary": "Complétant l'arrêt du 7 mai 2026 qui retenait, pour un envoi postal, la date de réception au service, la troisième chambre civile juge que l'horaire d'ouverture au public ne réduit pas le délai de renouvellement, qui court jusqu'à vingt-quatre heures.",
+      "source": "Cass. 3e civ., 10 déc. 2026, n° 24-16.096 · Kohen Avocats",
+      "url": "https://kohenavocats.fr/2026/12/10/inscription-hypothecaire-renouveler-dernier-jour-minuit/",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Terrorisme d'ultradroite : la nouvelle menace ? » : le procureur national antiterroriste Olivier Christen dresse dans « Quid Juris » le bilan de l'année 2026",
-      "summary": "Invité du podcast du Club des juristes, le chef du PNAT revient sur l'activité du parquet en 2026 et sur la montée des dossiers d'ultradroite, en interrogeant la capacité des qualifications d'association de malfaiteurs terroriste à saisir des projets plus diffus et plus jeunes que ceux de la mouvance djihadiste.",
-      "source": "Le Club des juristes, « Quid Juris », 11 déc. 2026",
-      "url": "https://www.leclubdesjuristes.com/international/quid-juris-terrorisme-dultradroite-la-nouvelle-menace-2-19016/",
+      "title": "« Liberté du banquier : refuser de prêter autorise-t-il à refuser d'examiner ? » : Dalloz actualité critique un arrêt de la cour d'appel de Paris du 18 novembre 2026",
+      "summary": "Pour les auteurs, la cour confond la liberté discrétionnaire que la Cour de cassation reconnaît au banquier pour la décision d'octroyer un crédit avec une prétendue liberté de ne pas même examiner la demande qui lui est soumise.",
+      "source": "Dalloz actualité, flash Affaires, déc. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/liberte-du-banquier-refuser-de-preter-autorise-t-il-refuser-d-examiner",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "14 décembre 1995 : à l'Élysée, les présidents bosniaque, serbe et croate signent l'accord-cadre général pour la paix en Bosnie-Herzégovine, paraphé trois semaines plus tôt à Dayton",
-      "summary": "Mettant fin à une guerre de plus de trois ans, l'accord confie la mise en œuvre de son volet militaire à une force multinationale de l'OTAN, l'IFOR, crée la fonction de Haut Représentant pour en contrôler le volet civil, et contient en annexe 4 la Constitution de la Bosnie-Herzégovine, toujours en vigueur et dont la Cour européenne des droits de l'homme a jugé le système de partage ethnique des fonctions discriminatoire (Sejdić et Finci, 2009).",
-      "source": "Accord-cadre général pour la paix en Bosnie-Herzégovine, Paris, 14 déc. 1995",
-      "url": "https://fr.wikipedia.org/wiki/Accords_de_Dayton",
+      "title": "14 décembre 1789 : l'Assemblée constituante adopte le décret relatif à la constitution des municipalités, qui érige quelque 44 000 paroisses en municipalités dotées d'un maire et d'un conseil élus",
+      "summary": "Complété par le décret du 22 décembre créant les départements, ce texte, qui confiait aussi aux municipalités la police municipale, pose les structures dont procèdent encore les communes d'aujourd'hui, ainsi nommées à partir de 1793.",
+      "source": "Décret relatif à la constitution des municipalités, 14 déc. 1789 · Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/fiches/19606-organisation-territoriale-les-apports-de-la-revolution-francaise",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Vente d'un immeuble que le vendeur a lui-même rénové : réputé constructeur, il répond des désordres décennaux et ne peut s'abriter derrière la clause d'exclusion de la garantie des vices cachés",
-      "summary": "Pour l'acquéreur, le réflexe est de qualifier d'abord les travaux (ouvrage ou simple élément d'équipement), de rechercher la date de leur achèvement, qui fait courir le délai de dix ans de l'article 1792-1, 2°, du code civil, et, à défaut, de plaider la connaissance du vice par le vendeur qui a réalisé lui-même les travaux, laquelle neutralise la clause de non-garantie.",
-      "source": "Village de la Justice, 12 déc. 2026 · Cass. 3e civ., 19 oct. 2023, n° 22-15.536",
-      "url": "https://www.village-justice.com/articles/acquisition-immeuble-renove-par-son-proprietaire-qui-repond-des-desordres,60599.html",
+      "title": "Avocat en liquidation judiciaire : tant que la procédure est en cours, pas de réinscription au tableau comme associé unique d'une SELURL (Cass. 1re civ., 12 nov. 2026, n° 25-13.265)",
+      "summary": "L'exercice au sein d'une société d'exercice libéral n'est pas exclu par principe pour l'avocat liquidé, mais la Cour approuve le rejet de sa réinscription personnelle et l'irrecevabilité de celle d'une société dont il aurait été le seul associé.",
+      "source": "Cass. 1re civ., 12 nov. 2026, n° 25-13.265 · Juriguide",
+      "url": "https://www.juriguide.com/2026/11/14/avocat-liquidation-reinscription-barreau-associe-unique-25-13-265/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Belgique : le roi Philippe accepte la démission du Premier ministre Bart De Wever, faute d'accord budgétaire au sein de la coalition fédérale",
-      "summary": "Une première démission, présentée début novembre, avait été refusée par le souverain ; cette fois, le Palais a pris acte samedi de l'échec de mois de négociations et chargé le gouvernement d'expédier les affaires courantes, en attendant les consultations qui doivent dégager une nouvelle majorité.",
-      "source": "L'Avenir, 12 déc. 2026",
-      "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-gouvernementale-en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-ROTP2CBASFAZRKH2D7KR43X65E/",
+      "title": "G20 : Donald Trump accueille aujourd'hui et demain les dirigeants dans son golf de Doral, à Miami, en présence de Xi Jinping mais sans Vladimir Poutine, représenté par Sergueï Lavrov",
+      "summary": "Commerce, sécurité énergétique et conflits en Ukraine et en Iran dominent un sommet critiqué pour sa tenue dans une propriété de la Trump Organization, qui assure l'accueillir « à prix coûtant ».",
+      "source": "AFP / La Libre Belgique, 11 déc. 2026",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Réitération d'infractions",
-    "subtitle": "Droit pénal général · Article 132-16-7 du Code pénal",
-    "defShort": "Situation de la personne déjà condamnée définitivement pour un crime ou un délit qui commet une nouvelle infraction sans que soient réunies les conditions de la récidive légale : la peine encourue n'est pas aggravée, mais les peines se cumulent sans plafond ni confusion possible.",
+    "term": "Péremption de l'inscription hypothécaire",
+    "subtitle": "Droit des sûretés · Articles 2434 et 2435 du Code civil",
+    "defShort": "Extinction de plein droit des effets de l'inscription d'une hypothèque ou d'un privilège immobilier faute de renouvellement avant la date d'effet qu'elle mentionne : la sûreté survit, mais le créancier perd son rang et son opposabilité aux tiers.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "Entre le concours réel d'infractions et la récidive légale, la réitération occupe un espace intermédiaire longtemps laissé sans nom. Le concours suppose que la seconde infraction soit commise avant la condamnation définitive pour la première ; la récidive exige, en plus de cette condamnation, une relation précise entre les deux infractions (identité ou assimilation, délai). Lorsque l'auteur a déjà été condamné définitivement mais que la récidive n'est pas caractérisée — infraction différente, délai expiré —, il y a réitération. Elle n'est pas une circonstance aggravante : le maximum légal reste celui de l'infraction nouvelle."
+        "body": "L'hypothèque n'est opposable aux tiers que par son inscription au fichier immobilier, et cette inscription n'est pas perpétuelle : elle conserve le droit du créancier jusqu'à une date qu'il fixe lui-même lors de la réquisition, dans des limites légales. Passé ce terme sans renouvellement, l'inscription est périmée. La péremption joue de plein droit, sans formalité de radiation, et sans que la créance ni même l'hypothèque, en tant que droit réel entre les parties, disparaissent : c'est la publicité, et donc le rang, qui tombent."
       },
       {
         "h": "Fondement",
-        "body": "La notion a été consacrée par la loi n° 2005-1549 du 12 décembre 2005 relative au traitement de la récidive des infractions pénales, qui a créé l'article 132-16-7 du code pénal. Le texte en tire une seule conséquence technique, mais décisive : les peines prononcées pour l'infraction commise en réitération se cumulent sans limitation de quantum et sans possibilité de confusion avec les peines définitivement prononcées lors de la condamnation précédente. Il écarte ainsi les règles protectrices du concours réel (art. 132-3 à 132-5), qui plafonnent les peines de même nature au maximum légal le plus élevé et ouvrent la confusion."
+        "body": "L'article 2434 du Code civil encadre la date d'effet : lorsque l'obligation garantie a une échéance déterminée, l'inscription vaut au plus un an après la dernière échéance, dans la limite de cinquante ans ; sinon, la durée est choisie par le créancier sans pouvoir excéder cinquante ans. L'article 2435 organise le renouvellement, qui doit être requis avant l'expiration de ce délai. Une inscription prise après péremption n'est pas un renouvellement mais une inscription nouvelle, qui ne prend rang qu'à sa propre date."
       },
       {
         "h": "Cas visés",
-        "body": "Un prévenu condamné définitivement pour vol en 2020 et poursuivi en 2026 pour violences volontaires n'est pas en récidive, faute d'identité ou d'assimilation entre les délits ; il est en réitération : il encourt la peine ordinaire des violences, mais la juridiction ne peut confondre la nouvelle peine avec la précédente. La même qualification s'applique au récidiviste « hors délai », dont la nouvelle infraction, identique, intervient après l'expiration du délai de l'article 132-10. La réitération se distingue aussi de la simple pluralité de poursuites non encore jugées, qui relève du concours."
+        "body": "Le risque concerne surtout les prêts longs, les garanties de passif ou les hypothèques judiciaires conservatoires, dont l'échéance est oubliée. La jurisprudence de 2026 en précise le calendrier : pour un envoi postal, seule compte la date de réception au service de la publicité foncière (Cass. 3e civ., 7 mai 2026, n° 23-24.003) ; par télétransmission, le dépôt reste possible jusqu'à minuit le dernier jour, même après la fermeture au public (Cass. 3e civ., 10 déc. 2026, n° 24-16.096)."
       },
       {
         "h": "Portée",
-        "body": "Pour la défense, l'enjeu est de vérifier avec précision les dates des condamnations antérieures et de leur caractère définitif, car c'est lui qui fait basculer du concours, plus favorable, vers la réitération. Pour la juridiction, la réitération n'interdit ni le sursis ni l'aménagement, mais elle éclaire la personnalité de l'auteur et sert souvent d'argument pour écarter une peine non privative de liberté. Elle pèse enfin sur l'exécution : la révocation du sursis antérieur et le cumul arithmétique des peines expliquent nombre de reliquats importants découverts au moment de la mise à exécution."
+        "body": "Pour le créancier, la péremption est redoutable : un créancier inscrit postérieurement, ou un acquéreur de l'immeuble ayant publié son titre, lui devient préférable, et il est relégué au rang de chirographaire si une procédure collective interdit entre-temps toute nouvelle inscription. D'où la responsabilité fréquemment recherchée du notaire ou de l'avocat chargé du suivi. À l'inverse, pour le débiteur ou le tiers acquéreur, la péremption libère l'immeuble sans frais de mainlevée : elle est l'outil le plus économique de « purge » par l'écoulement du temps."
       }
     ],
-    "seeAlso": "Voir aussi — récidive légale (art. 132-8 à 132-10) · concours réel d'infractions (art. 132-2) · confusion des peines (art. 132-4) · révocation du sursis (art. 132-36) · casier judiciaire"
+    "seeAlso": "Voir aussi — renouvellement de l'inscription (art. 2435 C. civ.) · rang hypothécaire (art. 2425) · radiation et mainlevée (art. 2440 s.) · arrêt des inscriptions (art. L. 622-30 C. com.) · effet relatif de la publicité foncière"
   },
   "date": "2026-12-14",
   "dateShort": "14 déc.",
-  "slot": "matin",
+  "slot": "midi",
   "astro": {
     "n": 103,
     "title": "Mesurer ce qu'on a manqué",

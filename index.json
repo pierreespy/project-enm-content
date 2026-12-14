@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-14",
-  "updatedSlot": "matin",
-  "count": 27,
+  "updatedSlot": "midi",
+  "count": 28,
   "editions": [
+    {
+      "date": "2026-12-14",
+      "slot": "midi",
+      "file": "editions/2026-12-14-midi.json",
+      "essentiel": "Village d'enfants de Riaumont : six religieux jugés depuis ce lundi devant le tribunal correctionnel de Béthune pour des violences aggravées sur près de quarante mineurs entre 2007 et 2019",
+      "term": "Péremption de l'inscription hypothécaire",
+      "rubriques": [
+        "Prime de Noël : le décret n° 2026-1162 du 12 décembre 2026, publié au Journal officiel du 13 décembre, fixe l'aide exceptionnelle de fin d'année à 152,45 € pour une personne seule, versée à compter de demain",
+        "Renouvellement d'une inscription hypothécaire : la demande peut être déposée jusqu'à minuit le dernier jour, y compris par télétransmission notariale, même après la fermeture du service de la publicité foncière (Cass. 3e civ., 10 déc. 2026, n° 24-16.096)",
+        "« Liberté du banquier : refuser de prêter autorise-t-il à refuser d'examiner ? » : Dalloz actualité critique un arrêt de la cour d'appel de Paris du 18 novembre 2026",
+        "14 décembre 1789 : l'Assemblée constituante adopte le décret relatif à la constitution des municipalités, qui érige quelque 44 000 paroisses en municipalités dotées d'un maire et d'un conseil élus",
+        "Avocat en liquidation judiciaire : tant que la procédure est en cours, pas de réinscription au tableau comme associé unique d'une SELURL (Cass. 1re civ., 12 nov. 2026, n° 25-13.265)",
+        "G20 : Donald Trump accueille aujourd'hui et demain les dirigeants dans son golf de Doral, à Miami, en présence de Xi Jinping mais sans Vladimir Poutine, représenté par Sergueï Lavrov"
+      ]
+    },
     {
       "date": "2026-12-14",
       "slot": "matin",
