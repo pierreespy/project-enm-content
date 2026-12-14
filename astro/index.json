@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "count": 102,
+  "updated": "2026-12-14",
+  "count": 103,
   "lessons": [
     {
       "n": 1,
@@ -877,6 +877,15 @@
       "terms": [
         "Biais de sélection",
         "Biais de Malmquist"
+      ]
+    },
+    {
+      "n": 103,
+      "file": "astro/lessons/103-mesurer-ce-qu-on-a-manque.json",
+      "title": "Mesurer ce qu'on a manqué",
+      "terms": [
+        "Complétude",
+        "Objet injecté"
       ]
     }
   ]

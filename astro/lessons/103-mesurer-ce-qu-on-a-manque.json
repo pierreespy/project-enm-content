@@ -1,0 +1,32 @@
+{
+  "n": 103,
+  "title": "Mesurer ce qu'on a manqué",
+  "subtitle": "La complétude d'un relevé, ou l'art de cacher de faux objets dans ses propres images",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Une question sans réponse directe",
+      "body": "Hier, le biais de sélection (jour 102) imposait de corriger un décompte des objets qu'un relevé du ciel (jour 65) n'a pas vus. Encore faut-il savoir combien il en a manqué. La difficulté est évidente : par définition, un objet non détecté ne laisse aucune trace dans le catalogue. Les astronomes appellent complétude la proportion des objets réellement présents qu'un relevé parvient à détecter. Elle dépend de l'éclat de l'objet, de sa taille apparente, de l'endroit de l'image où il se trouve, et ne peut pas être devinée : il faut la mesurer."
+    },
+    {
+      "h": "Le faux objet comme témoin",
+      "body": "La méthode la plus répandue consiste à se tromper soi-même, délibérément. On fabrique par ordinateur des milliers d'objets artificiels, dont on connaît exactement l'éclat (jour 41) et la position, et on les insère dans les images réelles, avec le même flou et le même bruit de fond que les vrais. Puis on fait tourner sur ces images le programme de détection habituel, sans lui dire où sont les intrus. On compte ensuite combien ont été retrouvés. Si, à un éclat donné, neuf faux objets sur dix ressortent, la complétude à cet éclat est de neuf dixièmes. Le procédé rappelle le client mystère envoyé par un contrôleur : on teste le dispositif avec un cas dont on connaît d'avance la bonne réponse."
+    },
+    {
+      "h": "Ce que la mesure permet",
+      "body": "Une fois la complétude connue pour chaque éclat, on corrige le décompte : si l'on ne détecte qu'un objet pâle sur deux, chaque objet pâle trouvé en représente deux. La correction vaut ce que valent les faux objets : s'ils ressemblent mal aux vrais, plus étendus ou plus rouges par exemple, la complétude mesurée sera trompeuse. Pour les objets de transition (jour 99), c'est tout l'enjeu : leur proportion réelle, donc la durée du passage (jour 101), en dépend directement."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Complétude",
+      "def": "Proportion des objets réellement présents qu'un relevé parvient à détecter ; elle varie avec l'éclat de l'objet et se mesure, faute de pouvoir être observée directement."
+    },
+    {
+      "term": "Objet injecté",
+      "def": "Objet artificiel, de caractéristiques connues, inséré par ordinateur dans les images réelles d'un relevé pour vérifier quelle part de ces objets le programme de détection retrouve."
+    }
+  ],
+  "recap": "Pour savoir ce qu'un relevé a manqué, on y cache de faux objets dont on connaît tout et l'on compte ceux qu'il retrouve : cette complétude permet ensuite de redresser le décompte des vrais.",
+  "next": "Demain — quand le faux objet ne ressemble pas au vrai : pourquoi la forme et la couleur des intrus comptent autant que leur éclat."
+}

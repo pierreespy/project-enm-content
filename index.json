@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-11",
-  "updatedSlot": "midi",
-  "count": 32,
+  "updated": "2026-12-14",
+  "updatedSlot": "matin",
+  "count": 27,
   "editions": [
+    {
+      "date": "2026-12-14",
+      "slot": "matin",
+      "file": "editions/2026-12-14-matin.json",
+      "essentiel": "Meurtre de Vanesa, 14 ans, à Tonneins : quatre ans après les faits, Romain Chevrel comparaît à partir de ce lundi devant la cour d'assises du Lot-et-Garonne à Agen pour enlèvement, viol et meurtre",
+      "term": "Réitération d'infractions",
+      "rubriques": [
+        "Projet de loi relatif à la protection des enfants : après l'adoption des conclusions de la CMP par l'Assemblée (321 voix contre 5), le Sénat doit se prononcer jeudi en lecture définitive",
+        "Expertise du CSE pour l'introduction de nouvelles technologies : le comité n'a pas à démontrer de conséquences sur la santé, la sécurité ou les conditions de travail (Cass. soc., 9 déc. 2026, n° 24-22.856, publié)",
+        "« Terrorisme d'ultradroite : la nouvelle menace ? » : le procureur national antiterroriste Olivier Christen dresse dans « Quid Juris » le bilan de l'année 2026",
+        "14 décembre 1995 : à l'Élysée, les présidents bosniaque, serbe et croate signent l'accord-cadre général pour la paix en Bosnie-Herzégovine, paraphé trois semaines plus tôt à Dayton",
+        "Vente d'un immeuble que le vendeur a lui-même rénové : réputé constructeur, il répond des désordres décennaux et ne peut s'abriter derrière la clause d'exclusion de la garantie des vices cachés",
+        "Belgique : le roi Philippe accepte la démission du Premier ministre Bart De Wever, faute d'accord budgétaire au sein de la coalition fédérale"
+      ]
+    },
     {
       "date": "2026-12-11",
       "slot": "midi",
@@ -391,96 +406,6 @@
         "29 novembre 1947 : l'Assemblée générale des Nations unies adopte la résolution 181 (II) recommandant le partage de la Palestine",
         "Facturation électronique : à six mois de l'échéance, les cabinets d'avocats doivent choisir leur plateforme agréée et sécuriser le secret professionnel",
         "Mobilisation : environ 44 500 manifestants en France samedi contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "slot": "midi",
-      "file": "editions/2026-11-28-midi.json",
-      "essentiel": "Comptes de campagne : le Conseil constitutionnel déclare inéligibles quatre candidats aux élections législatives, dont un pour trois ans",
-      "term": "Réduction proportionnelle de l'indemnité",
-      "rubriques": [
-        "Demandeurs d'emploi : le décret n° 2026-1090 du 24 novembre 2026 tire les conséquences de l'allongement du congé de paternité et allège les déclarations des bénéficiaires du RSA",
-        "Assuré assisté d'un courtier : le devoir de conseil pèse sur le courtier et non sur l'assureur, qui reste seulement tenu de l'information précontractuelle (Cass. 2e civ., 26 nov. 2026, n° 24-15.597, publié au Bulletin)",
-        "« On est en permanence dans l'état d'exception » : pour le chercheur Nicolas Klausser, les outils de l'urgence antiterroriste se sont installés dans le droit commun du renseignement et de la police administrative",
-        "28 novembre 1893 : la Nouvelle-Zélande devient le premier pays où les femmes votent à des élections législatives nationales",
-        "Sénatoriales 2026 : les comptes de campagne doivent être déposés avant le 4 décembre, sous peine de rejet par la CNCCFP, d'inéligibilité et de perte du remboursement",
-        "Rugby : le XV de France affronte l'Afrique du Sud dimanche à Twickenham en finale de la première édition du Championnat des nations"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "slot": "matin",
-      "file": "editions/2026-11-28-matin.json",
-      "essentiel": "Déraillement du TER Rouen-Caen : un jeune homme d'une vingtaine d'années mis en examen, notamment pour blessures involontaires et tentative de vol",
-      "term": "Faute caractérisée",
-      "rubriques": [
-        "Lutte contre les discriminations : le décret n° 2026-1092 du 25 novembre 2026 précise les modalités d'intervention du Défenseur des droits",
-        "Installation classée ayant cessé son activité avant 2003 : la remise en état s'apprécie au regard d'un usage futur comparable à celui de la dernière période d'exploitation (Cass. 3e civ., 26 nov. 2026, n° 25-11.574)",
-        "Convention judiciaire d'intérêt public : les 18 recommandations du Club des juristes confrontées à la jurisprudence de la chambre criminelle",
-        "28 novembre 1943 : à Téhéran, Roosevelt, Churchill et Staline se réunissent pour la première fois tous les trois",
-        "Honoraires d'avocat dans un dossier international : le juge ne peut appliquer la prescription française sans avoir d'abord déterminé la loi applicable selon le règlement Rome I (Cass. 2e civ., 26 nov. 2026, n° 24-19.633)",
-        "Météo : le froid s'installe, gelées marquées dans le Nord-Est et vigilance jaune « grand froid » dans plusieurs dizaines de départements"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "slot": "midi",
-      "file": "editions/2026-11-27-midi.json",
-      "essentiel": "Copie privée en Nouvelle-Calédonie : le Conseil constitutionnel censure le régime d'exonération de la redevance institué par la loi du pays du 11 août 2023",
-      "term": "Action interrogatoire",
-      "rubriques": [
-        "Diabète : un arrêté du 26 novembre 2026, publié au Journal officiel de ce vendredi, modifie les conditions d'inscription du capteur de glucose en continu Dexcom G7 sur la liste des produits remboursables",
-        "SOS Recours contre le barreau de Lyon : l'action en nullité d'une société pour illicéité de son objet n'est soumise à aucune prescription (Cass. com., 25 nov. 2026, n° 24-15.973, B)",
-        "« Leboncoin versus Google, ou les subtilités du for des codéfendeurs » : Maxime Barba commente l'arrêt de la cour d'appel de Paris du 14 octobre 2026",
-        "27 novembre 1942 : à Toulon, la flotte française se saborde pour échapper aux Allemands",
-        "Peine d'inéligibilité prononcée sans durée : la chambre criminelle casse sans renvoi, fixe elle-même la durée à dix ans et étend la cassation au coaccusé (Cass. crim., 25 nov. 2026, n° 25-87.202, B)",
-        "Économie : l'inflation retombe à 2,9 % sur un an en novembre, mais le PIB recule de 0,2 % au troisième trimestre, selon l'Insee"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "slot": "matin",
-      "file": "editions/2026-11-27-matin.json",
-      "essentiel": "Procès d'Émilie König : l'ancienne propagandiste française de l'État islamique demande pardon « à la nation » devant la cour d'assises spéciale de Paris",
-      "term": "Co-emploi",
-      "rubriques": [
-        "Occupation de locaux vacants par des résidents temporaires : le décret n° 2026-1084 du 19 novembre 2026 retouche le régime issu de la loi ELAN",
-        "Bien préempté et projet abandonné : la seule inaction de la commune n'ouvre pas à l'ancien propriétaire un droit de rachat (Cass. 3e civ., 26 nov. 2026, n° 25-10.938)",
-        "« Esclavage : abrogation symbolique du “code noir” » : le Club des juristes interroge la portée de la loi n° 2026-1015 du 2 novembre 2026",
-        "27 novembre 1895 : au Club suédo-norvégien de Paris, Alfred Nobel signe le testament qui fonde les prix portant son nom",
-        "Autorisation d'occupation du domaine public : le Conseil d'État confirme qu'elle peut être un acte unilatéral et non un contrat (CE, 18 nov. 2026, n° 502625)",
-        "Littérature : Lilia Hassaine reçoit le 39e prix Goncourt des lycéens pour « JE », un roman sur l'emprise"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "slot": "midi",
-      "file": "editions/2026-11-26-midi.json",
-      "essentiel": "Propos sur Pétain : Éric Zemmour définitivement condamné pour contestation de l'existence d'un crime contre l'humanité, la chambre criminelle rejetant son pourvoi",
-      "term": "Délégation imparfaite",
-      "rubriques": [
-        "Notariat : le décret n° 2026-1083 du 25 novembre 2026 simplifie et modernise le statut de la profession et ouvre le vote électronique aux élections professionnelles",
-        "Harcèlement moral managérial : le salarié n'a pas à démontrer que les pratiques collectives de gestion le visaient personnellement (Cass. soc., 25 nov. 2026, n° 25-11.038, B)",
-        "« L'obligation de vigilance de la banque limitée par l'obligation de non-ingérence » : Dalloz actualité commente l'arrêt du 18 novembre 2026 (n° 25-14.815)",
-        "26 novembre 1922 : Howard Carter et Lord Carnarvon ouvrent une brèche dans la porte scellée de la tombe de Toutânkhamon, dans la Vallée des Rois",
-        "Paie de décembre : le Smic passe à 12,51 € brut de l'heure au 1er décembre 2026, soit 1 897,35 € mensuels pour 35 heures",
-        "Congrès des maires : candidat déclaré à la présidentielle, David Lisnard est réélu pour un troisième mandat à la tête de l'AMF avec 72 % des voix"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "slot": "matin",
-      "file": "editions/2026-11-26-matin.json",
-      "essentiel": "Diagnostic préimplantatoire des aneuploïdies : le Conseil d'État confirme l'illégalité de l'essai clinique DEVIT autorisé par l'ANSM en 2021",
-      "term": "Prohibition de l'assistance financière",
-      "rubriques": [
-        "Enfants confiés à l'ASE : le décret n° 2026-1080 du 24 novembre 2026 supprime la désignation par les chefs de cour du magistrat siégeant à la commission d'examen de leur situation",
-        "Victime contrainte de cesser son activité de sapeur-pompier volontaire : pas de perte de gains indemnisable, mais le juge doit examiner le besoin d'un logement adapté (Cass. 2e civ., 12 nov. 2026, n° 24-14.016, B)",
-        "« Financement par une SAS du rachat de ses propres titres : la responsabilité du président est engagée » : Lefebvre Dalloz commente un arrêt de la cour d'appel de Paris",
-        "26 novembre 1974 : Simone Veil monte à la tribune de l'Assemblée nationale pour défendre le projet de loi sur l'interruption volontaire de grossesse",
-        "Appel d'une ordonnance de non-lieu déclaré tardif : la partie civile peut former un nouvel appel si la notification de l'ordonnance était irrégulière (Cass. crim., 24 nov. 2026, n° 25-86.272, B)",
-        "Budget européen 2028-2034 : les Vingt-Sept réunis ce jeudi à Bruxelles, Emmanuel Macron refusant « un euro » de moins pour la politique agricole commune"
       ]
     }
   ]
