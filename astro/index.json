@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "count": 103,
+  "updated": "2026-12-15",
+  "count": 104,
   "lessons": [
     {
       "n": 1,
@@ -886,6 +886,14 @@
       "terms": [
         "Complétude",
         "Objet injecté"
+      ]
+    },
+    {
+      "n": 104,
+      "file": "astro/lessons/104-quand-le-faux-objet-ne-ressemble-pas-au-vrai.json",
+      "title": "Quand le faux objet ne ressemble pas au vrai",
+      "terms": [
+        "Filtre (astronomique)"
       ]
     }
   ]

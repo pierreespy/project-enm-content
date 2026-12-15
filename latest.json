@@ -1,125 +1,121 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Village d'enfants de Riaumont : six religieux jugés depuis ce lundi devant le tribunal correctionnel de Béthune pour des violences aggravées sur près de quarante mineurs entre 2007 et 2019",
-    "dek": "Au terme de sept ans d'enquête et quelque 300 auditions, les prévenus, qui contestent toute violence institutionnelle, encourent cinq ans d'emprisonnement ; le procès doit durer deux jours, un rapport parlementaire de 2025 ayant qualifié de « systémiques » les violences commises dans cette communauté du Pas-de-Calais.",
-    "source": "France 3 Hauts-de-France, 14 déc. 2026 · Tribunal correctionnel de Béthune",
-    "url": "https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/lens/riaumont-n-est-pas-un-bagne-le-proces-de-6-religieux-accuses-de-violences-sur-mineurs-s-ouvre-ce-lundi-a-bethune-3465782.html"
+    "title": "Faute inexcusable de l'employeur : revirement de la deuxième chambre civile, c'est désormais à l'employeur de prouver les mesures prises pour préserver le salarié du danger dont il avait conscience",
+    "dek": "Dans un dossier d'amiante où la cour d'appel avait débouté le FIVA faute de « carences précises » démontrées, la Cour de cassation annule l'arrêt et répartit autrement la preuve : la victime établit que l'employeur avait ou aurait dû avoir conscience du danger, puis il incombe à l'employeur de justifier des mesures nécessaires pour l'en préserver. La définition de la faute inexcusable ne change pas, mais la victime n'a plus à rapporter la preuve négative d'une absence de prévention dont les pièces sont entre les mains de l'employeur.",
+    "source": "Cass. 2e civ., 10 déc. 2026, n° 24-13.945, publié au Bulletin et au Rapport",
+    "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055233059"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Prime de Noël : le décret n° 2026-1162 du 12 décembre 2026, publié au Journal officiel du 13 décembre, fixe l'aide exceptionnelle de fin d'année à 152,45 € pour une personne seule, versée à compter de demain",
-      "summary": "L'aide bénéficie aux allocataires du RSA, de l'allocation de solidarité spécifique, de la prime forfaitaire pour reprise d'activité et de l'allocation équivalent retraite, un second décret (n° 2026-1163) prévoyant un montant spécifique de 76,23 € à Mayotte.",
-      "source": "Décret n° 2026-1162 du 12 déc. 2026, JORF n° 0291 du 13 déc. 2026",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241327",
+      "title": "Libération conditionnelle des condamnés pour criminalité organisée : le décret n° 2026-1159 du 11 décembre 2026, publié au Journal officiel du 12 décembre, désigne la commission pluridisciplinaire des mesures de sûreté territorialement compétente pour l'avis préalable",
+      "summary": "Pour les condamnés relevant du second volet de l'article 730-2-1 du code de procédure pénale, l'évaluation de dangerosité n'est plus centralisée, la commission de Paris restant compétente pour certains condamnés pour terrorisme ; le texte, entré en vigueur le 13 décembre, s'applique aux procédures en cours, le tribunal de l'application des peines statuant après avoir recueilli l'avis.",
+      "source": "Décret n° 2026-1159 du 11 déc. 2026, JORF 12 déc. 2026 · Juriguide",
+      "url": "https://www.juriguide.com/2026/12/12/liberation-conditionnelle-commission-territoriale-decret-2026-1159/",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Renouvellement d'une inscription hypothécaire : la demande peut être déposée jusqu'à minuit le dernier jour, y compris par télétransmission notariale, même après la fermeture du service de la publicité foncière (Cass. 3e civ., 10 déc. 2026, n° 24-16.096)",
-      "summary": "Complétant l'arrêt du 7 mai 2026 qui retenait, pour un envoi postal, la date de réception au service, la troisième chambre civile juge que l'horaire d'ouverture au public ne réduit pas le délai de renouvellement, qui court jusqu'à vingt-quatre heures.",
-      "source": "Cass. 3e civ., 10 déc. 2026, n° 24-16.096 · Kohen Avocats",
-      "url": "https://kohenavocats.fr/2026/12/10/inscription-hypothecaire-renouveler-dernier-jour-minuit/",
+      "title": "Assurance maritime : l'assureur qui oppose la déchéance pour déclaration de sinistre inexacte doit prouver la mauvaise foi de l'assuré (Cass. com., 9 déc. 2026, n° 25-12.920, F-B)",
+      "summary": "Rejetant le pourvoi de l'assureur, la chambre commerciale lit l'article L. 172-28 du code des assurances comme subordonnant la déchéance à une inexactitude commise de mauvaise foi, dont la charge pèse sur celui qui s'en prévaut : l'assuré n'a pas à démontrer sa probité au moment de sa déclaration.",
+      "source": "Cass. com., 9 déc. 2026, n° 25-12.920, publié au Bulletin · Jurismétiers",
+      "url": "https://jurismetiers.fr/assurance-maritime-la-preuve-de-la-mauvaise-foi-pese-sur-lassureur/",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Liberté du banquier : refuser de prêter autorise-t-il à refuser d'examiner ? » : Dalloz actualité critique un arrêt de la cour d'appel de Paris du 18 novembre 2026",
-      "summary": "Pour les auteurs, la cour confond la liberté discrétionnaire que la Cour de cassation reconnaît au banquier pour la décision d'octroyer un crédit avec une prétendue liberté de ne pas même examiner la demande qui lui est soumise.",
-      "source": "Dalloz actualité, flash Affaires, déc. 2026",
-      "url": "https://www.dalloz-actualite.fr/flash/liberte-du-banquier-refuser-de-preter-autorise-t-il-refuser-d-examiner",
+      "title": "« Dates de l'élection présidentielle : quel contrôle du Conseil constitutionnel ? » : Romain Rambaud examine pour le Club des juristes la saisine de Bruno Retailleau contre le calendrier du 18 avril et du 2 mai 2027",
+      "summary": "Le professeur de droit public analyse la recevabilité d'un recours dirigé contre une décision gouvernementale annoncée mais non encore traduite dans le décret de convocation des électeurs, seul acte qui fixe juridiquement les dates du scrutin, et les marges qui restent au Gouvernement, qui a rouvert les consultations.",
+      "source": "Le Club des juristes, 10 déc. 2026",
+      "url": "https://www.leclubdesjuristes.com/politique/dates-de-lelection-presidentielle-quel-controle-du-conseil-constitutionnel-18992/",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "14 décembre 1789 : l'Assemblée constituante adopte le décret relatif à la constitution des municipalités, qui érige quelque 44 000 paroisses en municipalités dotées d'un maire et d'un conseil élus",
-      "summary": "Complété par le décret du 22 décembre créant les départements, ce texte, qui confiait aussi aux municipalités la police municipale, pose les structures dont procèdent encore les communes d'aujourd'hui, ainsi nommées à partir de 1793.",
-      "source": "Décret relatif à la constitution des municipalités, 14 déc. 1789 · Vie-publique.fr",
-      "url": "https://www.vie-publique.fr/fiches/19606-organisation-territoriale-les-apports-de-la-revolution-francaise",
+      "title": "15 décembre 1791 : la ratification par la Virginie fait entrer en vigueur les dix premiers amendements à la Constitution des États-Unis, le Bill of Rights",
+      "summary": "Sur les douze amendements proposés par le Congrès en septembre 1789 à l'initiative de James Madison, les dix ratifiés atteignent ce jour-là le seuil des trois quarts des États exigé par l'article V ; ils garantissent notamment la liberté d'expression et de culte, le droit à un procès par jury et l'interdiction des peines cruelles et inhabituelles, et ne seront rendus opposables aux États fédérés qu'au XXe siècle, par le biais du XIVe amendement.",
+      "source": "History.com · Archives nationales des États-Unis",
+      "url": "https://www.history.com/this-day-in-history/december-15/bill-of-rights-is-finally-ratified",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Avocat en liquidation judiciaire : tant que la procédure est en cours, pas de réinscription au tableau comme associé unique d'une SELURL (Cass. 1re civ., 12 nov. 2026, n° 25-13.265)",
-      "summary": "L'exercice au sein d'une société d'exercice libéral n'est pas exclu par principe pour l'avocat liquidé, mais la Cour approuve le rejet de sa réinscription personnelle et l'irrecevabilité de celle d'une société dont il aurait été le seul associé.",
-      "source": "Cass. 1re civ., 12 nov. 2026, n° 25-13.265 · Juriguide",
-      "url": "https://www.juriguide.com/2026/11/14/avocat-liquidation-reinscription-barreau-associe-unique-25-13-265/",
+      "title": "Activités sociales et culturelles du CSE : plus que deux semaines pour supprimer toute condition d'ancienneté avant la fin de la tolérance de l'Urssaf au 31 décembre 2026",
+      "summary": "Depuis l'arrêt de la chambre sociale du 3 avril 2024 (n° 22-16.812), l'accès aux ASC ne peut être subordonné à une ancienneté : le CSE doit modifier son règlement intérieur ou ses critères d'attribution avant la fin de l'année, en ne conservant que des modulations objectives et pertinentes qui n'excluent aucun salarié, faute de quoi les avantages servis s'exposent à un redressement.",
+      "source": "Juriguide, 14 déc. 2026 · Cass. soc., 3 avr. 2024, n° 22-16.812",
+      "url": "https://www.juriguide.com/2026/12/14/cse-anciennete-prestations-31-decembre-2026/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "G20 : Donald Trump accueille aujourd'hui et demain les dirigeants dans son golf de Doral, à Miami, en présence de Xi Jinping mais sans Vladimir Poutine, représenté par Sergueï Lavrov",
-      "summary": "Commerce, sécurité énergétique et conflits en Ukraine et en Iran dominent un sommet critiqué pour sa tenue dans une propriété de la Trump Organization, qui assure l'accueillir « à prix coûtant ».",
-      "source": "AFP / La Libre Belgique, 11 déc. 2026",
-      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/",
+      "title": "Serbie : le bilan provisoire de l'explosion de l'usine d'explosifs Prva Iskra, à Barič, près de Belgrade, s'élève à 14 morts et près de 1 800 blessés",
+      "summary": "Les détonations, survenues samedi peu après 3 heures dans un bâtiment de séchage automatisé de l'usine, ont conduit à l'évacuation de plus de 6 000 habitants, soit la quasi-totalité de la ville, tandis que l'enquête sur l'origine de l'accident ne fait que commencer.",
+      "source": "France 24, 12-14 déc. 2026",
+      "url": "https://www.france24.com/fr/europe/20261212-ce-que-l-on-sait-d%C3%A9flagration-meurtri%C3%A8re-dans-usine-explosifs-serbie-baric",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Péremption de l'inscription hypothécaire",
-    "subtitle": "Droit des sûretés · Articles 2434 et 2435 du Code civil",
-    "defShort": "Extinction de plein droit des effets de l'inscription d'une hypothèque ou d'un privilège immobilier faute de renouvellement avant la date d'effet qu'elle mentionne : la sûreté survit, mais le créancier perd son rang et son opposabilité aux tiers.",
+    "term": "Sujétions imprévues",
+    "subtitle": "Droit administratif · Contrats publics · CE, 5 juin 2013, Région Haute-Normandie, n° 352917",
+    "defShort": "Difficultés matérielles exceptionnelles, imprévisibles lors de la conclusion du marché et extérieures aux parties, rencontrées par le titulaire d'un marché de travaux dans son exécution, qui peuvent lui ouvrir droit à une indemnisation intégrale du surcoût, y compris lorsque le prix est forfaitaire.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "L'hypothèque n'est opposable aux tiers que par son inscription au fichier immobilier, et cette inscription n'est pas perpétuelle : elle conserve le droit du créancier jusqu'à une date qu'il fixe lui-même lors de la réquisition, dans des limites légales. Passé ce terme sans renouvellement, l'inscription est périmée. La péremption joue de plein droit, sans formalité de radiation, et sans que la créance ni même l'hypothèque, en tant que droit réel entre les parties, disparaissent : c'est la publicité, et donc le rang, qui tombent."
+        "body": "La théorie des sujétions imprévues est une création prétorienne du juge administratif, propre pour l'essentiel aux marchés de travaux. Elle couvre les obstacles d'ordre matériel — nature du sol, présence d'eau ou de roche, vestiges enfouis, réseaux non répertoriés — que les parties ne pouvaient raisonnablement envisager. Elle se distingue de l'imprévision, qui naît d'un bouleversement économique (flambée des prix de l'énergie, crise monétaire) et n'ouvre droit qu'à une indemnité partielle et temporaire, et du fait du prince, qui suppose une mesure de la personne publique contractante elle-même."
       },
       {
         "h": "Fondement",
-        "body": "L'article 2434 du Code civil encadre la date d'effet : lorsque l'obligation garantie a une échéance déterminée, l'inscription vaut au plus un an après la dernière échéance, dans la limite de cinquante ans ; sinon, la durée est choisie par le créancier sans pouvoir excéder cinquante ans. L'article 2435 organise le renouvellement, qui doit être requis avant l'expiration de ce délai. Une inscription prise après péremption n'est pas un renouvellement mais une inscription nouvelle, qui ne prend rang qu'à sa propre date."
+        "body": "Faute de texte, les conditions sont jurisprudentielles : les difficultés doivent être exceptionnelles, imprévisibles à la date de la conclusion du contrat et extérieures aux parties. Pour les marchés à prix forfaitaire, le Conseil d'État exige en outre, depuis l'arrêt Région Haute-Normandie (CE, 5 juin 2013, n° 352917), que les sujétions aient eu pour effet de bouleverser l'économie du contrat, à moins que les difficultés ne soient imputables à une faute de la personne publique. Le code de la commande publique, qui consacre l'imprévision à l'article L. 6, laisse la matière à la jurisprudence."
       },
       {
         "h": "Cas visés",
-        "body": "Le risque concerne surtout les prêts longs, les garanties de passif ou les hypothèques judiciaires conservatoires, dont l'échéance est oubliée. La jurisprudence de 2026 en précise le calendrier : pour un envoi postal, seule compte la date de réception au service de la publicité foncière (Cass. 3e civ., 7 mai 2026, n° 23-24.003) ; par télétransmission, le dépôt reste possible jusqu'à minuit le dernier jour, même après la fermeture au public (Cass. 3e civ., 10 déc. 2026, n° 24-16.096)."
+        "body": "Une entreprise chargée de terrassements découvre, à quelques mètres de profondeur, une nappe phréatique que les études de sol communiquées ne laissaient pas soupçonner : elle peut réclamer l'indemnisation des travaux supplémentaires de pompage et de confortement. À l'inverse, des intempéries hivernales ordinaires, une mauvaise estimation par l'entreprise de ses propres rendements ou un aléa expressément mentionné dans le dossier de consultation ne sont pas des sujétions imprévues, faute de caractère exceptionnel ou imprévisible."
       },
       {
         "h": "Portée",
-        "body": "Pour le créancier, la péremption est redoutable : un créancier inscrit postérieurement, ou un acquéreur de l'immeuble ayant publié son titre, lui devient préférable, et il est relégué au rang de chirographaire si une procédure collective interdit entre-temps toute nouvelle inscription. D'où la responsabilité fréquemment recherchée du notaire ou de l'avocat chargé du suivi. À l'inverse, pour le débiteur ou le tiers acquéreur, la péremption libère l'immeuble sans frais de mainlevée : elle est l'outil le plus économique de « purge » par l'écoulement du temps."
+        "body": "Contrairement à l'imprévision, l'indemnisation est en principe intégrale : elle couvre le coût réel des travaux rendus nécessaires, sans part laissée à la charge du titulaire. Le réflexe procédural est décisif : la réclamation doit être formée dans le cadre contractuel, en particulier dans le mémoire en réclamation et le décompte général prévus par le CCAG Travaux, faute de quoi le caractère définitif du décompte fait obstacle à toute demande ultérieure. Pour l'acheteur, la meilleure parade reste la qualité des études préalables remises aux candidats."
       }
     ],
-    "seeAlso": "Voir aussi — renouvellement de l'inscription (art. 2435 C. civ.) · rang hypothécaire (art. 2425) · radiation et mainlevée (art. 2440 s.) · arrêt des inscriptions (art. L. 622-30 C. com.) · effet relatif de la publicité foncière"
+    "seeAlso": "Voir aussi — imprévision (CE, 30 mars 1916, Compagnie générale d'éclairage de Bordeaux ; art. L. 6 CCP) · fait du prince · travaux supplémentaires indispensables · décompte général et définitif · marché à prix forfaitaire"
   },
-  "date": "2026-12-14",
-  "dateShort": "14 déc.",
-  "slot": "midi",
+  "date": "2026-12-15",
+  "dateShort": "15 déc.",
+  "slot": "matin",
   "astro": {
-    "n": 103,
-    "title": "Mesurer ce qu'on a manqué",
-    "subtitle": "La complétude d'un relevé, ou l'art de cacher de faux objets dans ses propres images",
+    "n": 104,
+    "title": "Quand le faux objet ne ressemble pas au vrai",
+    "subtitle": "Pourquoi la forme et la couleur des intrus comptent autant que leur éclat",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Une question sans réponse directe",
-        "body": "Hier, le biais de sélection (jour 102) imposait de corriger un décompte des objets qu'un relevé du ciel (jour 65) n'a pas vus. Encore faut-il savoir combien il en a manqué. La difficulté est évidente : par définition, un objet non détecté ne laisse aucune trace dans le catalogue. Les astronomes appellent complétude la proportion des objets réellement présents qu'un relevé parvient à détecter. Elle dépend de l'éclat de l'objet, de sa taille apparente, de l'endroit de l'image où il se trouve, et ne peut pas être devinée : il faut la mesurer."
+        "h": "Un test qui ne vaut que par ses témoins",
+        "body": "Hier, on mesurait la complétude (jour 103) d'un relevé en cachant dans ses images des objets injectés, puis en comptant ceux que le programme retrouvait. La méthode repose sur une hypothèse discrète : que le programme traite les faux objets exactement comme il traiterait les vrais. Si les intrus sont plus faciles à repérer que les objets réels, ils seront retrouvés plus souvent, et l'on conclura à tort que le relevé ne laisse presque rien échapper. L'éclat n'est qu'un des traits qui comptent ; la forme et la couleur pèsent tout autant."
       },
       {
-        "h": "Le faux objet comme témoin",
-        "body": "La méthode la plus répandue consiste à se tromper soi-même, délibérément. On fabrique par ordinateur des milliers d'objets artificiels, dont on connaît exactement l'éclat (jour 41) et la position, et on les insère dans les images réelles, avec le même flou et le même bruit de fond que les vrais. Puis on fait tourner sur ces images le programme de détection habituel, sans lui dire où sont les intrus. On compte ensuite combien ont été retrouvés. Si, à un éclat donné, neuf faux objets sur dix ressortent, la complétude à cet éclat est de neuf dixièmes. Le procédé rappelle le client mystère envoyé par un contrôleur : on teste le dispositif avec un cas dont on connaît d'avance la bonne réponse."
+        "h": "La forme : un point se voit mieux qu'une tache",
+        "body": "À éclat égal, un objet ramassé en un point se détache nettement du bruit de fond : toute sa lumière tombe sur quelques pixels. Le même éclat, étalé sur une tache diffuse, se dilue dans ce bruit et passe plus facilement inaperçu. Injecter des points alors que les vrais objets sont un peu étendus revient à surestimer la complétude. Pour les petits points rouges (jour 88), compacts mais parfois entourés d'une faible lueur, le choix de la forme donnée aux intrus modifie donc directement le décompte corrigé."
       },
       {
-        "h": "Ce que la mesure permet",
-        "body": "Une fois la complétude connue pour chaque éclat, on corrige le décompte : si l'on ne détecte qu'un objet pâle sur deux, chaque objet pâle trouvé en représente deux. La correction vaut ce que valent les faux objets : s'ils ressemblent mal aux vrais, plus étendus ou plus rouges par exemple, la complétude mesurée sera trompeuse. Pour les objets de transition (jour 99), c'est tout l'enjeu : leur proportion réelle, donc la durée du passage (jour 101), en dépend directement."
+        "h": "La couleur : être vu dans les bons filtres",
+        "body": "Un relevé observe le ciel à travers plusieurs filtres, c'est-à-dire des verres qui ne laissent passer qu'une bande de couleurs, et retient souvent un objet seulement s'il apparaît dans plusieurs d'entre eux. Un objet très rouge, comme les petits points rouges, brille dans les filtres rouges et s'efface presque dans les bleus. Des intrus de couleur moyenne, visibles partout, seraient retrouvés plus souvent que lui. D'où la règle : les objets injectés doivent reproduire la forme et la couleur des objets recherchés, sans quoi la correction du biais de sélection (jour 102) en introduit un autre."
       }
     ],
     "keyTerms": [
       {
-        "term": "Complétude",
-        "def": "Proportion des objets réellement présents qu'un relevé parvient à détecter ; elle varie avec l'éclat de l'objet et se mesure, faute de pouvoir être observée directement."
-      },
-      {
-        "term": "Objet injecté",
-        "def": "Objet artificiel, de caractéristiques connues, inséré par ordinateur dans les images réelles d'un relevé pour vérifier quelle part de ces objets le programme de détection retrouve."
+        "term": "Filtre (astronomique)",
+        "def": "Verre placé devant le détecteur d'un télescope qui ne laisse passer qu'une bande de couleurs déterminée, de sorte qu'un objet peut être brillant dans un filtre et presque invisible dans un autre."
       }
     ],
-    "recap": "Pour savoir ce qu'un relevé a manqué, on y cache de faux objets dont on connaît tout et l'on compte ceux qu'il retrouve : cette complétude permet ensuite de redresser le décompte des vrais.",
-    "next": "Demain — quand le faux objet ne ressemble pas au vrai : pourquoi la forme et la couleur des intrus comptent autant que leur éclat."
+    "recap": "Des objets injectés n'éprouvent un relevé que s'ils ressemblent aux vrais par leur éclat, mais aussi par leur forme et leur couleur : sinon, la complétude mesurée est trop optimiste.",
+    "next": "Demain — ce que tout cela change pour les petits points rouges : combien en manque-t-il vraiment, et que devient alors l'estimation de leur durée de vie ?"
   }
 }

@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-14",
-  "updatedSlot": "midi",
-  "count": 28,
+  "updated": "2026-12-15",
+  "updatedSlot": "matin",
+  "count": 27,
   "editions": [
+    {
+      "date": "2026-12-15",
+      "slot": "matin",
+      "file": "editions/2026-12-15-matin.json",
+      "essentiel": "Faute inexcusable de l'employeur : revirement de la deuxième chambre civile, c'est désormais à l'employeur de prouver les mesures prises pour préserver le salarié du danger dont il avait conscience",
+      "term": "Sujétions imprévues",
+      "rubriques": [
+        "Libération conditionnelle des condamnés pour criminalité organisée : le décret n° 2026-1159 du 11 décembre 2026, publié au Journal officiel du 12 décembre, désigne la commission pluridisciplinaire des mesures de sûreté territorialement compétente pour l'avis préalable",
+        "Assurance maritime : l'assureur qui oppose la déchéance pour déclaration de sinistre inexacte doit prouver la mauvaise foi de l'assuré (Cass. com., 9 déc. 2026, n° 25-12.920, F-B)",
+        "« Dates de l'élection présidentielle : quel contrôle du Conseil constitutionnel ? » : Romain Rambaud examine pour le Club des juristes la saisine de Bruno Retailleau contre le calendrier du 18 avril et du 2 mai 2027",
+        "15 décembre 1791 : la ratification par la Virginie fait entrer en vigueur les dix premiers amendements à la Constitution des États-Unis, le Bill of Rights",
+        "Activités sociales et culturelles du CSE : plus que deux semaines pour supprimer toute condition d'ancienneté avant la fin de la tolérance de l'Urssaf au 31 décembre 2026",
+        "Serbie : le bilan provisoire de l'explosion de l'usine d'explosifs Prva Iskra, à Barič, près de Belgrade, s'élève à 14 morts et près de 1 800 blessés"
+      ]
+    },
     {
       "date": "2026-12-14",
       "slot": "midi",
@@ -391,36 +406,6 @@
         "30 novembre 1786 : le grand-duc Pierre-Léopold promulgue en Toscane le premier code pénal moderne qui abolit la peine de mort",
         "Détention provisoire suivie d'un non-lieu, d'une relaxe ou d'un acquittement : comment obtenir la réparation intégrale du préjudice (art. 149 et s. CPP)",
         "Rugby : le XV de France renverse l'Afrique du Sud à Twickenham (40-34) et remporte le premier Championnat des nations"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "slot": "midi",
-      "file": "editions/2026-11-29-midi.json",
-      "essentiel": "Procès des 47 Français transférés de Syrie : la justice irakienne condamne sept nouveaux jihadistes à la perpétuité, dont Quentin Le Brun",
-      "term": "Pacte de quota litis",
-      "rubriques": [
-        "Renseignement sur la criminalité organisée : le décret n° 2026-1089 du 26 novembre 2026 inscrit au code de la sécurité intérieure un fichier autorisé par un décret… non publié",
-        "Avocat dessaisi avant la juridiction de renvoi : pas d'honoraire de résultat sur une décision irrévocable obtenue sans lui (Cass. 2e civ., 26 nov. 2026)",
-        "« Hébergement d'urgence : départements, métropoles et CCAS peuvent-ils se retourner contre l'État ? » : le cabinet Landot met à jour son étude au 18 novembre 2026",
-        "29 novembre 1781 : l'équipage du négrier Zong commence à jeter des captifs africains par-dessus bord, un massacre devenu affaire d'assurance",
-        "Djihadistes français condamnés en Irak : peuvent-ils être rejugés en France pour les mêmes faits, ou y purger leur peine ?",
-        "Budget européen 2028-2034 : le Conseil européen extraordinaire se sépare sans accord, rendez-vous les 17 et 18 décembre"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "slot": "matin",
-      "file": "editions/2026-11-29-matin.json",
-      "essentiel": "Empoisonnement d'Enea à Dax : Maylis Daubon condamnée en appel à trente ans de réclusion criminelle, assortis d'une période de sûreté",
-      "term": "Infraction de conséquence",
-      "rubriques": [
-        "Plafond de la sécurité sociale 2027 : l'arrêté publié au Journal officiel du 28 novembre fixe le PMSS à 4 075 € par mois",
-        "Ports de Calais et de Boulogne : la mise à disposition gratuite d'installations aux services de police de l'État est conforme à la Constitution (Cons. const., 27 nov. 2026, n° 2026-1238 QPC)",
-        "« Présidentielle 2027 : Marine Le Pen souhaiterait contraindre les journalistes à respecter le secret de l'instruction » : le Club des juristes revient sur la proposition",
-        "29 novembre 1947 : l'Assemblée générale des Nations unies adopte la résolution 181 (II) recommandant le partage de la Palestine",
-        "Facturation électronique : à six mois de l'échéance, les cabinets d'avocats doivent choisir leur plateforme agréée et sécuriser le secret professionnel",
-        "Mobilisation : environ 44 500 manifestants en France samedi contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur"
       ]
     }
   ]

@@ -1,0 +1,28 @@
+{
+  "n": 104,
+  "title": "Quand le faux objet ne ressemble pas au vrai",
+  "subtitle": "Pourquoi la forme et la couleur des intrus comptent autant que leur éclat",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Un test qui ne vaut que par ses témoins",
+      "body": "Hier, on mesurait la complétude (jour 103) d'un relevé en cachant dans ses images des objets injectés, puis en comptant ceux que le programme retrouvait. La méthode repose sur une hypothèse discrète : que le programme traite les faux objets exactement comme il traiterait les vrais. Si les intrus sont plus faciles à repérer que les objets réels, ils seront retrouvés plus souvent, et l'on conclura à tort que le relevé ne laisse presque rien échapper. L'éclat n'est qu'un des traits qui comptent ; la forme et la couleur pèsent tout autant."
+    },
+    {
+      "h": "La forme : un point se voit mieux qu'une tache",
+      "body": "À éclat égal, un objet ramassé en un point se détache nettement du bruit de fond : toute sa lumière tombe sur quelques pixels. Le même éclat, étalé sur une tache diffuse, se dilue dans ce bruit et passe plus facilement inaperçu. Injecter des points alors que les vrais objets sont un peu étendus revient à surestimer la complétude. Pour les petits points rouges (jour 88), compacts mais parfois entourés d'une faible lueur, le choix de la forme donnée aux intrus modifie donc directement le décompte corrigé."
+    },
+    {
+      "h": "La couleur : être vu dans les bons filtres",
+      "body": "Un relevé observe le ciel à travers plusieurs filtres, c'est-à-dire des verres qui ne laissent passer qu'une bande de couleurs, et retient souvent un objet seulement s'il apparaît dans plusieurs d'entre eux. Un objet très rouge, comme les petits points rouges, brille dans les filtres rouges et s'efface presque dans les bleus. Des intrus de couleur moyenne, visibles partout, seraient retrouvés plus souvent que lui. D'où la règle : les objets injectés doivent reproduire la forme et la couleur des objets recherchés, sans quoi la correction du biais de sélection (jour 102) en introduit un autre."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Filtre (astronomique)",
+      "def": "Verre placé devant le détecteur d'un télescope qui ne laisse passer qu'une bande de couleurs déterminée, de sorte qu'un objet peut être brillant dans un filtre et presque invisible dans un autre."
+    }
+  ],
+  "recap": "Des objets injectés n'éprouvent un relevé que s'ils ressemblent aux vrais par leur éclat, mais aussi par leur forme et leur couleur : sinon, la complétude mesurée est trop optimiste.",
+  "next": "Demain — ce que tout cela change pour les petits points rouges : combien en manque-t-il vraiment, et que devient alors l'estimation de leur durée de vie ?"
+}
