@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Menaces de mort contre la procureure de Nîmes après le meurtre de Valentin Rey : le parquet général dénonce les attaques et le pôle national de lutte contre la haine en ligne est saisi",
+    "dek": "Depuis plusieurs jours, la procureure de la République de Nîmes, Cécile Gensac, est la cible d'injures et de menaces de mort venues de la mouvance d'extrême droite, qui lui reprochent de ne pas avoir divulgué l'identité des deux mis en cause et d'avoir évoqué les antécédents judiciaires de la victime. Le procureur général près la cour d'appel de Nîmes, Xavier Bonhomme, condamne publiquement ces attaques ; l'identification des auteurs est confiée au pôle spécialisé du parquet de Paris, la menace contre un magistrat étant punie de trois ans d'emprisonnement et de 45 000 € d'amende par l'article 433-3 du code pénal.",
+    "source": "Europe 1 · France 3 Occitanie, 14-15 déc. 2026",
+    "url": "https://www.europe1.fr/police-justice/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes-1257950"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Cybersécurité : après l'accord trouvé en commission mixte paritaire le 10 décembre, le Sénat se prononce aujourd'hui pour l'adoption définitive du projet de loi « résilience », qui transpose les directives NIS 2 et REC",
+      "summary": "Le texte, voté par le Sénat en première lecture dès mars 2025, fera passer d'environ 500 à quelque 18 000 le nombre d'entités soumises à des obligations de sécurité dans 18 secteurs critiques, collectivités territoriales comprises, et renforce les pouvoirs de contrôle de l'ANSSI.",
+      "source": "LCP, 11 déc. 2026 · Assemblée nationale, dossier législatif",
+      "url": "https://lcp.fr/actualites/cybersecurite-vers-l-adoption-definitive-du-projet-de-loi-cyber-resilience-446624",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Frais de repas des télétravailleurs : un syndicat peut agir en justice sur le terrain de l'égalité de traitement, même s'il a signé l'accord sur le télétravail (Cass. soc., 9 déc. 2026, n° 25-15.381, publié)",
+      "summary": "La chambre sociale casse l'arrêt qui avait déclaré irrecevable l'action syndicale contestant l'absence de prise en charge des repas des salariés en télétravail au regard de l'article L. 1222-9, III du code du travail, la qualité de signataire ne privant pas le syndicat de son droit d'agir ; le fond est renvoyé à la cour d'appel de renvoi.",
+      "source": "Cass. soc., 9 déc. 2026, n° 25-15.381 · RH News, 14 déc. 2026",
+      "url": "https://rh-news.fr/2026/12/14/cour-de-cassation-expertise-cse-teletravail-et-droit-de-retrait-arrets-de-decembre-2026/",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« L'imprescriptibilité de l'action en nullité d'une société pour illicéité de son objet, entre passé et avenir » : le CREDA de la CCI Paris Île-de-France commente l'arrêt de la chambre commerciale du 25 novembre 2026 (n° 24-15.973)",
+      "summary": "L'étude montre que la solution, fondée sur la finalité d'intérêt général de l'exigence d'un objet licite, est rendue sur les textes antérieurs à l'ordonnance n° 2025-229 du 12 mars 2025 et s'interroge sur sa survie après une réforme qui a supprimé l'exception propre à l'objet illicite et réduit à deux ans le délai de l'article 1844-14 du code civil.",
+      "source": "CREDA – CCI Paris Île-de-France, déc. 2026",
+      "url": "https://www.cci-paris-idf.fr/prospective/creda/imprescriptibilite-action-nullite-pour-objet-social-illicite",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "15 décembre 1799 (24 frimaire an VIII) : les consuls présentent aux Français la Constitution de l'an VIII, « la Révolution est fixée aux principes qui l'ont commencée : elle est finie »",
+      "summary": "Rédigé à partir des projets de Sieyès et de Daunou mais taillé pour le Premier consul, le texte ne comporte aucune déclaration des droits, éclate le pouvoir législatif entre Conseil d'État, Tribunat, Corps législatif et Sénat conservateur, et sera soumis à un plébiscite dont les résultats seront largement gonflés.",
+      "source": "Fondation Napoléon · Correspondance de Napoléon Ier, n° 4422",
+      "url": "https://www.napoleon.org/enseignants/documents/avec-le-coup-detat-du-18-brumaire-la-revolution-est-elle-terminee-le-travail-de-lhistorien-lecture-dun-document",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Rupture conventionnelle négociée en décembre : avec le plafonnement à un PASS de l'exonération fiscale prévu par le budget 2027, le calendrier de signature et d'homologation devient un enjeu de négociation",
+      "summary": "Tant que la loi de finances n'est pas définitivement adoptée, le critère retenu pour l'impôt (date de la convention ou date de versement) reste incertain, tandis que, pour les cotisations, c'est la date d'effet de la rupture qui compte : une convention signée mi-décembre, compte tenu du délai de rétractation de quinze jours et de l'instruction de quinze jours ouvrables, prend en pratique effet en 2027.",
+      "source": "Journal du Net, déc. 2026 · art. L. 1237-13 et L. 1237-14 C. trav.",
+      "url": "https://www.journaldunet.com/management/emploi-cadres/1558825-indemnites-de-depart-pourquoi-signer-votre-rupture-conventionnelle-en-decembre-pourrait-deja-etre-trop-tard/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Nouveaux billets en euros : la BCE retient le thème « Fleuves et oiseaux », avec des oiseaux et des cours d'eau au recto et des institutions européennes au verso, pour une mise en circulation au début des années 2030",
+      "summary": "Choisi parmi dix projets présélectionnés en juillet et soumis à une consultation du public, le graphisme retenu sera désormais affiné avec de nouveaux signes de sécurité, les billets des séries actuelles restant valables après l'arrivée des nouvelles coupures.",
+      "source": "Ouest-France · BCE, communiqué du 14 déc. 2026",
+      "url": "https://www.ouest-france.fr/economie/banques-finance/nouveaux-billets-en-euros-la-banque-centrale-europeenne-devoile-le-graphisme-qui-remplacera-les-coupures-actuelles-ab33edd6-f7c1-11f1-b219-3f5f3696a494",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Perpétuité de l'exception de nullité",
+    "subtitle": "Droit civil · Contrats · Article 1185 du code civil",
+    "defShort": "Règle selon laquelle la partie à qui l'on réclame l'exécution d'un contrat peut, en défense, en invoquer la nullité sans qu'on puisse lui opposer la prescription de l'action — à la condition que l'acte n'ait reçu aucun commencement d'exécution.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "L'adage « quae temporalia sunt ad agendum, perpetua sunt ad excipiendum » exprime l'idée : ce qui est temporaire pour agir est perpétuel pour se défendre. Celui qui a laissé passer le délai pour demander l'annulation d'un contrat ne peut plus attaquer, mais il conserve le droit de refuser d'exécuter un acte nul lorsque son cocontractant, ayant attendu l'expiration de la prescription, vient en réclamer l'exécution. La règle neutralise ainsi une stratégie d'attente qui ferait de la prescription un instrument de validation des actes irréguliers."
+      },
+      {
+        "h": "Fondement",
+        "body": "D'origine prétorienne, la règle est consacrée par l'article 1185 du code civil issu de l'ordonnance du 10 février 2016 : « L'exception de nullité ne se prescrit pas si elle se rapporte à un contrat qui n'a reçu aucune exécution. » Le texte reprend la limite posée par la jurisprudence de la première chambre civile depuis la fin des années 1990 : l'exception ne peut prospérer que pour faire échec à la demande d'exécution d'un acte qui n'a pas encore été exécuté. Elle joue pour la nullité relative comme pour la nullité absolue."
+      },
+      {
+        "h": "Cas visés",
+        "body": "Un acquéreur a signé une reconnaissance de dette affectée d'un vice du consentement, sans jamais rien payer ; dix ans plus tard, le créancier l'assigne en paiement : bien que son action en nullité soit prescrite, il peut opposer la nullité en défense. À l'inverse, si le débiteur a versé ne serait-ce que quelques échéances, l'exception se prescrit comme l'action : le commencement d'exécution, même partiel, fait perdre le bénéfice de la perpétuité. La jurisprudence apprécie l'exécution au regard de l'acte lui-même, non de ses accessoires."
+      },
+      {
+        "h": "Portée",
+        "body": "La règle ne vaut qu'en défense : elle ne permet ni d'obtenir des restitutions ni de faire anéantir un acte déjà exécuté, et le moyen doit répondre à une demande d'exécution, non à une autre prétention. Pour le plaideur, le réflexe est double : en demande, vérifier si l'acte a reçu un commencement d'exécution pour neutraliser l'exception ; en défense, se garder de tout paiement ou acte d'exécution qui ferait perdre le moyen. Le mécanisme est à distinguer de la confirmation (art. 1182), qui suppose une volonté non équivoque de renoncer à la nullité."
+      }
+    ],
+    "seeAlso": "Voir aussi — prescription de l'action en nullité (art. 2224 C. civ.) · confirmation de l'acte nul (art. 1182) · action interrogatoire (art. 1183) · nullité relative et nullité absolue (art. 1179 s.) · exception d'inexécution (art. 1219)"
+  },
+  "date": "2026-12-15",
+  "dateShort": "15 déc.",
+  "slot": "midi"
+}

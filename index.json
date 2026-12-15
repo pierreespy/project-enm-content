@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-15",
-  "updatedSlot": "matin",
-  "count": 27,
+  "updatedSlot": "midi",
+  "count": 28,
   "editions": [
+    {
+      "date": "2026-12-15",
+      "slot": "midi",
+      "file": "editions/2026-12-15-midi.json",
+      "essentiel": "Menaces de mort contre la procureure de Nîmes après le meurtre de Valentin Rey : le parquet général dénonce les attaques et le pôle national de lutte contre la haine en ligne est saisi",
+      "term": "Perpétuité de l'exception de nullité",
+      "rubriques": [
+        "Cybersécurité : après l'accord trouvé en commission mixte paritaire le 10 décembre, le Sénat se prononce aujourd'hui pour l'adoption définitive du projet de loi « résilience », qui transpose les directives NIS 2 et REC",
+        "Frais de repas des télétravailleurs : un syndicat peut agir en justice sur le terrain de l'égalité de traitement, même s'il a signé l'accord sur le télétravail (Cass. soc., 9 déc. 2026, n° 25-15.381, publié)",
+        "« L'imprescriptibilité de l'action en nullité d'une société pour illicéité de son objet, entre passé et avenir » : le CREDA de la CCI Paris Île-de-France commente l'arrêt de la chambre commerciale du 25 novembre 2026 (n° 24-15.973)",
+        "15 décembre 1799 (24 frimaire an VIII) : les consuls présentent aux Français la Constitution de l'an VIII, « la Révolution est fixée aux principes qui l'ont commencée : elle est finie »",
+        "Rupture conventionnelle négociée en décembre : avec le plafonnement à un PASS de l'exonération fiscale prévu par le budget 2027, le calendrier de signature et d'homologation devient un enjeu de négociation",
+        "Nouveaux billets en euros : la BCE retient le thème « Fleuves et oiseaux », avec des oiseaux et des cours d'eau au recto et des institutions européennes au verso, pour une mise en circulation au début des années 2030"
+      ]
+    },
     {
       "date": "2026-12-15",
       "slot": "matin",
