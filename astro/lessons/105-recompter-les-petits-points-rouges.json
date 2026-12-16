@@ -1,0 +1,28 @@
+{
+  "n": 105,
+  "title": "Recompter les petits points rouges",
+  "subtitle": "Corriger un décompte, c'est corriger les deux termes d'une proportion",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Deux décomptes, deux corrections",
+      "body": "Le cycle de service (jour 101) se déduit d'une proportion : le nombre d'objets de transition (jour 99) rapporté au nombre de petits points rouges (jour 88). Or chacun de ces deux nombres sort d'un relevé du ciel (jour 65) qui laisse échapper une partie des objets. Il faut donc corriger séparément le haut et le bas de la fraction, chacun avec sa propre complétude (jour 103), mesurée à l'aide d'objets injectés qui ressemblent aux vrais (jour 104). Corriger un seul des deux termes reviendrait à comparer un chiffre brut à un chiffre redressé."
+    },
+    {
+      "h": "Quand les deux corrections ne se valent pas",
+      "body": "Si les deux populations étaient manquées dans la même mesure, les corrections s'annuleraient et la proportion brute serait juste. Ce n'est pas le cas. Un petit point rouge est compact et très rouge : il se repère assez bien dans les filtres (jour 104) qui lui conviennent. Un objet de transition, dont l'enveloppe se dissipe, est en général plus pâle et plus étalé : il est manqué plus souvent. Supposons, pour fixer les idées, qu'un relevé retrouve neuf petits points rouges sur dix, mais seulement un objet de transition sur trois. Chaque objet de transition trouvé en représente alors trois, et la proportion corrigée est près de trois fois plus forte que la proportion brute."
+    },
+    {
+      "h": "Ce que devient la durée",
+      "body": "La règle de proportion s'applique ensuite telle quelle : une proportion trois fois plus forte signifie une transition trois fois plus longue. Le décompte corrigé ne change donc pas seulement un chiffre, il change le récit : une sortie d'enveloppe qu'on croyait brève pourrait être un passage durable de la vie d'une étoile-trou noir (jour 97). Ce résultat reste aussi fragile que ses ingrédients. Il suppose que la complétude des objets de transition a été mesurée avec des intrus fidèles, alors même qu'on connaît encore mal leur aspect, faute d'en avoir observé beaucoup (jour 100)."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Décompte corrigé",
+      "def": "Nombre d'objets d'une population obtenu en divisant le nombre d'objets détectés par la complétude du relevé, de manière à tenir compte de ceux qu'il n'a pas vus."
+    }
+  ],
+  "recap": "Une proportion entre deux populations ne se corrige qu'en redressant chacun de ses termes avec sa propre complétude ; si l'une est plus souvent manquée, la durée qu'on en déduit change du tout au tout.",
+  "next": "Demain — l'incertitude : pourquoi un résultat astronomique ne vaut rien sans la fourchette qui l'accompagne."
+}

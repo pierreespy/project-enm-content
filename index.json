@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-15",
-  "updatedSlot": "midi",
-  "count": 28,
+  "updated": "2026-12-16",
+  "updatedSlot": "matin",
+  "count": 27,
   "editions": [
+    {
+      "date": "2026-12-16",
+      "slot": "matin",
+      "file": "editions/2026-12-16-matin.json",
+      "essentiel": "Racisme et antisémitisme : le Sénat adopte à l'unanimité le projet de loi « cohésion républicaine », non sans avoir écarté deux de ses mesures phares",
+      "term": "Sursis d'imposition",
+      "rubriques": [
+        "Cold cases : le décret n° 2026-1172 du 14 décembre 2026, publié au Journal officiel du 15 décembre, permet d'enregistrer au FNAEG les traces d'une victime de crimes sériels ou non élucidés et, avec leur accord, les échantillons de ses ascendants et descendants",
+        "Réserves non levées à la réception : l'action du maître de l'ouvrage contre les constructeurs reste ouverte dix ans, même après l'expiration de la garantie de parfait achèvement (Cass. 3e civ., 10 déc. 2026, n° 22-21.058, FS-B)",
+        "« Situation judiciaire de Marine Le Pen : le salut par le désistement ? » : Valérie-Odile Dervieux examine pour Actu-Juridique les scénarios procéduraux ouverts devant la chambre criminelle",
+        "16 décembre 1966 : l'Assemblée générale des Nations unies adopte les deux Pactes internationaux, relatifs aux droits civils et politiques et aux droits économiques, sociaux et culturels",
+        "Arbitrage interne : à partir du 1er janvier 2027, l'appel et le recours en annulation ne suspendront plus l'exécution de la sentence — deux semaines pour revoir les clauses compromissoires",
+        "G20 de Miami : le sommet s'achève sur une « déclaration de Doral » centrée sur la dette, la liberté de navigation et l'intelligence artificielle, sans un mot sur la guerre en Ukraine ni sur le climat"
+      ]
+    },
     {
       "date": "2026-12-15",
       "slot": "midi",
@@ -391,36 +406,6 @@
         "1er décembre 1955 : à Montgomery, Rosa Parks refuse de céder sa place à un passager blanc et est arrêtée pour violation de l'ordonnance municipale de ségrégation",
         "Partage judiciaire : à un mois de l'entrée en vigueur du décret n° 2026-964 du 18 octobre 2026, ce qui change pour les dossiers en cours au 1er janvier 2027",
         "Gaz : le prix repère de la CRE augmente de 5,8 % ce 1er décembre et atteint 206,26 € TTC le MWh, quatrième hausse consécutive"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "slot": "midi",
-      "file": "editions/2026-11-30-midi.json",
-      "essentiel": "Apologie du terrorisme : l'eurodéputée LFI Rima Hassan condamnée à six mois d'emprisonnement avec sursis, le tribunal écartant la peine d'inéligibilité",
-      "term": "Coaction indirecte",
-      "rubriques": [
-        "Épargne réglementée : un arrêté du 13 novembre 2026, publié au Journal officiel du 29 novembre, retouche le dispositif de contrôle de la multi-détention à compter du 1er décembre",
-        "Gérant de SARL et contrefaçon de marque : le délit intentionnel de contrefaçon constitue nécessairement une faute séparable des fonctions engageant sa responsabilité personnelle (Cass. com., 7 oct. 2026)",
-        "« Affaire Rouillan : large définition de l'apologie du terrorisme et proportionnalité de la sanction » : le blog Landot revient sur le dialogue entre la CEDH et la chambre criminelle",
-        "30 novembre 1900 : Oscar Wilde meurt à Paris, cinq ans après sa condamnation à deux ans de travaux forcés pour « grave indécence »",
-        "Financement libyen : si la cour d'appel condamne Nicolas Sarkozy cet après-midi, un pourvoi en cassation suspendra-t-il la peine ?",
-        "Espagne : le Parti populaire d'Alberto Núñez Feijóo remporte les législatives anticipées et atteint la majorité absolue avec Vox"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "slot": "matin",
-      "file": "editions/2026-11-30-matin.json",
-      "essentiel": "Plus de 700 armes et 168 kg de munitions et d'explosifs chez un particulier de l'Oise : le « collectionneur » mis en examen et placé en détention provisoire",
-      "term": "Saisine in rem",
-      "rubriques": [
-        "Micro-crèches : le décret n° 2026-1101 du 25 novembre 2026 prolonge la dérogation de qualification des personnels, mais la subordonne à l'engagement d'une VAE",
-        "Licenciement sans cause réelle et sérieuse : le salarié contraint de céder ses parts de FCPE peut être indemnisé de la perte de chance de percevoir des dividendes (Cass. soc., 14 oct. 2026, n° 25-17.262)",
-        "« L'affaire Temu : le contrôle des obligations d'évaluation et d'atténuation des risques systémiques » : le Club des juristes décrypte la nouvelle offensive de la Commission",
-        "30 novembre 1786 : le grand-duc Pierre-Léopold promulgue en Toscane le premier code pénal moderne qui abolit la peine de mort",
-        "Détention provisoire suivie d'un non-lieu, d'une relaxe ou d'un acquittement : comment obtenir la réparation intégrale du préjudice (art. 149 et s. CPP)",
-        "Rugby : le XV de France renverse l'Afrique du Sud à Twickenham (40-34) et remporte le premier Championnat des nations"
       ]
     }
   ]

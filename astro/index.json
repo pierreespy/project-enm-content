@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "count": 104,
+  "updated": "2026-12-16",
+  "count": 105,
   "lessons": [
     {
       "n": 1,
@@ -894,6 +894,14 @@
       "title": "Quand le faux objet ne ressemble pas au vrai",
       "terms": [
         "Filtre (astronomique)"
+      ]
+    },
+    {
+      "n": 105,
+      "file": "astro/lessons/105-recompter-les-petits-points-rouges.json",
+      "title": "Recompter les petits points rouges",
+      "terms": [
+        "Décompte corrigé"
       ]
     }
   ]
