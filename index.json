@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-16",
-  "updatedSlot": "matin",
-  "count": 27,
+  "updatedSlot": "midi",
+  "count": 28,
   "editions": [
+    {
+      "date": "2026-12-16",
+      "slot": "midi",
+      "file": "editions/2026-12-16-midi.json",
+      "essentiel": "Assistants parlementaires du FN : la chambre criminelle examine depuis ce matin les questions prioritaires de constitutionnalité de Marine Le Pen, décision attendue en fin d'après-midi",
+      "term": "Changement des circonstances",
+      "rubriques": [
+        "Transfèrements et extractions de détenus : le décret n° 2026-1165 du 11 décembre 2026 autorise les surveillants pénitentiaires à filmer leurs interventions au moyen de caméras embarquées dans les véhicules",
+        "Bail commercial conclu sans DPE, inventaire des charges ni état prévisionnel des travaux : l'absence des annexes légales n'est pas, en soi, une cause de nullité (Cass. 3e civ., 19 nov. 2026, n° 25-17.523, FS-B)",
+        "« L'article 145 du code de procédure civile : bilan, actualités et perspectives du “colosse de la procédure” » : la Gazette du Palais publie les actes de la conférence de l'association Droit & Procédure",
+        "16 décembre 1653 : Oliver Cromwell est installé Lord Protecteur en vertu de l'Instrument of Government, première constitution écrite de l'Angleterre",
+        "Garantie décennale : l'assignation en référé-expertise fait courir un nouveau délai de dix ans à compter de l'ordonnance qui ordonne la mesure — à condition de viser chaque désordre (Cass. 3e civ., 22 oct. 2026, n° 24-22.203)",
+        "Brésil : cérémonie officielle et inhumation ce mercredi pour le chef kayapo Raoni Metuktire, mort lundi à 94 ans, pendant le deuil national de trois jours décrété par Lula"
+      ]
+    },
     {
       "date": "2026-12-16",
       "slot": "matin",
