@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-17",
-  "updatedSlot": "matin",
-  "count": 27,
+  "updatedSlot": "midi",
+  "count": 28,
   "editions": [
+    {
+      "date": "2026-12-17",
+      "slot": "midi",
+      "file": "editions/2026-12-17-midi.json",
+      "essentiel": "Affaire Patrick Bruel : la cour d'appel de Versailles juge « prématuré » l'abandon pour prescription d'une plainte pour un viol qui aurait été commis en 2000, et renvoie le dossier aux juges d'instruction",
+      "term": "Prescription glissante",
+      "rubriques": [
+        "Protection des enfants : le Sénat se prononce cet après-midi en lecture définitive sur le texte de la CMP, qui rend imprescriptibles les crimes sexuels commis sur des mineurs",
+        "Taxe de séjour forfaitaire : le juge judiciaire est compétent, et l'exploitant qui n'a pas saisi le juge administratif contre l'avis de taxation d'office conserve son recours (Cass. com., 16 déc. 2026, n° 25-18.662, publié au Bulletin)",
+        "« Clap de fin pour la situation en Afghanistan I devant la CPI » : Marie Nicolas-Gréciano analyse pour Dalloz actualité la clôture du dossier par les juges de La Haye",
+        "17 décembre 1997 : à Paris, vingt-neuf États membres de l'OCDE et cinq États tiers signent la convention sur la lutte contre la corruption d'agents publics étrangers dans les transactions commerciales internationales",
+        "Nomenclature NAF 2025 : au 1er janvier 2027, toutes les entreprises inscrites au répertoire Sirene reçoivent un nouveau code APE, même sans changement d'activité — deux semaines pour le vérifier",
+        "Aéroports de Paris : la grève prévue du 17 au 20 décembre à Roissy et à Orly est évitée, la direction du groupe ADP et les syndicats ayant signé un accord à la veille des vacances de Noël"
+      ]
+    },
     {
       "date": "2026-12-17",
       "slot": "matin",

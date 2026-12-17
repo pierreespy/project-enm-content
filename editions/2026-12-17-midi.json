@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Affaire Patrick Bruel : la cour d'appel de Versailles juge « prématuré » l'abandon pour prescription d'une plainte pour un viol qui aurait été commis en 2000, et renvoie le dossier aux juges d'instruction",
+    "dek": "Les magistrats instructeurs avaient écarté d'office, comme prescrits, les faits dénoncés en 2019 par une femme qui accuse le chanteur de l'avoir violée à Grenoble en 2000. La chambre de l'instruction ne dit pas que les faits ne sont pas prescrits : elle estime que toutes les vérifications n'ont pas été menées, alors qu'elles pourraient faire apparaître des actes interruptifs de prescription. La défense se dit sereine ; Patrick Bruel est par ailleurs mis en examen dans quatre affaires et témoin assisté dans quatre autres.",
+    "source": "CA Versailles, ch. instr., 16 déc. 2026 · franceinfo, 17 déc. 2026",
+    "url": "https://www.franceinfo.fr/culture/musique/patrick-bruel/la-cour-d-appel-de-versailles-juge-premature-le-classement-sans-suite-d-une-plainte-pour-viols-dans-l-affaire-patrick-bruel_8331531.html"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Protection des enfants : le Sénat se prononce cet après-midi en lecture définitive sur le texte de la CMP, qui rend imprescriptibles les crimes sexuels commis sur des mineurs",
+      "summary": "Adopté par les députés le 9 décembre par 321 voix contre 5, le compromis trouvé le 3 décembre généralise aussi le contrôle d'honorabilité à tous les professionnels au contact d'enfants et crée une ordonnance de sûreté de l'enfant en cas de suspicion d'inceste ; le vote conforme des sénateurs vaudrait adoption définitive, une saisine du Conseil constitutionnel restant possible sur l'imprescriptibilité.",
+      "source": "Sénat, séance du 17 déc. 2026 · Prodpress",
+      "url": "https://www.prodpress.eu/crimes-sexuels-mineurs-senat-imprescriptibilite-vote-2026/",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Taxe de séjour forfaitaire : le juge judiciaire est compétent, et l'exploitant qui n'a pas saisi le juge administratif contre l'avis de taxation d'office conserve son recours (Cass. com., 16 déc. 2026, n° 25-18.662, publié au Bulletin)",
+      "summary": "Au visa des articles L. 2333-41 et L. 2333-47 du code général des collectivités territoriales et L. 199 du livre des procédures fiscales, la chambre commerciale casse partiellement l'arrêt de la cour d'appel de Pau qui avait rejeté la contestation d'un exploitant de camping au seul motif qu'il n'avait pas porté le litige devant la juridiction administrative.",
+      "source": "Cass. com., 16 déc. 2026, n° 25-18.662 · Kohen Avocats",
+      "url": "https://kohenavocats.com/jurisprudence/cour-de-cassation/2026-12-16-25-18-662/",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« Clap de fin pour la situation en Afghanistan I devant la CPI » : Marie Nicolas-Gréciano analyse pour Dalloz actualité la clôture du dossier par les juges de La Haye",
+      "summary": "Après avoir scindé d'office, en juillet 2026, la situation afghane en deux — les exactions des talibans depuis août 2021 d'un côté, le reste de l'enquête de l'autre —, la chambre préliminaire a clos le dossier « Afghanistan I » le 12 novembre ; l'enquête « Afghanistan II » se poursuit, mais Human Rights Watch y voit un risque de restriction de l'accès des victimes à la justice, et la question est pendante en appel.",
+      "source": "Dalloz actualité, 17 déc. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/clap-de-fin-pour-situation-en-afghanistan-i-devant-cpi",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "17 décembre 1997 : à Paris, vingt-neuf États membres de l'OCDE et cinq États tiers signent la convention sur la lutte contre la corruption d'agents publics étrangers dans les transactions commerciales internationales",
+      "summary": "Premier traité contraignant à viser l'« offre » de pots-de-vin plutôt que leur réception, il oblige les États parties à incriminer la corruption active d'agents publics étrangers et à sanctionner les personnes morales ; la France en a autorisé la ratification par la loi du 27 mai 1999, puis l'a transposée dans le code pénal (art. 435-3 et s.) par la loi du 30 juin 2000.",
+      "source": "Sénat, projet de loi n° 172 (1998-1999)",
+      "url": "https://www.senat.fr/leg/pjl98-172.html",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Nomenclature NAF 2025 : au 1er janvier 2027, toutes les entreprises inscrites au répertoire Sirene reçoivent un nouveau code APE, même sans changement d'activité — deux semaines pour le vérifier",
+      "summary": "Le code actuel reste valable jusqu'au 31 décembre ; le futur code se consulte dès maintenant sur sirene.gouv.fr avec le numéro SIREN, et sa rectification auprès de l'Insee est gratuite et sans formalité — mieux vaut la demander avant la bascule que justifier ensuite l'erreur auprès de chaque interlocuteur (convention collective, assureurs, organismes sociaux, marchés publics).",
+      "source": "economie.gouv.fr, déc. 2026",
+      "url": "https://www.economie.gouv.fr/actualites/nouveau-code-ape-entreprises-verifiez-le-avant-le-1er-janvier",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Aéroports de Paris : la grève prévue du 17 au 20 décembre à Roissy et à Orly est évitée, la direction du groupe ADP et les syndicats ayant signé un accord à la veille des vacances de Noël",
+      "summary": "Conclu mercredi, l'accord prévoit notamment une prime de transport versée en janvier, en échange de quoi la CGT et FO ont levé leur préavis ; le mouvement envisagé chez Air France et Transavia du 17 au 26 décembre avait déjà été abandonné le 12 décembre.",
+      "source": "Air Journal, 17 déc. 2026",
+      "url": "https://www.air-journal.fr/2026-12-17-greve-evitee-a-roissy-et-orly-adp-et-les-syndicats-signent-un-accord-a-la-veille-des-vacances-de-noel-5282027.html",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Prescription glissante",
+    "subtitle": "Procédure pénale · Article 7, alinéa 3, et article 9-2, dernier alinéa, du code de procédure pénale",
+    "defShort": "Mécanisme par lequel la prescription d'un viol commis sur un mineur est prolongée lorsque son auteur commet, avant qu'elle soit acquise, une nouvelle infraction sexuelle sur un autre mineur : le délai du premier crime « glisse » jusqu'à l'expiration de celui de l'infraction suivante.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "Le viol d'un mineur se prescrit par trente ans à compter de sa majorité. Mais si, avant l'expiration de ce délai, la même personne commet sur un autre mineur un nouveau viol, une agression sexuelle ou une atteinte sexuelle, la prescription du premier viol est prolongée, le cas échéant, jusqu'à la date de prescription de la nouvelle infraction. La victime la plus ancienne bénéficie ainsi du délai ouvert par la plus récente, et l'auteur sériel ne peut plus compter sur l'écoulement du temps pour les faits les plus anciens."
+      },
+      {
+        "h": "Fondement",
+        "body": "Le mécanisme est issu de la loi n° 2021-478 du 21 avril 2021 visant à protéger les mineurs des crimes et délits sexuels et de l'inceste, qui l'a inscrit à l'article 7, alinéa 3, du code de procédure pénale pour les crimes et à l'article 8 pour certains délits sexuels sur mineurs. Il s'accompagne d'une règle d'interruption étendue (art. 9-2, dernier alinéa) : un acte d'enquête ou de poursuite accompli dans une procédure visant la même personne pour une infraction de même nature commise sur un autre mineur interrompt aussi la prescription des faits commis sur les autres victimes."
+      },
+      {
+        "h": "Cas visés",
+        "body": "Seuls sont concernés les infractions sexuelles commises sur des mineurs et un même auteur : le glissement suppose que la nouvelle infraction soit commise avant que la prescription de la première ne soit acquise. Comme toute loi de prescription, la réforme s'applique immédiatement aux faits non encore prescrits à son entrée en vigueur (art. 112-2, 4°, du code pénal), mais elle ne peut faire revivre une action publique déjà éteinte : pour des faits anciens, tout dépend donc de la reconstitution exacte du calendrier des délais et des actes interruptifs successifs."
+      },
+      {
+        "h": "Portée",
+        "body": "Le mécanisme se distingue de la connexité interruptive de droit commun, que la jurisprudence admettait déjà pour les infractions liées par une unité de dessein, car il ne suppose aucun lien entre les faits : la seule identité d'auteur suffit. Il obéit à une logique de compromis — prolonger sans rendre imprescriptible — que le Parlement s'apprête à dépasser : l'imprescriptibilité des crimes sexuels sur mineurs, si elle est définitivement votée et validée par le Conseil constitutionnel, en réduira le champ aux faits antérieurs non encore prescrits et aux délits."
+      }
+    ],
+    "seeAlso": "Voir aussi — acte interruptif de prescription (art. 9-2 CPP) · obstacle insurmontable (art. 9-3 CPP) · connexité · report du point de départ (infractions occultes ou dissimulées, art. 9-1) · application dans le temps des lois de prescription (art. 112-2, 4° C. pén.)"
+  },
+  "date": "2026-12-17",
+  "dateShort": "17 déc.",
+  "slot": "midi"
+}
