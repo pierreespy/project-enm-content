@@ -1,0 +1,32 @@
+{
+  "n": 106,
+  "title": "Une mesure sans fourchette ne vaut rien",
+  "subtitle": "Ce que dit vraiment une barre d'erreur, et comment comparer deux résultats",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Un chiffre et son intervalle",
+      "body": "Un résultat astronomique s'annonce toujours avec sa marge d'incertitude (jour 63) : une durée de transition « de dix mille ans, plus ou moins quatre mille », par exemple. Sur un graphique, cette marge prend la forme d'une barre d'erreur, un trait vertical qui part du point mesuré et s'étend de part et d'autre jusqu'aux bornes de la fourchette. Le chiffre central seul ne dit presque rien : « dix mille ans, à mille ans près » et « dix mille ans, à neuf mille ans près » sont deux constats très différents, le premier établi, le second à peine esquissé."
+    },
+    {
+      "h": "Une fourchette est un pari, pas une garantie",
+      "body": "La barre d'erreur usuelle ne promet pas que la vraie valeur s'y trouve. Elle correspond à un niveau de confiance, c'est-à-dire la probabilité que l'intervalle contienne la vraie valeur. Pour la barre la plus courante, cette probabilité est d'environ deux chances sur trois : une fois sur trois, la vraie valeur tombe en dehors, sans que personne ait commis de faute. Doubler la largeur de la barre porte la confiance à environ quatre-vingt-quinze pour cent ; la tripler, à presque la certitude. Une fourchette se lit donc toujours avec la confiance qu'on lui attache."
+    },
+    {
+      "h": "Comparer deux résultats",
+      "body": "Ces barres servent surtout à confronter des mesures. Si deux fourchettes se chevauchent largement, les résultats sont dits compatibles : rien n'oblige à croire qu'ils se contredisent. Si elles sont séparées par un écart de plusieurs fois leur largeur, le hasard ne suffit plus à l'expliquer, et il faut soupçonner une erreur systématique (jour 64) ou un phénomène mal compris. C'est ainsi que la tension de Hubble (jour 47) est née : non d'un écart entre deux chiffres, mais d'un écart que leurs barres d'erreur ne pouvaient plus absorber."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Barre d'erreur",
+      "def": "Représentation graphique de la marge d'incertitude d'une mesure, sous la forme d'un trait qui s'étend de part et d'autre de la valeur mesurée."
+    },
+    {
+      "term": "Niveau de confiance",
+      "def": "Probabilité qu'une fourchette contienne la vraie valeur de la grandeur mesurée ; environ deux chances sur trois pour la barre d'erreur la plus courante."
+    }
+  ],
+  "recap": "Un résultat ne vaut que par sa fourchette et la confiance qu'on lui attache ; deux mesures ne se contredisent que si leurs fourchettes restent nettement séparées.",
+  "next": "Demain — la durée de transition des petits points rouges, relue avec sa barre d'erreur : ce qu'on peut affirmer, et ce qu'on ne peut pas encore."
+}

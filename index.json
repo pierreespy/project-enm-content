@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-16",
-  "updatedSlot": "midi",
-  "count": 28,
+  "updated": "2026-12-17",
+  "updatedSlot": "matin",
+  "count": 27,
   "editions": [
+    {
+      "date": "2026-12-17",
+      "slot": "matin",
+      "file": "editions/2026-12-17-matin.json",
+      "essentiel": "Assistants parlementaires du FN : la Cour de cassation refuse de transmettre au Conseil constitutionnel les questions prioritaires de Marine Le Pen, son pourvoi sera examiné le 4 mars 2027",
+      "term": "Délégation imparfaite",
+      "rubriques": [
+        "Catastrophes naturelles : la loi « Barusseau » n° 2026-1158 du 11 décembre 2026, publiée au Journal officiel du 12 décembre, réforme le régime Cat-Nat et met fin à la reconstruction à l'identique",
+        "Licenciement sans lettre : la remise des documents de fin de contrat peut faire courir le délai de douze mois pour contester la rupture (Cass. soc., 16 déc. 2026, n° 25-16.203, publié au Bulletin)",
+        "La Semaine juridique (édition générale) consacre son numéro 50 à une chronique de droit de l'intelligence artificielle couvrant juin à décembre 2026, et sa « semaine du droit » à l'incarcération provisoire",
+        "17 décembre 2010 : à Sidi Bouzid, le marchand ambulant Mohamed Bouazizi s'immole par le feu devant le gouvernorat après la saisie de sa marchandise",
+        "Partage judiciaire : le décret n° 2026-964 du 18 octobre 2026 s'applique aux instances introduites à compter du 1er janvier 2027 — le notaire commis disposera de dix-huit mois au lieu de douze",
+        "Voitures neuves : le Parlement européen ramène de 100 % à 95 % l'objectif de réduction des émissions de CO₂ en 2035, ouvrant la porte au maintien de moteurs thermiques"
+      ]
+    },
     {
       "date": "2026-12-16",
       "slot": "midi",
@@ -391,36 +406,6 @@
         "2 décembre 1851 : Louis-Napoléon Bonaparte dissout l'Assemblée nationale et rétablit le suffrage universel, au mépris de la Constitution de 1848",
         "Conclusions d'appel : une demande de nullité absente du dispositif n'est pas dans le débat, quelle que soit la place qu'elle occupe dans la discussion (Cass. 2e civ., 12 nov. 2026, n° 24-15.366)",
         "Estonie : après une tentative de sabotage imputée à Moscou, les cinq points de passage avec la Russie sont fermés pour au moins six mois"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "slot": "midi",
-      "file": "editions/2026-12-01-midi.json",
-      "essentiel": "Influenceur masculiniste « Paffman » : le tribunal correctionnel de Lille juge ce mardi l'auteur d'un live TikTok évoquant une tuerie de masse, poursuivi pour apologie de viol et d'assassinat",
-      "term": "Exception de recours parallèle",
-      "rubriques": [
-        "« Territoires zéro chômeur de longue durée » : la loi n° 2026-1104 du 30 novembre 2026 met fin à l'expérimentation et inscrit le dispositif dans le code du travail",
-        "Preuve d'une discrimination syndicale : le juge qui ordonne la communication des données des salariés de comparaison doit justifier, donnée par donnée, leur caractère indispensable (Cass. soc., 10 nov. 2026, n° 25-14.493, B)",
-        "« Droit public et arbitrage : le droit est enfin (presque entièrement) clair » : le cabinet Landot fait le point sur le recours à l'arbitrage par les personnes publiques",
-        "1er décembre 1959 : à Washington, douze États signent le traité sur l'Antarctique, qui gèle les revendications territoriales et réserve le continent à des fins pacifiques",
-        "Jugement ou ordonnance peu clair : saisir le juge d'une demande en interprétation plutôt que d'exécuter à l'aveugle, même au risque d'être éconduit",
-        "Salaires : grève et manifestations dans plus de 150 villes ce mardi à l'appel notamment de la CGT et de la CFDT, lycéens et étudiants invités à défiler"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "slot": "matin",
-      "file": "editions/2026-12-01-matin.json",
-      "essentiel": "Financement libyen : la cour d'appel de Paris condamne Nicolas Sarkozy à cinq ans d'emprisonnement pour association de malfaiteurs, mais sans mandat de dépôt",
-      "term": "Rapport en moins prenant",
-      "rubriques": [
-        "Heures creuses : la seconde phase de la réforme issue du TURPE 7 démarre ce 1er décembre et concerne 9,3 millions de foyers jusqu'à fin octobre 2027",
-        "Retenue sur salaire plus lourde pour une gréviste que pour une salariée malade : le syndicat peut demander réparation de l'atteinte à l'intérêt collectif devant le conseil de prud'hommes (Cass. soc., 25 nov. 2026, n° 24-20.975, publié)",
-        "« La “règle d'or” ou l'art du recyclage normatif » : l'édito de Dalloz actualité sur le projet de Congrès à Versailles",
-        "1er décembre 1955 : à Montgomery, Rosa Parks refuse de céder sa place à un passager blanc et est arrêtée pour violation de l'ordonnance municipale de ségrégation",
-        "Partage judiciaire : à un mois de l'entrée en vigueur du décret n° 2026-964 du 18 octobre 2026, ce qui change pour les dossiers en cours au 1er janvier 2027",
-        "Gaz : le prix repère de la CRE augmente de 5,8 % ce 1er décembre et atteint 206,26 € TTC le MWh, quatrième hausse consécutive"
       ]
     }
   ]

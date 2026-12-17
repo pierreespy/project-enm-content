@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "count": 105,
+  "updated": "2026-12-17",
+  "count": 106,
   "lessons": [
     {
       "n": 1,
@@ -902,6 +902,15 @@
       "title": "Recompter les petits points rouges",
       "terms": [
         "Décompte corrigé"
+      ]
+    },
+    {
+      "n": 106,
+      "file": "astro/lessons/106-la-fourchette-d-une-mesure.json",
+      "title": "Une mesure sans fourchette ne vaut rien",
+      "terms": [
+        "Barre d'erreur",
+        "Niveau de confiance"
       ]
     }
   ]
