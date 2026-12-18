@@ -1,0 +1,28 @@
+{
+  "n": 107,
+  "title": "Compter peu, c'est mesurer flou",
+  "subtitle": "Pourquoi un décompte de quelques objets porte une fourchette large, et ce qu'on peut tout de même affirmer",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Le hasard du tirage",
+      "body": "Un relevé du ciel (jour 65) ne couvre qu'une portion du ciel. Refaire le même relevé ailleurs, avec les mêmes instruments, ne donnerait pas exactement le même nombre d'objets de transition (jour 99) : par pur hasard, on en trouverait un peu plus ici, un peu moins là. Cette fluctuation, qui tient seulement au fait qu'on compte un petit nombre d'objets rares, s'appelle le bruit de comptage. Elle existe même avec un instrument parfait et un dépouillement sans faute : c'est la part d'incertitude que le seul nombre d'objets impose."
+    },
+    {
+      "h": "Petit nombre, grande incertitude",
+      "body": "Ce bruit pèse d'autant plus que le décompte est faible. Pour fixer les idées : sur une centaine d'objets, la fourchette (jour 106) usuelle représente environ un dixième du nombre trouvé ; sur une dizaine, environ un tiers ; sur deux ou trois, plus de la moitié du nombre lui-même. Or les objets de transition repérés jusqu'ici se comptent sur les doigts (jour 100). Le cycle de service (jour 101), qui rapporte leur nombre à celui des petits points rouges (jour 88), hérite donc d'une barre d'erreur très large — avant même d'y ajouter l'incertitude de la correction de complétude (jour 105)."
+    },
+    {
+      "h": "Ce qu'on peut dire, et ce qu'on ne peut pas",
+      "body": "Une fourchette large n'est pas un résultat vide. Si elle va, par exemple, d'un millième à un vingtième de la vie d'une étoile-trou noir (jour 97), elle exclut déjà deux récits : une transition instantanée, qu'on n'aurait jamais surprise, et une transition qui occuperait l'essentiel de cette vie, qu'on surprendrait partout. Ce qu'elle ne permet pas, c'est de choisir entre les scénarios situés à l'intérieur. Pour resserrer la barre, une seule voie : compter davantage d'objets, donc élargir les relevés."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Bruit de comptage",
+      "def": "Fluctuation d'un décompte due au seul hasard de l'échantillon ; elle pèse d'autant plus, en proportion, que le nombre d'objets comptés est faible."
+    }
+  ],
+  "recap": "Un décompte de quelques objets porte une fourchette large qu'aucun instrument ne réduit ; elle écarte déjà les scénarios extrêmes, et seuls des relevés plus vastes la resserreront.",
+  "next": "Demain — deux sources d'incertitude dans un même résultat : le hasard du décompte et l'erreur systématique, et pourquoi elles ne s'additionnent pas comme on le croit."
+}

@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Assistants d'eurodéputés du MoDem : la cour d'appel de Paris relaxe de nouveau François Bayrou, mais condamne le MoDem, l'UDF et plusieurs anciens responsables pour détournement de fonds publics",
+    "dek": "Comme en première instance en février 2024, la cour retient « l'absence de preuve suffisante pour asseoir la culpabilité » de l'ancien Premier ministre, contre lequel le parquet général avait requis deux ans d'emprisonnement avec sursis, 50 000 euros d'amende et trois ans d'inéligibilité avec sursis. Elle écarte la « notion de système » soutenue par l'accusation, tout en relevant un « mécanisme sériel », inflige 200 000 euros d'amende au MoDem et 100 000 euros à l'UDF, reconnaît coupables d'anciens eurodéputés et trésoriers, dont l'ancien garde des Sceaux Michel Mercier, et réduit d'un tiers le préjudice de 300 000 euros invoqué par le Parlement européen.",
+    "source": "CA Paris, 17 déc. 2026 · franceinfo, 17 déc. 2026",
+    "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "« Devoir conjugal » : le Parlement adopte définitivement la proposition de loi qui précise, à l'article 215 du code civil, que la communauté de vie ne crée aucune obligation pour les époux d'avoir des relations sexuelles",
+      "summary": "Le Sénat a voté jeudi les conclusions de la commission mixte paritaire réunie le 26 novembre, qui retiennent la rédaction de l'Assemblée nationale pour l'article 215 et abandonnent la disposition relative au divorce pour faute ; le texte, qui doit encore être promulgué, sera lu par l'officier de l'état civil lors de la célébration du mariage.",
+      "source": "Sénat, 17 déc. 2026 · Ouest-France",
+      "url": "https://www.ouest-france.fr/societe/mariage/devoir-conjugal-le-parlement-adopte-definitivement-la-fin-de-toute-obligation-de-relations-sexuelles-dans-le-mariage-39f73a4a-fa02-11f1-bc35-f5b0b2963f67",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Présomption d'usage légal des armes par les policiers et les gendarmes : le Conseil constitutionnel déclare la loi conforme, sous deux réserves d'interprétation (déc. n° 2026-916 DC du 17 déc. 2026)",
+      "summary": "Les Sages jugent que la présomption ne méconnaît ni les droits de la défense, ni l'équilibre des droits des parties, ni le principe d'égalité, mais en limitent le bénéfice à l'agent qui fait usage, dans l'exercice de ses fonctions, de l'arme qui lui est fournie pour le service, et encadrent les conditions dans lesquelles la victime alléguée d'un tir peut la renverser.",
+      "source": "Cons. const., déc. n° 2026-916 DC, 17 déc. 2026",
+      "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026916DC.htm",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« Affaire Morgane : de la défaillance médicale à la responsabilité pénale » : Patrick Mistretta examine pour le Club des juristes les conditions de poursuite des professionnels de la régulation médicale du SAMU",
+      "summary": "Le professeur de l'université Lyon 3 montre que, la causalité étant indirecte, tout se jouera sur la faute caractérisée de l'article 121-3 du code pénal : le juge devra rechercher si le professionnel qui a mal apprécié les symptômes a exposé la patiente à un risque d'une particulière gravité qu'il ne pouvait ignorer.",
+      "source": "Le Club des juristes, 17 déc. 2026",
+      "url": "https://www.leclubdesjuristes.com/justice/affaire-morgane-de-la-defaillance-medicale-a-la-responsabilite-penale-19128/",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "18 décembre 1865 : le secrétaire d'État William Seward proclame l'entrée en vigueur du XIIIe amendement à la Constitution des États-Unis, qui abolit l'esclavage",
+      "summary": "Ratifié par les trois quarts des États avec le vote de la Géorgie le 6 décembre, le texte interdit l'esclavage et la servitude involontaire « sauf en punition d'un crime dont le coupable aura été dûment condamné » — une exception qui servira, après la guerre de Sécession, à justifier le travail forcé des détenus dans les États du Sud.",
+      "source": "Wikipédia — XIIIe amendement de la Constitution des États-Unis",
+      "url": "https://fr.wikipedia.org/wiki/XIIIe_amendement_de_la_Constitution_des_%C3%89tats-Unis",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Rappels de salaire : l'employeur peut régulariser plusieurs mois sur un seul bulletin de paie rectificatif, à condition d'y préciser la période à laquelle se rattache chaque somme (Cass. soc., 18 nov. 2026, n° 25-11.364)",
+      "summary": "La chambre sociale casse l'arrêt qui exigeait un bulletin par mois : le rappel peut figurer sur un bulletin unique établi au moment du paiement, pourvu qu'il comporte les mentions réglementaires — un point à vérifier avant toute exécution d'une condamnation prud'homale ou d'une transaction, la ventilation par période conditionnant notamment le calcul des cotisations et des droits du salarié.",
+      "source": "Cass. soc., 18 nov. 2026, n° 25-11.364 · Éditions Francis Lefebvre",
+      "url": "https://www.efl.fr/actualite/rappels-salaire-nombre-bulletins-paie-rectificatifs-n-consequences-droits-salarie_fb59789cf-0973-4c38-9071-74c9eb0e2fcf",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "États-Unis : le Congrès passe outre le veto de Donald Trump sur la loi de transparence relative aux dossiers Epstein, une première depuis le début de son second mandat",
+      "summary": "La Chambre des représentants a voté par 415 voix contre 5, puis le Sénat par 98 voix contre 1, quelques heures plus tard, en faveur du texte que le président avait rejeté dans la nuit en le qualifiant de « piège » ; la loi entre en vigueur sans sa signature, mais l'administration annonce une contestation de sa constitutionnalité devant les tribunaux.",
+      "source": "NPR · CBS News, 17 déc. 2026",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Délivrance du legs",
+    "subtitle": "Droit civil · Successions et libéralités · Articles 1004, 1005, 1011 et 1014 du code civil",
+    "defShort": "Acte par lequel l'héritier saisi met le légataire en possession du bien légué : le légataire est propriétaire dès le décès, mais il ne peut appréhender la chose, ni en percevoir les fruits, qu'à compter de sa demande en délivrance ou de la délivrance volontairement consentie.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "Le droit des successions dissocie la propriété et la possession. Le légataire acquiert la propriété du bien légué au jour du décès, par l'effet du testament ; mais la possession de l'hérédité appartient à ceux que la loi « saisit », c'est-à-dire principalement aux héritiers. Le légataire doit donc s'adresser à eux pour être mis en possession : c'est la délivrance. Elle peut être volontaire — expresse ou tacite, par exemple lorsque l'héritier laisse le légataire jouir du bien — ou judiciaire, au terme d'une action en délivrance."
+      },
+      {
+        "h": "Fondement",
+        "body": "L'article 1014 du code civil pose la règle centrale : tout legs pur et simple donne au légataire, du jour du décès, un droit à la chose léguée, transmissible à ses ayants cause, mais il ne peut se mettre en possession ni prétendre aux fruits qu'à compter de sa demande en délivrance ou du jour où celle-ci a été volontairement consentie. Les débiteurs de la délivrance varient selon la nature du legs : le légataire universel en concours avec des héritiers réservataires la demande à ceux-ci (art. 1004) ; le légataire à titre universel s'adresse aux réservataires, à défaut aux légataires universels, à défaut aux héritiers (art. 1011)."
+      },
+      {
+        "h": "Cas visés",
+        "body": "L'enjeu pratique tient aux fruits et revenus. Le légataire particulier d'un appartement loué n'a droit aux loyers qu'à compter de sa demande en délivrance : ceux échus entre le décès et cette demande restent acquis à l'héritier saisi. Le régime est plus favorable au légataire universel en concours avec des réservataires, qui reçoit les fruits depuis le décès s'il forme sa demande dans l'année (art. 1005). L'article 1015 fait courir les fruits dès le décès lorsque le testateur l'a expressément voulu, ou lorsque le legs porte sur une rente viagère ou une pension alimentaire. En l'absence de réservataire, le légataire universel est lui-même saisi de plein droit (art. 1006), sous réserve, pour un testament olographe ou mystique, de la procédure d'envoi en possession de l'article 1007."
+      },
+      {
+        "h": "Portée",
+        "body": "La délivrance n'est ni une condition de la transmission de propriété, ni un consentement au legs : l'héritier ne peut la refuser qu'en contestant la validité ou l'efficacité du testament. Elle reste une formalité redoutable pour le praticien qui l'oublie, puisque la perte des fruits est la sanction ordinaire de l'inaction du légataire. La notion doit être distinguée de la saisine, qui désigne la possession légale reconnue aux héritiers, et de l'envoi en possession, contrôle exercé sur le légataire universel institué par un testament olographe ou mystique."
+      }
+    ],
+    "seeAlso": "Voir aussi — saisine héréditaire (art. 724 C. civ.) · envoi en possession (art. 1007) · légataire universel, à titre universel et à titre particulier · réserve héréditaire · caducité des legs (art. 1039 s.) · fruits civils"
+  },
+  "date": "2026-12-18",
+  "dateShort": "18 déc.",
+  "slot": "matin"
+}

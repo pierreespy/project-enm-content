@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-17",
-  "updatedSlot": "midi",
-  "count": 28,
+  "updated": "2026-12-18",
+  "updatedSlot": "matin",
+  "count": 27,
   "editions": [
+    {
+      "date": "2026-12-18",
+      "slot": "matin",
+      "file": "editions/2026-12-18-matin.json",
+      "essentiel": "Assistants d'eurodéputés du MoDem : la cour d'appel de Paris relaxe de nouveau François Bayrou, mais condamne le MoDem, l'UDF et plusieurs anciens responsables pour détournement de fonds publics",
+      "term": "Délivrance du legs",
+      "rubriques": [
+        "« Devoir conjugal » : le Parlement adopte définitivement la proposition de loi qui précise, à l'article 215 du code civil, que la communauté de vie ne crée aucune obligation pour les époux d'avoir des relations sexuelles",
+        "Présomption d'usage légal des armes par les policiers et les gendarmes : le Conseil constitutionnel déclare la loi conforme, sous deux réserves d'interprétation (déc. n° 2026-916 DC du 17 déc. 2026)",
+        "« Affaire Morgane : de la défaillance médicale à la responsabilité pénale » : Patrick Mistretta examine pour le Club des juristes les conditions de poursuite des professionnels de la régulation médicale du SAMU",
+        "18 décembre 1865 : le secrétaire d'État William Seward proclame l'entrée en vigueur du XIIIe amendement à la Constitution des États-Unis, qui abolit l'esclavage",
+        "Rappels de salaire : l'employeur peut régulariser plusieurs mois sur un seul bulletin de paie rectificatif, à condition d'y préciser la période à laquelle se rattache chaque somme (Cass. soc., 18 nov. 2026, n° 25-11.364)",
+        "États-Unis : le Congrès passe outre le veto de Donald Trump sur la loi de transparence relative aux dossiers Epstein, une première depuis le début de son second mandat"
+      ]
+    },
     {
       "date": "2026-12-17",
       "slot": "midi",
@@ -391,36 +406,6 @@
         "3 décembre 1984 : à Bhopal, une fuite d'isocyanate de méthyle à l'usine d'Union Carbide tue des milliers de personnes dans la nuit",
         "Distribution sélective ou franchise : un constat d'achat sur internet peut établir la vente en ligne interdite par le contrat (Cass. com., 2 déc. 2026, n° 23-19.516, publié)",
         "Fonction publique : 5,8 millions d'agents appelés à élire leurs représentants, le vote électronique s'ouvre ce jeudi à 8 heures dans la fonction publique de l'État"
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "slot": "midi",
-      "file": "editions/2026-12-02-midi.json",
-      "essentiel": "« Dubaï Papers » : le Parquet national financier requiert six ans d'emprisonnement avec mandat de dépôt à effet différé contre le prince belge Henri de Croÿ",
-      "term": "Fongibilité asymétrique",
-      "rubriques": [
-        "Budget 2027 : le Sénat vote le non-remplacement d'un fonctionnaire sur deux partant à la retraite, hors éducation nationale et ministères régaliens",
-        "Avocat en liquidation judiciaire : l'interdiction temporaire d'exercer n'empêche pas la réinscription au tableau pour exercer en société d'exercice libéral, à condition de ne pas en être l'associé unique",
-        "Conflits d'intérêts des ministres : la HATVP n'a pas à se prononcer sur le risque pénal, rappelle l'analyse de la décision d'assemblée du Conseil d'État du 29 octobre",
-        "2 décembre 1823 : dans son message annuel au Congrès, James Monroe déclare les Amériques fermées à toute nouvelle colonisation européenne",
-        "Suspension de plein droit de l'autorité parentale : une QPC sur l'article 378-2 du code civil est pendante, les demandes d'intervention sont ouvertes jusqu'au 16 décembre",
-        "Automobile : Ford arrêtera la production de véhicules dans son usine de Cologne en juin 2028, après y avoir investi près de deux milliards de dollars dans l'électrique"
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "slot": "matin",
-      "file": "editions/2026-12-02-matin.json",
-      "essentiel": "Refus de marier un Algérien sous OQTF : Robert Ménard condamné à 10 000 € d'amende et un an d'inéligibilité par le tribunal correctionnel de Montpellier",
-      "term": "Immutabilité du litige",
-      "rubriques": [
-        "Victimes des essais nucléaires : l'Assemblée adopte définitivement, sans le modifier, le texte qui réécrit la loi Morin, malgré six amendements du Gouvernement",
-        "Compétence universelle : à Bellinzone, la cour d'appel du Tribunal pénal fédéral suisse porte à la perpétuité la peine de l'ancien ministre gambien Ousman Sonko pour crimes contre l'humanité",
-        "Divorce prononcé sous une loi inégalitaire : Defrénois analyse les conditions de l'exequatur posées par la première chambre civile le 30 septembre 2026",
-        "2 décembre 1851 : Louis-Napoléon Bonaparte dissout l'Assemblée nationale et rétablit le suffrage universel, au mépris de la Constitution de 1848",
-        "Conclusions d'appel : une demande de nullité absente du dispositif n'est pas dans le débat, quelle que soit la place qu'elle occupe dans la discussion (Cass. 2e civ., 12 nov. 2026, n° 24-15.366)",
-        "Estonie : après une tentative de sabotage imputée à Moscou, les cinq points de passage avec la Russie sont fermés pour au moins six mois"
       ]
     }
   ]

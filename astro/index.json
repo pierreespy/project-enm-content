@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "count": 106,
+  "updated": "2026-12-18",
+  "count": 107,
   "lessons": [
     {
       "n": 1,
@@ -911,6 +911,14 @@
       "terms": [
         "Barre d'erreur",
         "Niveau de confiance"
+      ]
+    },
+    {
+      "n": 107,
+      "file": "astro/lessons/107-le-bruit-de-comptage.json",
+      "title": "Compter peu, c'est mesurer flou",
+      "terms": [
+        "Bruit de comptage"
       ]
     }
   ]
