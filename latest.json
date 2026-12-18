@@ -1,95 +1,95 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Assistants d'eurodéputés du MoDem : la cour d'appel de Paris relaxe de nouveau François Bayrou, mais condamne le MoDem, l'UDF et plusieurs anciens responsables pour détournement de fonds publics",
-    "dek": "Comme en première instance en février 2024, la cour retient « l'absence de preuve suffisante pour asseoir la culpabilité » de l'ancien Premier ministre, contre lequel le parquet général avait requis deux ans d'emprisonnement avec sursis, 50 000 euros d'amende et trois ans d'inéligibilité avec sursis. Elle écarte la « notion de système » soutenue par l'accusation, tout en relevant un « mécanisme sériel », inflige 200 000 euros d'amende au MoDem et 100 000 euros à l'UDF, reconnaît coupables d'anciens eurodéputés et trésoriers, dont l'ancien garde des Sceaux Michel Mercier, et réduit d'un tiers le préjudice de 300 000 euros invoqué par le Parlement européen.",
-    "source": "CA Paris, 17 déc. 2026 · franceinfo, 17 déc. 2026",
-    "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html"
+    "title": "Meurtre de Thomas à Crépol : la chambre de l'instruction de Grenoble confirme le renvoi de onze jeunes hommes devant la cour d'assises des mineurs, et maintient la circonstance aggravante de racisme",
+    "dek": "Saisie des appels contre l'ordonnance de mise en accusation des juges d'instruction de Valence, la chambre de l'instruction a confirmé, ce vendredi, que les accusés seront jugés pour le meurtre de Thomas Perotto, 16 ans, tué lors d'un bal à Crépol (Drôme) en novembre 2023, et pour tentatives de meurtre, avec la circonstance aggravante de racisme retenue en raison de l'appartenance des victimes « à la race blanche et à la nation française » — alors même que le parquet général ne la requérait pas en appel. L'un des accusés étant mineur au moment des faits, le procès se tiendra devant la cour d'assises des mineurs de la Drôme, vraisemblablement à huis clos ; la défense annonce un pourvoi en cassation.",
+    "source": "CA Grenoble, ch. instr., 18 déc. 2026 · France 3 Auvergne-Rhône-Alpes",
+    "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/crepol-la-justice-confirme-le-renvoi-de-onze-jeunes-hommes-aux-assises-pour-meurtre-aggrave-par-le-racisme-3468410.html"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "« Devoir conjugal » : le Parlement adopte définitivement la proposition de loi qui précise, à l'article 215 du code civil, que la communauté de vie ne crée aucune obligation pour les époux d'avoir des relations sexuelles",
-      "summary": "Le Sénat a voté jeudi les conclusions de la commission mixte paritaire réunie le 26 novembre, qui retiennent la rédaction de l'Assemblée nationale pour l'article 215 et abandonnent la disposition relative au divorce pour faute ; le texte, qui doit encore être promulgué, sera lu par l'officier de l'état civil lors de la célébration du mariage.",
-      "source": "Sénat, 17 déc. 2026 · Ouest-France",
-      "url": "https://www.ouest-france.fr/societe/mariage/devoir-conjugal-le-parlement-adopte-definitivement-la-fin-de-toute-obligation-de-relations-sexuelles-dans-le-mariage-39f73a4a-fa02-11f1-bc35-f5b0b2963f67",
+      "title": "Budget 2027 : dernières motions de censure cet après-midi à l'Assemblée nationale, dont le rejet emporterait l'adoption définitive des lois de finances et de financement de la sécurité sociale",
+      "summary": "Après l'échec de la commission mixte paritaire le 9 décembre et l'adoption en nouvelle lecture le 16 décembre par la voie de l'article 49, alinéa 3, de la Constitution, les quatre motions déposées par la gauche sont examinées à partir de 16 heures ; faute de soutien du Rassemblement national, la majorité absolue de 289 voix paraît hors d'atteinte, et la lecture définitive reprendra le dernier texte voté par les députés.",
+      "source": "Assemblée nationale, 18 déc. 2026 · Legifiscal",
+      "url": "https://www.legifiscal.fr/actualites-fiscales/4790-budget-2027-censures-rejetees-plf-plfss-adoptes-nouvelle-lecture.html",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Présomption d'usage légal des armes par les policiers et les gendarmes : le Conseil constitutionnel déclare la loi conforme, sous deux réserves d'interprétation (déc. n° 2026-916 DC du 17 déc. 2026)",
-      "summary": "Les Sages jugent que la présomption ne méconnaît ni les droits de la défense, ni l'équilibre des droits des parties, ni le principe d'égalité, mais en limitent le bénéfice à l'agent qui fait usage, dans l'exercice de ses fonctions, de l'arme qui lui est fournie pour le service, et encadrent les conditions dans lesquelles la victime alléguée d'un tir peut la renverser.",
-      "source": "Cons. const., déc. n° 2026-916 DC, 17 déc. 2026",
-      "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026916DC.htm",
+      "title": "Emplois de cabinet à la région Réunion : la cour d'appel de Saint-Denis infirme la relaxe de Didier Robert et le condamne à deux ans d'emprisonnement avec sursis et sept ans d'inéligibilité",
+      "summary": "Relaxé en première instance le 21 mai 2024, l'ancien président de région est déclaré coupable en appel de détournement de fonds publics et de prise illégale d'intérêts, et condamné à indemniser solidairement la région Réunion, partie civile ; sa défense, qui dénonce une décision « politique », annonce un pourvoi en cassation.",
+      "source": "CA Saint-Denis de La Réunion, 17 déc. 2026 · AFP via Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/reunion-sept-ans-d-ineligibilite-en-appel-pour-l-ex-president-de-region-f43a130a82cff7a5fa825152f0b2033d",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Affaire Morgane : de la défaillance médicale à la responsabilité pénale » : Patrick Mistretta examine pour le Club des juristes les conditions de poursuite des professionnels de la régulation médicale du SAMU",
-      "summary": "Le professeur de l'université Lyon 3 montre que, la causalité étant indirecte, tout se jouera sur la faute caractérisée de l'article 121-3 du code pénal : le juge devra rechercher si le professionnel qui a mal apprécié les symptômes a exposé la patiente à un risque d'une particulière gravité qu'il ne pouvait ignorer.",
-      "source": "Le Club des juristes, 17 déc. 2026",
-      "url": "https://www.leclubdesjuristes.com/justice/affaire-morgane-de-la-defaillance-medicale-a-la-responsabilite-penale-19128/",
+      "title": "« CEDH et autorités de régulation : retour sur l'exigence de proportionnalité des amendes administratives » : Dalloz actualité revient sur l'arrêt Fanery ta Plyty c/ Ukraine",
+      "summary": "Rendu le 12 novembre 2026, l'arrêt rappelle qu'une amende administrative suffisamment sévère relève du volet pénal de l'article 6 de la Convention et juge contraire à celle-ci le refus des juridictions ukrainiennes de contrôler la proportionnalité de l'amende maximale infligée par l'autorité de concurrence — une exigence de contrôle de pleine juridiction qui intéresse directement le contentieux des sanctions des autorités de régulation françaises.",
+      "source": "Dalloz actualité, 18 déc. 2026 · CEDH, 12 nov. 2026, Fanery ta Plyty c/ Ukraine, n° 51121/17",
+      "url": "https://www.dalloz-actualite.fr/flash/cedh-et-autorites-de-regulation-retour-sur-l-exigence-de-proportionnalite-des-amendes-administ",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "18 décembre 1865 : le secrétaire d'État William Seward proclame l'entrée en vigueur du XIIIe amendement à la Constitution des États-Unis, qui abolit l'esclavage",
-      "summary": "Ratifié par les trois quarts des États avec le vote de la Géorgie le 6 décembre, le texte interdit l'esclavage et la servitude involontaire « sauf en punition d'un crime dont le coupable aura été dûment condamné » — une exception qui servira, après la guerre de Sécession, à justifier le travail forcé des détenus dans les États du Sud.",
-      "source": "Wikipédia — XIIIe amendement de la Constitution des États-Unis",
-      "url": "https://fr.wikipedia.org/wiki/XIIIe_amendement_de_la_Constitution_des_%C3%89tats-Unis",
+      "title": "18 décembre 1979 : l'Assemblée générale des Nations unies adopte la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes (CEDAW)",
+      "summary": "Adoptée par la résolution 34/180, par 130 voix contre zéro et 11 abstentions, ouverte à la signature le 1er mars 1980 et entrée en vigueur le 3 septembre 1981 après sa vingtième ratification, elle est le premier instrument international contraignant consacré dans son ensemble à la discrimination fondée sur le sexe, sous le contrôle d'un comité d'experts auquel les États font rapport.",
+      "source": "Nations unies — Archives audiovisuelles de droit international, note historique sur la CEDAW",
+      "url": "https://legal.un.org/avl/ha/cedaw/cedaw.html",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Rappels de salaire : l'employeur peut régulariser plusieurs mois sur un seul bulletin de paie rectificatif, à condition d'y préciser la période à laquelle se rattache chaque somme (Cass. soc., 18 nov. 2026, n° 25-11.364)",
-      "summary": "La chambre sociale casse l'arrêt qui exigeait un bulletin par mois : le rappel peut figurer sur un bulletin unique établi au moment du paiement, pourvu qu'il comporte les mentions réglementaires — un point à vérifier avant toute exécution d'une condamnation prud'homale ou d'une transaction, la ventilation par période conditionnant notamment le calcul des cotisations et des droits du salarié.",
-      "source": "Cass. soc., 18 nov. 2026, n° 25-11.364 · Éditions Francis Lefebvre",
-      "url": "https://www.efl.fr/actualite/rappels-salaire-nombre-bulletins-paie-rectificatifs-n-consequences-droits-salarie_fb59789cf-0973-4c38-9071-74c9eb0e2fcf",
+      "title": "Manifestations du 19 décembre : le tribunal administratif de Paris examine à la mi-journée le référé-liberté formé contre l'interdiction du parcours République-Nation",
+      "summary": "La CGT, des organisations lycéennes et étudiantes, rejointes par la coordination des « gilets jaunes », contestent l'arrêté du préfet de police du 17 décembre qui substitue au cortège un rassemblement statique cours de Vincennes ; le juge des référés devra vérifier, dans les quarante-huit heures de l'article L. 521-2 du code de justice administrative, que la mesure est nécessaire, adaptée et proportionnée, l'interdiction ne pouvant être qu'un dernier recours, alors que l'Élysée a réuni ce matin un conseil de défense et que 70 000 policiers et gendarmes seront mobilisés.",
+      "source": "CNews · Europe 1, 17-18 déc. 2026",
+      "url": "https://www.cnews.fr/france/2026-12-17/mobilisation-du-19-decembre-le-parcours-republique-nation-interdit-paris-un",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "États-Unis : le Congrès passe outre le veto de Donald Trump sur la loi de transparence relative aux dossiers Epstein, une première depuis le début de son second mandat",
-      "summary": "La Chambre des représentants a voté par 415 voix contre 5, puis le Sénat par 98 voix contre 1, quelques heures plus tard, en faveur du texte que le président avait rejeté dans la nuit en le qualifiant de « piège » ; la loi entre en vigueur sans sa signature, mais l'administration annonce une contestation de sa constitutionnalité devant les tribunaux.",
-      "source": "NPR · CBS News, 17 déc. 2026",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+      "title": "Zone euro : la BCE relève ses trois taux directeurs d'un quart de point, portant le taux de dépôt à 2,75 %, troisième hausse de l'année",
+      "summary": "Après celles de juin et de septembre, la hausse décidée jeudi répond à un choc énergétique « plus persistant » que prévu, l'inflation de la zone euro atteignant encore 3,7 % sur un an en novembre ; Christine Lagarde, qui quitte la présidence de l'institution le 7 février 2027, refuse de s'engager sur la suite, que les économistes jugent ouverte.",
+      "source": "BCE, 17 déc. 2026 · AFP via Boursorama",
+      "url": "https://boursorama.com/actualite-economique/actualites/la-bce-releve-encore-ses-taux-au-terme-d-une-annee-mouvementee-3ed461fb947f8ca041eb6399650f9e1d",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Délivrance du legs",
-    "subtitle": "Droit civil · Successions et libéralités · Articles 1004, 1005, 1011 et 1014 du code civil",
-    "defShort": "Acte par lequel l'héritier saisi met le légataire en possession du bien légué : le légataire est propriétaire dès le décès, mais il ne peut appréhender la chose, ni en percevoir les fruits, qu'à compter de sa demande en délivrance ou de la délivrance volontairement consentie.",
+    "term": "Action ut singuli",
+    "subtitle": "Droit des sociétés · Article 1843-5 du code civil · Articles L. 225-252 et R. 225-169 s. du code de commerce",
+    "defShort": "Action en responsabilité exercée par un ou plusieurs associés, au nom et pour le compte de la société, contre les dirigeants dont la faute a causé un préjudice à la société elle-même : l'associé agit, mais c'est la société qui reçoit les dommages-intérêts.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "Le droit des successions dissocie la propriété et la possession. Le légataire acquiert la propriété du bien légué au jour du décès, par l'effet du testament ; mais la possession de l'hérédité appartient à ceux que la loi « saisit », c'est-à-dire principalement aux héritiers. Le légataire doit donc s'adresser à eux pour être mis en possession : c'est la délivrance. Elle peut être volontaire — expresse ou tacite, par exemple lorsque l'héritier laisse le légataire jouir du bien — ou judiciaire, au terme d'une action en délivrance."
+        "body": "Lorsque les dirigeants commettent une faute de gestion, l'action en réparation du préjudice social appartient d'abord à la société, agissant par ses représentants légaux : c'est l'action sociale ut universi. Mais ceux-là mêmes qui devraient l'exercer sont souvent les fautifs. L'action ut singuli permet alors à un associé de se substituer aux organes défaillants et d'exercer, à titre individuel, l'action sociale. Elle se distingue nettement de l'action individuelle, par laquelle l'associé demande réparation d'un préjudice personnel, distinct de celui de la société — et non d'un simple préjudice par ricochet, comme la dépréciation de ses titres."
       },
       {
         "h": "Fondement",
-        "body": "L'article 1014 du code civil pose la règle centrale : tout legs pur et simple donne au légataire, du jour du décès, un droit à la chose léguée, transmissible à ses ayants cause, mais il ne peut se mettre en possession ni prétendre aux fruits qu'à compter de sa demande en délivrance ou du jour où celle-ci a été volontairement consentie. Les débiteurs de la délivrance varient selon la nature du legs : le légataire universel en concours avec des héritiers réservataires la demande à ceux-ci (art. 1004) ; le légataire à titre universel s'adresse aux réservataires, à défaut aux légataires universels, à défaut aux héritiers (art. 1011)."
+        "body": "L'article 1843-5 du code civil ouvre l'action à tout associé, individuellement, dans toutes les sociétés, civiles ou commerciales. Les textes spéciaux la reprennent pour la SARL (art. L. 223-22 C. com.) et pour la société anonyme (art. L. 225-252), où les actionnaires peuvent aussi se grouper pour agir selon les modalités des articles R. 225-169 et suivants. Le dispositif est d'ordre public : est réputée non écrite toute clause qui subordonne l'exercice de l'action à l'avis préalable ou à l'autorisation de l'assemblée, ou qui comporte par avance renonciation à son exercice, et aucune décision de l'assemblée ne peut avoir pour effet d'éteindre l'action en responsabilité contre les dirigeants pour faute commise dans l'accomplissement de leur mandat."
       },
       {
-        "h": "Cas visés",
-        "body": "L'enjeu pratique tient aux fruits et revenus. Le légataire particulier d'un appartement loué n'a droit aux loyers qu'à compter de sa demande en délivrance : ceux échus entre le décès et cette demande restent acquis à l'héritier saisi. Le régime est plus favorable au légataire universel en concours avec des réservataires, qui reçoit les fruits depuis le décès s'il forme sa demande dans l'année (art. 1005). L'article 1015 fait courir les fruits dès le décès lorsque le testateur l'a expressément voulu, ou lorsque le legs porte sur une rente viagère ou une pension alimentaire. En l'absence de réservataire, le légataire universel est lui-même saisi de plein droit (art. 1006), sous réserve, pour un testament olographe ou mystique, de la procédure d'envoi en possession de l'article 1007."
+        "h": "Régime",
+        "body": "Le demandeur doit avoir la qualité d'associé lors de l'introduction de l'instance et la conserver jusqu'à son terme. La société doit être mise en cause, par l'intermédiaire de ses représentants légaux, puisque la condamnation est prononcée à son profit : l'associé n'en retire aucun avantage direct, sinon la reconstitution du patrimoine social. L'action obéit au régime de l'action sociale qu'elle relaie, notamment à sa prescription — triennale dans les sociétés anonymes et les SARL, à compter du fait dommageable ou, s'il a été dissimulé, de sa révélation."
       },
       {
         "h": "Portée",
-        "body": "La délivrance n'est ni une condition de la transmission de propriété, ni un consentement au legs : l'héritier ne peut la refuser qu'en contestant la validité ou l'efficacité du testament. Elle reste une formalité redoutable pour le praticien qui l'oublie, puisque la perte des fruits est la sanction ordinaire de l'inaction du légataire. La notion doit être distinguée de la saisine, qui désigne la possession légale reconnue aux héritiers, et de l'envoi en possession, contrôle exercé sur le légataire universel institué par un testament olographe ou mystique."
+        "body": "Arme des minoritaires, l'action ut singuli reste d'un usage limité : l'associé avance les frais d'une procédure dont le bénéfice revient à la société, ce qui en fait davantage un instrument de pression qu'une voie de réparation. Elle n'en demeure pas moins le principal contrepoids à la mainmise des majoritaires sur l'action sociale, et un point de vigilance pour le praticien, qui doit choisir avec précision entre action sociale et action individuelle selon la nature du préjudice invoqué : l'erreur de qualification se paie par l'irrecevabilité."
       }
     ],
-    "seeAlso": "Voir aussi — saisine héréditaire (art. 724 C. civ.) · envoi en possession (art. 1007) · légataire universel, à titre universel et à titre particulier · réserve héréditaire · caducité des legs (art. 1039 s.) · fruits civils"
+    "seeAlso": "Voir aussi — action sociale ut universi · action individuelle de l'associé (préjudice personnel et distinct) · abus de majorité · expertise de gestion (art. L. 225-231 C. com.) · faute séparable des fonctions · quitus"
   },
   "date": "2026-12-18",
   "dateShort": "18 déc.",
-  "slot": "matin",
+  "slot": "midi",
   "astro": {
     "n": 107,
     "title": "Compter peu, c'est mesurer flou",

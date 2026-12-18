@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-18",
-  "updatedSlot": "matin",
-  "count": 27,
+  "updatedSlot": "midi",
+  "count": 28,
   "editions": [
+    {
+      "date": "2026-12-18",
+      "slot": "midi",
+      "file": "editions/2026-12-18-midi.json",
+      "essentiel": "Meurtre de Thomas à Crépol : la chambre de l'instruction de Grenoble confirme le renvoi de onze jeunes hommes devant la cour d'assises des mineurs, et maintient la circonstance aggravante de racisme",
+      "term": "Action ut singuli",
+      "rubriques": [
+        "Budget 2027 : dernières motions de censure cet après-midi à l'Assemblée nationale, dont le rejet emporterait l'adoption définitive des lois de finances et de financement de la sécurité sociale",
+        "Emplois de cabinet à la région Réunion : la cour d'appel de Saint-Denis infirme la relaxe de Didier Robert et le condamne à deux ans d'emprisonnement avec sursis et sept ans d'inéligibilité",
+        "« CEDH et autorités de régulation : retour sur l'exigence de proportionnalité des amendes administratives » : Dalloz actualité revient sur l'arrêt Fanery ta Plyty c/ Ukraine",
+        "18 décembre 1979 : l'Assemblée générale des Nations unies adopte la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes (CEDAW)",
+        "Manifestations du 19 décembre : le tribunal administratif de Paris examine à la mi-journée le référé-liberté formé contre l'interdiction du parcours République-Nation",
+        "Zone euro : la BCE relève ses trois taux directeurs d'un quart de point, portant le taux de dépôt à 2,75 %, troisième hausse de l'année"
+      ]
+    },
     {
       "date": "2026-12-18",
       "slot": "matin",
