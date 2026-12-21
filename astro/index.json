@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "count": 107,
+  "updated": "2026-12-21",
+  "count": 108,
   "lessons": [
     {
       "n": 1,
@@ -919,6 +919,15 @@
       "title": "Compter peu, c'est mesurer flou",
       "terms": [
         "Bruit de comptage"
+      ]
+    },
+    {
+      "n": 108,
+      "file": "astro/lessons/108-deux-incertitudes-qui-ne-s-additionnent-pas.json",
+      "title": "Deux incertitudes qui ne s'additionnent pas",
+      "terms": [
+        "Incertitude statistique",
+        "Combinaison des incertitudes"
       ]
     }
   ]

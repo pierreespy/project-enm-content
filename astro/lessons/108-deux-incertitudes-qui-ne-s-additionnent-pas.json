@@ -1,0 +1,32 @@
+{
+  "n": 108,
+  "title": "Deux incertitudes qui ne s'additionnent pas",
+  "subtitle": "Le hasard et l'erreur systématique dans un même résultat, et pourquoi la plus grande commande tout",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Deux familles d'incertitude",
+      "body": "Un résultat comme le cycle de service (jour 101) porte deux sortes d'incertitude. La première tient au hasard : c'est le bruit de comptage (jour 107), et plus généralement toute incertitude statistique, c'est-à-dire celle qui vient de la taille limitée de l'échantillon et diminue quand on accumule des données. La seconde est l'erreur systématique (jour 64) : un biais qui pousse toujours dans le même sens, comme une correction de complétude (jour 105) mal calibrée. Celle-là ne diminue pas quand on compte davantage ; elle se réduit seulement en améliorant la méthode."
+    },
+    {
+      "h": "Pourquoi le total est plus petit que la somme",
+      "body": "Quand ces deux incertitudes sont indépendantes, l'une ne dit rien de l'autre. Il est donc peu probable qu'elles jouent toutes deux à plein et dans le même sens : le plus souvent, l'une compense en partie l'autre. Les astronomes les combinent par une règle qui en tient compte, et l'incertitude totale est inférieure à leur simple somme. Pour fixer les idées : une incertitude de trois et une autre de quatre donnent ensemble cinq, et non sept. Additionner bout à bout reviendrait à supposer le pire à chaque fois, ce qui grossirait la barre d'erreur (jour 106) sans raison."
+    },
+    {
+      "h": "La plus grande des deux décide",
+      "body": "Cette règle a une conséquence pratique. Si l'une des incertitudes est nettement plus grande que l'autre, la plus petite ne pèse presque rien dans le total : une incertitude de dix et une autre de deux donnent à peine plus de dix. Pour les petits points rouges (jour 88), c'est aujourd'hui le bruit de comptage qui domine. Affiner la correction de complétude ne resserrerait guère la fourchette ; compter davantage d'objets, si. Le jour où les relevés seront assez vastes, l'ordre s'inversera, et c'est la méthode qu'il faudra améliorer."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Incertitude statistique",
+      "def": "Part de l'incertitude d'une mesure qui tient au hasard de l'échantillon ; elle diminue quand on accumule davantage de données, contrairement à l'erreur systématique."
+    },
+    {
+      "term": "Combinaison des incertitudes",
+      "def": "Règle par laquelle des incertitudes indépendantes se cumulent en un total inférieur à leur somme, dominé par la plus grande d'entre elles."
+    }
+  ],
+  "recap": "Le hasard et l'erreur systématique se combinent en un total moindre que leur somme, et c'est la plus grande des deux qui fixe la largeur de la fourchette — donc l'effort qui vaut la peine.",
+  "next": "Demain — combien d'objets de transition faudrait-il compter pour trancher entre les scénarios de l'étoile-trou noir ?"
+}

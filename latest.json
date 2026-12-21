@@ -1,121 +1,125 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Meurtre de Thomas à Crépol : la chambre de l'instruction de Grenoble confirme le renvoi de onze jeunes hommes devant la cour d'assises des mineurs, et maintient la circonstance aggravante de racisme",
-    "dek": "Saisie des appels contre l'ordonnance de mise en accusation des juges d'instruction de Valence, la chambre de l'instruction a confirmé, ce vendredi, que les accusés seront jugés pour le meurtre de Thomas Perotto, 16 ans, tué lors d'un bal à Crépol (Drôme) en novembre 2023, et pour tentatives de meurtre, avec la circonstance aggravante de racisme retenue en raison de l'appartenance des victimes « à la race blanche et à la nation française » — alors même que le parquet général ne la requérait pas en appel. L'un des accusés étant mineur au moment des faits, le procès se tiendra devant la cour d'assises des mineurs de la Drôme, vraisemblablement à huis clos ; la défense annonce un pourvoi en cassation.",
-    "source": "CA Grenoble, ch. instr., 18 déc. 2026 · France 3 Auvergne-Rhône-Alpes",
-    "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/crepol-la-justice-confirme-le-renvoi-de-onze-jeunes-hommes-aux-assises-pour-meurtre-aggrave-par-le-racisme-3468410.html"
+    "title": "Attentat de la basilique Notre-Dame de Nice : la cour d'assises spécialement composée de Paris confirme en appel la perpétuité réelle contre Brahim Aouissaoui",
+    "dek": "Statuant en appel le 18 décembre, moins de trois heures après la clôture des débats, la cour reprend la peine prononcée en première instance en février 2025 et requise de nouveau par l'accusation, en retenant l'extrême gravité des faits — trois personnes tuées le 29 octobre 2020 —, la dangerosité de l'accusé et un risque de réitération très élevé lié à une position idéologique rigide. Son avocat, Me Romain Ruiz, annonce un pourvoi en cassation pour faire juger la conformité de cette peine de sûreté au droit européen.",
+    "source": "Cour d'assises spécialement composée d'appel de Paris, 18 déc. 2026 · CNews",
+    "url": "https://www.cnews.fr/faits-divers/2026-12-18/attentat-la-basilique-notre-dame-de-nice-brahim-aouissaoui-condamne-la"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Budget 2027 : dernières motions de censure cet après-midi à l'Assemblée nationale, dont le rejet emporterait l'adoption définitive des lois de finances et de financement de la sécurité sociale",
-      "summary": "Après l'échec de la commission mixte paritaire le 9 décembre et l'adoption en nouvelle lecture le 16 décembre par la voie de l'article 49, alinéa 3, de la Constitution, les quatre motions déposées par la gauche sont examinées à partir de 16 heures ; faute de soutien du Rassemblement national, la majorité absolue de 289 voix paraît hors d'atteinte, et la lecture définitive reprendra le dernier texte voté par les députés.",
-      "source": "Assemblée nationale, 18 déc. 2026 · Legifiscal",
-      "url": "https://www.legifiscal.fr/actualites-fiscales/4790-budget-2027-censures-rejetees-plf-plfss-adoptes-nouvelle-lecture.html",
+      "title": "Budget 2027 : adoptés le 18 décembre au terme des 49.3, le PLF et le PLFSS partent au Conseil constitutionnel, saisi notamment de l'imposition rétroactive des indemnités de rupture versées en 2026",
+      "summary": "Sébastien Lecornu a annoncé qu'il saisirait lui-même les Sages du plafonnement à un PASS de l'exonération des indemnités de rupture, applicable à des ruptures signées avant l'entrée en vigueur du texte, tandis que les députés Ensemble pour la République visent l'article 82 qui résilie par anticipation les contrats d'achat photovoltaïques de 2006-2010, et que des sénateurs LR et centristes contestent aussi la réforme des meublés et plusieurs « cavaliers » — la promulgation restant suspendue à une décision attendue avant le 31 décembre.",
+      "source": "NosParlementaires, 20 déc. 2026",
+      "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Emplois de cabinet à la région Réunion : la cour d'appel de Saint-Denis infirme la relaxe de Didier Robert et le condamne à deux ans d'emprisonnement avec sursis et sept ans d'inéligibilité",
-      "summary": "Relaxé en première instance le 21 mai 2024, l'ancien président de région est déclaré coupable en appel de détournement de fonds publics et de prise illégale d'intérêts, et condamné à indemniser solidairement la région Réunion, partie civile ; sa défense, qui dénonce une décision « politique », annonce un pourvoi en cassation.",
-      "source": "CA Saint-Denis de La Réunion, 17 déc. 2026 · AFP via Boursorama",
-      "url": "https://www.boursorama.com/actualite-economique/actualites/reunion-sept-ans-d-ineligibilite-en-appel-pour-l-ex-president-de-region-f43a130a82cff7a5fa825152f0b2033d",
+      "title": "Contrat à durée déterminée entre professionnels : la clause de résiliation anticipée réservée à une seule partie n'est pas une condition potestative (Cass. com., 9 déc. 2026, n° 24-18.179, F-B)",
+      "summary": "Saisie par un loueur de véhicule industriel avec chauffeur dont le client avait mis fin au contrat d'un an moyennant un mois de préavis, la chambre commerciale rejette le pourvoi : la faculté de résiliation n'affecte que la durée du lien contractuel, non l'existence même de l'obligation, et échappe donc à la nullité de l'article 1304-2 du code civil — solution déjà rendue sans publicité en 2021, désormais publiée au Bulletin.",
+      "source": "Cass. com., 9 déc. 2026, n° 24-18.179 · Kohen Avocats",
+      "url": "https://kohenavocats.fr/2026/12/09/resiliation-anticipee-contrat-duree-determinee-condition-potestative-chambre-commerciale-9-decembre-2026/",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« CEDH et autorités de régulation : retour sur l'exigence de proportionnalité des amendes administratives » : Dalloz actualité revient sur l'arrêt Fanery ta Plyty c/ Ukraine",
-      "summary": "Rendu le 12 novembre 2026, l'arrêt rappelle qu'une amende administrative suffisamment sévère relève du volet pénal de l'article 6 de la Convention et juge contraire à celle-ci le refus des juridictions ukrainiennes de contrôler la proportionnalité de l'amende maximale infligée par l'autorité de concurrence — une exigence de contrôle de pleine juridiction qui intéresse directement le contentieux des sanctions des autorités de régulation françaises.",
-      "source": "Dalloz actualité, 18 déc. 2026 · CEDH, 12 nov. 2026, Fanery ta Plyty c/ Ukraine, n° 51121/17",
-      "url": "https://www.dalloz-actualite.fr/flash/cedh-et-autorites-de-regulation-retour-sur-l-exigence-de-proportionnalite-des-amendes-administ",
+      "title": "« Chronique de droit des entreprises en difficulté (automne 2026) : défaillances record, réforme en vue » : Georges Teboul fait le point pour Dalloz actualité",
+      "summary": "Sur fond de défaillances d'entreprises toujours en hausse, la chronique passe en revue les arrêts récents de la Cour de cassation sur la procédure, la fixation des créances et le sort des contrats en cours, avant d'annoncer la réforme engagée pour transposer la directive européenne dite « Insolvency III ».",
+      "source": "Dalloz actualité, 18 déc. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/chronique-de-droit-des-entreprises-en-difficulte-automne-2026-defaillances-record-reforme-en-v",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "18 décembre 1979 : l'Assemblée générale des Nations unies adopte la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes (CEDAW)",
-      "summary": "Adoptée par la résolution 34/180, par 130 voix contre zéro et 11 abstentions, ouverte à la signature le 1er mars 1980 et entrée en vigueur le 3 septembre 1981 après sa vingtième ratification, elle est le premier instrument international contraignant consacré dans son ensemble à la discrimination fondée sur le sexe, sous le contrôle d'un comité d'experts auquel les États font rapport.",
-      "source": "Nations unies — Archives audiovisuelles de droit international, note historique sur la CEDAW",
-      "url": "https://legal.un.org/avl/ha/cedaw/cedaw.html",
+      "title": "21 décembre 1958 : le général de Gaulle est élu premier président de la Ve République par un collège de quelque 80 000 grands électeurs",
+      "summary": "Élu au premier tour avec environ 78,5 % des suffrages face au communiste Georges Marchand et à l'universitaire Albert Châtelet, il est le seul président désigné selon la procédure initiale de l'article 6 de la Constitution — un collège de parlementaires, conseillers généraux et délégués des conseils municipaux —, que la révision de 1962 remplacera par l'élection au suffrage universel direct.",
+      "source": "Wikipédia — Élection présidentielle française de 1958",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1958",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Manifestations du 19 décembre : le tribunal administratif de Paris examine à la mi-journée le référé-liberté formé contre l'interdiction du parcours République-Nation",
-      "summary": "La CGT, des organisations lycéennes et étudiantes, rejointes par la coordination des « gilets jaunes », contestent l'arrêté du préfet de police du 17 décembre qui substitue au cortège un rassemblement statique cours de Vincennes ; le juge des référés devra vérifier, dans les quarante-huit heures de l'article L. 521-2 du code de justice administrative, que la mesure est nécessaire, adaptée et proportionnée, l'interdiction ne pouvant être qu'un dernier recours, alors que l'Élysée a réuni ce matin un conseil de défense et que 70 000 policiers et gendarmes seront mobilisés.",
-      "source": "CNews · Europe 1, 17-18 déc. 2026",
-      "url": "https://www.cnews.fr/france/2026-12-17/mobilisation-du-19-decembre-le-parcours-republique-nation-interdit-paris-un",
+      "title": "Congé de formation économique, sociale, environnementale et syndicale : le temps qui excède l'horaire habituel n'ouvre pas droit au paiement d'heures supplémentaires (Cass. soc., 16 déc. 2026, n° 24-22.098, publié)",
+      "summary": "La chambre sociale casse l'ordonnance de référé qui avait fait droit à la demande d'un salarié : si l'article L. 2145-10 du code du travail assimile la durée du congé à du temps de travail effectif, les heures de formation s'imputent sur l'horaire habituel et ne génèrent, au-delà, ni heures supplémentaires ni repos compensateur — un point à intégrer dans la gestion des absences des représentants du personnel et dans le chiffrage des demandes de rappel.",
+      "source": "Cass. soc., 16 déc. 2026, n° 24-22.098 · Voltaire Avocats",
+      "url": "https://www.voltaire-avocats.com/fr/conge-de-formation-economique-sociale-environnementale-et-syndicale-le-temps-excedant-lhoraire-habituel-nest-pas-assimile-a-du-temps-de-travail-effectif/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Zone euro : la BCE relève ses trois taux directeurs d'un quart de point, portant le taux de dépôt à 2,75 %, troisième hausse de l'année",
-      "summary": "Après celles de juin et de septembre, la hausse décidée jeudi répond à un choc énergétique « plus persistant » que prévu, l'inflation de la zone euro atteignant encore 3,7 % sur un an en novembre ; Christine Lagarde, qui quitte la présidence de l'institution le 7 février 2027, refuse de s'engager sur la suite, que les économistes jugent ouverte.",
-      "source": "BCE, 17 déc. 2026 · AFP via Boursorama",
-      "url": "https://boursorama.com/actualite-economique/actualites/la-bce-releve-encore-ses-taux-au-terme-d-une-annee-mouvementee-3ed461fb947f8ca041eb6399650f9e1d",
+      "title": "Ukraine : à trois jours de la première des trois trêves des fêtes, Kiev et Moscou doivent encore en arrêter les modalités militaires",
+      "summary": "Annoncé par le ministère russe de la Défense et salué par Washington, le premier cessez-le-feu de 48 heures doit entrer en vigueur jeudi 24 décembre à 00 h 01, heure de Moscou, suivi de deux autres au Nouvel An et au Noël orthodoxe, soit neuf jours sans combats s'ils sont respectés — une première depuis 2022, dont le pape Léon XIV s'est dit dimanche plein d'espoir.",
+      "source": "France 24 · Euronews, 20 déc. 2026",
+      "url": "https://www.france24.com/fr/europe/20261214-la-russie-annonce-neuf-jours-de-tr%C3%AAves-en-ukraine-pendant-les-f%C3%AAtes",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Action ut singuli",
-    "subtitle": "Droit des sociétés · Article 1843-5 du code civil · Articles L. 225-252 et R. 225-169 s. du code de commerce",
-    "defShort": "Action en responsabilité exercée par un ou plusieurs associés, au nom et pour le compte de la société, contre les dirigeants dont la faute a causé un préjudice à la société elle-même : l'associé agit, mais c'est la société qui reçoit les dommages-intérêts.",
+    "term": "Petite rétroactivité",
+    "subtitle": "Droit fiscal · Art. 12 du CGI · Art. 16 DDHC",
+    "defShort": "Faculté pour une loi de finances votée en fin d'année de s'appliquer aux revenus de l'année même de son adoption, sans être regardée comme rétroactive, parce que le fait générateur de l'impôt sur le revenu n'intervient qu'au 31 décembre.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "Lorsque les dirigeants commettent une faute de gestion, l'action en réparation du préjudice social appartient d'abord à la société, agissant par ses représentants légaux : c'est l'action sociale ut universi. Mais ceux-là mêmes qui devraient l'exercer sont souvent les fautifs. L'action ut singuli permet alors à un associé de se substituer aux organes défaillants et d'exercer, à titre individuel, l'action sociale. Elle se distingue nettement de l'action individuelle, par laquelle l'associé demande réparation d'un préjudice personnel, distinct de celui de la société — et non d'un simple préjudice par ricochet, comme la dépréciation de ses titres."
+        "body": "L'impôt sur le revenu est dû « chaque année à raison des bénéfices ou revenus que le contribuable réalise ou dont il dispose au cours de la même année » (art. 12 CGI). Le fait générateur n'étant constitué qu'à la clôture de l'année, une loi de finances promulguée fin décembre peut modifier l'imposition de revenus perçus depuis janvier : formellement, aucune situation n'est encore acquise. C'est la « petite rétroactivité », par opposition à la « grande », qui atteint des années déjà closes ou des impositions déjà établies."
       },
       {
         "h": "Fondement",
-        "body": "L'article 1843-5 du code civil ouvre l'action à tout associé, individuellement, dans toutes les sociétés, civiles ou commerciales. Les textes spéciaux la reprennent pour la SARL (art. L. 223-22 C. com.) et pour la société anonyme (art. L. 225-252), où les actionnaires peuvent aussi se grouper pour agir selon les modalités des articles R. 225-169 et suivants. Le dispositif est d'ordre public : est réputée non écrite toute clause qui subordonne l'exercice de l'action à l'avis préalable ou à l'autorisation de l'assemblée, ou qui comporte par avance renonciation à son exercice, et aucune décision de l'assemblée ne peut avoir pour effet d'éteindre l'action en responsabilité contre les dirigeants pour faute commise dans l'accomplissement de leur mandat."
+        "body": "La non-rétroactivité n'a valeur constitutionnelle qu'en matière répressive (art. 8 DDHC) : le législateur fiscal peut donc, en principe, rétroagir. Mais depuis la décision n° 2013-682 DC du 19 décembre 2013, le Conseil constitutionnel déduit de l'article 16 DDHC qu'il ne peut, sans motif d'intérêt général suffisant, ni porter atteinte aux situations légalement acquises, ni remettre en cause les effets qui peuvent légitimement être attendus de telles situations. La petite rétroactivité reste ainsi admise, mais n'est plus un blanc-seing."
       },
       {
-        "h": "Régime",
-        "body": "Le demandeur doit avoir la qualité d'associé lors de l'introduction de l'instance et la conserver jusqu'à son terme. La société doit être mise en cause, par l'intermédiaire de ses représentants légaux, puisque la condamnation est prononcée à son profit : l'associé n'en retire aucun avantage direct, sinon la reconstitution du patrimoine social. L'action obéit au régime de l'action sociale qu'elle relaie, notamment à sa prescription — triennale dans les sociétés anonymes et les SARL, à compter du fait dommageable ou, s'il a été dissimulé, de sa révélation."
+        "h": "Cas visés",
+        "body": "Le contrôle se resserre lorsque le contribuable a fait un choix déterminé par la loi alors en vigueur : engagement de conservation de titres, investissement conditionné à un avantage fiscal pour une durée fixée, ou opération dont l'imposition dépend d'un régime connu au jour où elle a été conclue. Le plafonnement, par la loi de finances pour 2027, de l'exonération d'indemnités de rupture négociées et signées en 2026 pose exactement cette question — d'où la saisine annoncée par le Premier ministre lui-même."
       },
       {
         "h": "Portée",
-        "body": "Arme des minoritaires, l'action ut singuli reste d'un usage limité : l'associé avance les frais d'une procédure dont le bénéfice revient à la société, ce qui en fait davantage un instrument de pression qu'une voie de réparation. Elle n'en demeure pas moins le principal contrepoids à la mainmise des majoritaires sur l'action sociale, et un point de vigilance pour le praticien, qui doit choisir avec précision entre action sociale et action individuelle selon la nature du préjudice invoqué : l'erreur de qualification se paie par l'irrecevabilité."
+        "body": "La notion déplace le débat de la technique (date du fait générateur) vers la sécurité juridique (attentes légitimes). Elle se double d'un contrôle conventionnel au titre de l'article 1er du Premier protocole additionnel à la Convention EDH, devant lequel une créance fiscale ou un avantage escompté peut constituer un « bien ». En pratique, l'avocat fiscaliste ne plaide plus la rétroactivité en soi, mais l'atteinte disproportionnée à une espérance légitime née de la loi antérieure."
       }
     ],
-    "seeAlso": "Voir aussi — action sociale ut universi · action individuelle de l'associé (préjudice personnel et distinct) · abus de majorité · expertise de gestion (art. L. 225-231 C. com.) · faute séparable des fonctions · quitus"
+    "seeAlso": "Voir aussi — validation législative · sécurité juridique (art. 16 DDHC) · espérance légitime (art. 1er Prot. 1 Conv. EDH) · fait générateur de l'impôt · rescrit fiscal"
   },
-  "date": "2026-12-18",
-  "dateShort": "18 déc.",
-  "slot": "midi",
+  "date": "2026-12-21",
+  "dateShort": "21 déc.",
+  "slot": "matin",
   "astro": {
-    "n": 107,
-    "title": "Compter peu, c'est mesurer flou",
-    "subtitle": "Pourquoi un décompte de quelques objets porte une fourchette large, et ce qu'on peut tout de même affirmer",
+    "n": 108,
+    "title": "Deux incertitudes qui ne s'additionnent pas",
+    "subtitle": "Le hasard et l'erreur systématique dans un même résultat, et pourquoi la plus grande commande tout",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Le hasard du tirage",
-        "body": "Un relevé du ciel (jour 65) ne couvre qu'une portion du ciel. Refaire le même relevé ailleurs, avec les mêmes instruments, ne donnerait pas exactement le même nombre d'objets de transition (jour 99) : par pur hasard, on en trouverait un peu plus ici, un peu moins là. Cette fluctuation, qui tient seulement au fait qu'on compte un petit nombre d'objets rares, s'appelle le bruit de comptage. Elle existe même avec un instrument parfait et un dépouillement sans faute : c'est la part d'incertitude que le seul nombre d'objets impose."
+        "h": "Deux familles d'incertitude",
+        "body": "Un résultat comme le cycle de service (jour 101) porte deux sortes d'incertitude. La première tient au hasard : c'est le bruit de comptage (jour 107), et plus généralement toute incertitude statistique, c'est-à-dire celle qui vient de la taille limitée de l'échantillon et diminue quand on accumule des données. La seconde est l'erreur systématique (jour 64) : un biais qui pousse toujours dans le même sens, comme une correction de complétude (jour 105) mal calibrée. Celle-là ne diminue pas quand on compte davantage ; elle se réduit seulement en améliorant la méthode."
       },
       {
-        "h": "Petit nombre, grande incertitude",
-        "body": "Ce bruit pèse d'autant plus que le décompte est faible. Pour fixer les idées : sur une centaine d'objets, la fourchette (jour 106) usuelle représente environ un dixième du nombre trouvé ; sur une dizaine, environ un tiers ; sur deux ou trois, plus de la moitié du nombre lui-même. Or les objets de transition repérés jusqu'ici se comptent sur les doigts (jour 100). Le cycle de service (jour 101), qui rapporte leur nombre à celui des petits points rouges (jour 88), hérite donc d'une barre d'erreur très large — avant même d'y ajouter l'incertitude de la correction de complétude (jour 105)."
+        "h": "Pourquoi le total est plus petit que la somme",
+        "body": "Quand ces deux incertitudes sont indépendantes, l'une ne dit rien de l'autre. Il est donc peu probable qu'elles jouent toutes deux à plein et dans le même sens : le plus souvent, l'une compense en partie l'autre. Les astronomes les combinent par une règle qui en tient compte, et l'incertitude totale est inférieure à leur simple somme. Pour fixer les idées : une incertitude de trois et une autre de quatre donnent ensemble cinq, et non sept. Additionner bout à bout reviendrait à supposer le pire à chaque fois, ce qui grossirait la barre d'erreur (jour 106) sans raison."
       },
       {
-        "h": "Ce qu'on peut dire, et ce qu'on ne peut pas",
-        "body": "Une fourchette large n'est pas un résultat vide. Si elle va, par exemple, d'un millième à un vingtième de la vie d'une étoile-trou noir (jour 97), elle exclut déjà deux récits : une transition instantanée, qu'on n'aurait jamais surprise, et une transition qui occuperait l'essentiel de cette vie, qu'on surprendrait partout. Ce qu'elle ne permet pas, c'est de choisir entre les scénarios situés à l'intérieur. Pour resserrer la barre, une seule voie : compter davantage d'objets, donc élargir les relevés."
+        "h": "La plus grande des deux décide",
+        "body": "Cette règle a une conséquence pratique. Si l'une des incertitudes est nettement plus grande que l'autre, la plus petite ne pèse presque rien dans le total : une incertitude de dix et une autre de deux donnent à peine plus de dix. Pour les petits points rouges (jour 88), c'est aujourd'hui le bruit de comptage qui domine. Affiner la correction de complétude ne resserrerait guère la fourchette ; compter davantage d'objets, si. Le jour où les relevés seront assez vastes, l'ordre s'inversera, et c'est la méthode qu'il faudra améliorer."
       }
     ],
     "keyTerms": [
       {
-        "term": "Bruit de comptage",
-        "def": "Fluctuation d'un décompte due au seul hasard de l'échantillon ; elle pèse d'autant plus, en proportion, que le nombre d'objets comptés est faible."
+        "term": "Incertitude statistique",
+        "def": "Part de l'incertitude d'une mesure qui tient au hasard de l'échantillon ; elle diminue quand on accumule davantage de données, contrairement à l'erreur systématique."
+      },
+      {
+        "term": "Combinaison des incertitudes",
+        "def": "Règle par laquelle des incertitudes indépendantes se cumulent en un total inférieur à leur somme, dominé par la plus grande d'entre elles."
       }
     ],
-    "recap": "Un décompte de quelques objets porte une fourchette large qu'aucun instrument ne réduit ; elle écarte déjà les scénarios extrêmes, et seuls des relevés plus vastes la resserreront.",
-    "next": "Demain — deux sources d'incertitude dans un même résultat : le hasard du décompte et l'erreur systématique, et pourquoi elles ne s'additionnent pas comme on le croit."
+    "recap": "Le hasard et l'erreur systématique se combinent en un total moindre que leur somme, et c'est la plus grande des deux qui fixe la largeur de la fourchette — donc l'effort qui vaut la peine.",
+    "next": "Demain — combien d'objets de transition faudrait-il compter pour trancher entre les scénarios de l'étoile-trou noir ?"
   }
 }

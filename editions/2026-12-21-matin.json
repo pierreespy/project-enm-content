@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Attentat de la basilique Notre-Dame de Nice : la cour d'assises spécialement composée de Paris confirme en appel la perpétuité réelle contre Brahim Aouissaoui",
+    "dek": "Statuant en appel le 18 décembre, moins de trois heures après la clôture des débats, la cour reprend la peine prononcée en première instance en février 2025 et requise de nouveau par l'accusation, en retenant l'extrême gravité des faits — trois personnes tuées le 29 octobre 2020 —, la dangerosité de l'accusé et un risque de réitération très élevé lié à une position idéologique rigide. Son avocat, Me Romain Ruiz, annonce un pourvoi en cassation pour faire juger la conformité de cette peine de sûreté au droit européen.",
+    "source": "Cour d'assises spécialement composée d'appel de Paris, 18 déc. 2026 · CNews",
+    "url": "https://www.cnews.fr/faits-divers/2026-12-18/attentat-la-basilique-notre-dame-de-nice-brahim-aouissaoui-condamne-la"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Budget 2027 : adoptés le 18 décembre au terme des 49.3, le PLF et le PLFSS partent au Conseil constitutionnel, saisi notamment de l'imposition rétroactive des indemnités de rupture versées en 2026",
+      "summary": "Sébastien Lecornu a annoncé qu'il saisirait lui-même les Sages du plafonnement à un PASS de l'exonération des indemnités de rupture, applicable à des ruptures signées avant l'entrée en vigueur du texte, tandis que les députés Ensemble pour la République visent l'article 82 qui résilie par anticipation les contrats d'achat photovoltaïques de 2006-2010, et que des sénateurs LR et centristes contestent aussi la réforme des meublés et plusieurs « cavaliers » — la promulgation restant suspendue à une décision attendue avant le 31 décembre.",
+      "source": "NosParlementaires, 20 déc. 2026",
+      "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Contrat à durée déterminée entre professionnels : la clause de résiliation anticipée réservée à une seule partie n'est pas une condition potestative (Cass. com., 9 déc. 2026, n° 24-18.179, F-B)",
+      "summary": "Saisie par un loueur de véhicule industriel avec chauffeur dont le client avait mis fin au contrat d'un an moyennant un mois de préavis, la chambre commerciale rejette le pourvoi : la faculté de résiliation n'affecte que la durée du lien contractuel, non l'existence même de l'obligation, et échappe donc à la nullité de l'article 1304-2 du code civil — solution déjà rendue sans publicité en 2021, désormais publiée au Bulletin.",
+      "source": "Cass. com., 9 déc. 2026, n° 24-18.179 · Kohen Avocats",
+      "url": "https://kohenavocats.fr/2026/12/09/resiliation-anticipee-contrat-duree-determinee-condition-potestative-chambre-commerciale-9-decembre-2026/",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« Chronique de droit des entreprises en difficulté (automne 2026) : défaillances record, réforme en vue » : Georges Teboul fait le point pour Dalloz actualité",
+      "summary": "Sur fond de défaillances d'entreprises toujours en hausse, la chronique passe en revue les arrêts récents de la Cour de cassation sur la procédure, la fixation des créances et le sort des contrats en cours, avant d'annoncer la réforme engagée pour transposer la directive européenne dite « Insolvency III ».",
+      "source": "Dalloz actualité, 18 déc. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/chronique-de-droit-des-entreprises-en-difficulte-automne-2026-defaillances-record-reforme-en-v",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "21 décembre 1958 : le général de Gaulle est élu premier président de la Ve République par un collège de quelque 80 000 grands électeurs",
+      "summary": "Élu au premier tour avec environ 78,5 % des suffrages face au communiste Georges Marchand et à l'universitaire Albert Châtelet, il est le seul président désigné selon la procédure initiale de l'article 6 de la Constitution — un collège de parlementaires, conseillers généraux et délégués des conseils municipaux —, que la révision de 1962 remplacera par l'élection au suffrage universel direct.",
+      "source": "Wikipédia — Élection présidentielle française de 1958",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1958",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Congé de formation économique, sociale, environnementale et syndicale : le temps qui excède l'horaire habituel n'ouvre pas droit au paiement d'heures supplémentaires (Cass. soc., 16 déc. 2026, n° 24-22.098, publié)",
+      "summary": "La chambre sociale casse l'ordonnance de référé qui avait fait droit à la demande d'un salarié : si l'article L. 2145-10 du code du travail assimile la durée du congé à du temps de travail effectif, les heures de formation s'imputent sur l'horaire habituel et ne génèrent, au-delà, ni heures supplémentaires ni repos compensateur — un point à intégrer dans la gestion des absences des représentants du personnel et dans le chiffrage des demandes de rappel.",
+      "source": "Cass. soc., 16 déc. 2026, n° 24-22.098 · Voltaire Avocats",
+      "url": "https://www.voltaire-avocats.com/fr/conge-de-formation-economique-sociale-environnementale-et-syndicale-le-temps-excedant-lhoraire-habituel-nest-pas-assimile-a-du-temps-de-travail-effectif/",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Ukraine : à trois jours de la première des trois trêves des fêtes, Kiev et Moscou doivent encore en arrêter les modalités militaires",
+      "summary": "Annoncé par le ministère russe de la Défense et salué par Washington, le premier cessez-le-feu de 48 heures doit entrer en vigueur jeudi 24 décembre à 00 h 01, heure de Moscou, suivi de deux autres au Nouvel An et au Noël orthodoxe, soit neuf jours sans combats s'ils sont respectés — une première depuis 2022, dont le pape Léon XIV s'est dit dimanche plein d'espoir.",
+      "source": "France 24 · Euronews, 20 déc. 2026",
+      "url": "https://www.france24.com/fr/europe/20261214-la-russie-annonce-neuf-jours-de-tr%C3%AAves-en-ukraine-pendant-les-f%C3%AAtes",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Petite rétroactivité",
+    "subtitle": "Droit fiscal · Art. 12 du CGI · Art. 16 DDHC",
+    "defShort": "Faculté pour une loi de finances votée en fin d'année de s'appliquer aux revenus de l'année même de son adoption, sans être regardée comme rétroactive, parce que le fait générateur de l'impôt sur le revenu n'intervient qu'au 31 décembre.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "L'impôt sur le revenu est dû « chaque année à raison des bénéfices ou revenus que le contribuable réalise ou dont il dispose au cours de la même année » (art. 12 CGI). Le fait générateur n'étant constitué qu'à la clôture de l'année, une loi de finances promulguée fin décembre peut modifier l'imposition de revenus perçus depuis janvier : formellement, aucune situation n'est encore acquise. C'est la « petite rétroactivité », par opposition à la « grande », qui atteint des années déjà closes ou des impositions déjà établies."
+      },
+      {
+        "h": "Fondement",
+        "body": "La non-rétroactivité n'a valeur constitutionnelle qu'en matière répressive (art. 8 DDHC) : le législateur fiscal peut donc, en principe, rétroagir. Mais depuis la décision n° 2013-682 DC du 19 décembre 2013, le Conseil constitutionnel déduit de l'article 16 DDHC qu'il ne peut, sans motif d'intérêt général suffisant, ni porter atteinte aux situations légalement acquises, ni remettre en cause les effets qui peuvent légitimement être attendus de telles situations. La petite rétroactivité reste ainsi admise, mais n'est plus un blanc-seing."
+      },
+      {
+        "h": "Cas visés",
+        "body": "Le contrôle se resserre lorsque le contribuable a fait un choix déterminé par la loi alors en vigueur : engagement de conservation de titres, investissement conditionné à un avantage fiscal pour une durée fixée, ou opération dont l'imposition dépend d'un régime connu au jour où elle a été conclue. Le plafonnement, par la loi de finances pour 2027, de l'exonération d'indemnités de rupture négociées et signées en 2026 pose exactement cette question — d'où la saisine annoncée par le Premier ministre lui-même."
+      },
+      {
+        "h": "Portée",
+        "body": "La notion déplace le débat de la technique (date du fait générateur) vers la sécurité juridique (attentes légitimes). Elle se double d'un contrôle conventionnel au titre de l'article 1er du Premier protocole additionnel à la Convention EDH, devant lequel une créance fiscale ou un avantage escompté peut constituer un « bien ». En pratique, l'avocat fiscaliste ne plaide plus la rétroactivité en soi, mais l'atteinte disproportionnée à une espérance légitime née de la loi antérieure."
+      }
+    ],
+    "seeAlso": "Voir aussi — validation législative · sécurité juridique (art. 16 DDHC) · espérance légitime (art. 1er Prot. 1 Conv. EDH) · fait générateur de l'impôt · rescrit fiscal"
+  },
+  "date": "2026-12-21",
+  "dateShort": "21 déc.",
+  "slot": "matin"
+}
