@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-21",
-  "updatedSlot": "matin",
-  "count": 23,
+  "updatedSlot": "midi",
+  "count": 24,
   "editions": [
+    {
+      "date": "2026-12-21",
+      "slot": "midi",
+      "file": "editions/2026-12-21-midi.json",
+      "essentiel": "Projet d'attentat visant notamment des personnalités de La France insoumise : deux jeunes de 17 et 18 ans mis en examen pour association de malfaiteurs terroriste criminelle",
+      "term": "Entreprise individuelle terroriste",
+      "rubriques": [
+        "Micro-entrepreneurs : le décret n° 2026-1213 du 18 décembre 2026, publié au Journal officiel du 20 décembre, fixe les modalités du prélèvement direct des cotisations sociales par les plateformes numériques",
+        "Inéligibilité des « entrepreneurs de services municipaux » : le Conseil constitutionnel valide le 6° de l'article L. 231 du code électoral (déc. n° 2026-1239 QPC du 10 déc. 2026)",
+        "« Quand vient l'épreuve » : le Club des juristes recense l'ouvrage de Julien Jeanneney sur les juges constitutionnels face à l'érosion démocratique",
+        "21 décembre 1988 : l'explosion du vol Pan Am 103 au-dessus de Lockerbie fait 270 morts et ouvrira, douze ans plus tard, un procès écossais tenu… aux Pays-Bas",
+        "Assurance de responsabilité du sous-traitant : la garantie des dommages immatériels définie comme un « préjudice pécuniaire » ne couvre que les pertes financières (Cass. 3e civ., 26 nov. 2026, n° 25-11.337)",
+        "Ebola en RDC : en visite à Mabalako, au Nord-Kivu, le directeur général de l'OMS renouvelle son appel à des trêves d'au moins six mois dans l'est du pays"
+      ]
+    },
     {
       "date": "2026-12-21",
       "slot": "matin",

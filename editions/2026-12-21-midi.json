@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Projet d'attentat visant notamment des personnalités de La France insoumise : deux jeunes de 17 et 18 ans mis en examen pour association de malfaiteurs terroriste criminelle",
+    "dek": "Interpellés le 18 novembre par la DGSI dans une enquête ouverte par le parquet national antiterroriste le 17 septembre, les deux suspects, rattachés selon les enquêteurs à la « mouvance du nihilisme violent », auraient notamment envisagé d'envoyer au siège parisien du parti des enveloppes contenant de la ricine. Le procureur Olivier Christen juge que le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », sans cible réellement arrêtée ; le plus jeune est également poursuivi pour violence avec usage d'une arme.",
+    "source": "Parquet national antiterroriste · franceinfo, 21 déc. 2026",
+    "url": "https://www.franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Micro-entrepreneurs : le décret n° 2026-1213 du 18 décembre 2026, publié au Journal officiel du 20 décembre, fixe les modalités du prélèvement direct des cotisations sociales par les plateformes numériques",
+      "summary": "Applicable au chiffre d'affaires réalisé à compter du 1er janvier 2027, le texte impose aux opérateurs de plateforme de calculer les cotisations au taux communiqué par l'Urssaf, de les retenir sur chaque versement et de les reverser mensuellement — le précompte valant paiement pour le micro-entrepreneur, qui reste tenu de déclarer ses recettes réalisées hors plateforme.",
+      "source": "Décret n° 2026-1213 du 18 déc. 2026, JORF n° 0297 du 20 déc. 2026",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Inéligibilité des « entrepreneurs de services municipaux » : le Conseil constitutionnel valide le 6° de l'article L. 231 du code électoral (déc. n° 2026-1239 QPC du 10 déc. 2026)",
+      "summary": "Saisi sur renvoi du Conseil d'État d'une question née d'une élection municipale à Val-d'Isère, le Conseil écarte notamment le grief tiré de la liberté d'entreprendre, la disposition ne privant ni ne restreignant la possibilité d'exercer l'activité, et refuse de requalifier cette cause d'inéligibilité en simple incompatibilité comme le soutenait l'élu.",
+      "source": "Cons. const., déc. n° 2026-1239 QPC du 10 déc. 2026 · Maire-info",
+      "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261239QPC.htm",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« Quand vient l'épreuve » : le Club des juristes recense l'ouvrage de Julien Jeanneney sur les juges constitutionnels face à l'érosion démocratique",
+      "summary": "Paru chez Dalloz, l'essai du professeur strasbourgeois examine, à partir des expériences sud-africaine, espagnole, indienne, israélienne, italienne et américaine, le dilemme du juge constitutionnel confronté à un pouvoir qui s'en prend aux contre-pouvoirs : résister au risque d'être contourné ou neutralisé, ou composer au risque de légitimer.",
+      "source": "Le Club des juristes, 18 déc. 2026",
+      "url": "https://www.leclubdesjuristes.com/en-bref/quand-vient-lepreuve-julien-jeanneney-19185/",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "21 décembre 1988 : l'explosion du vol Pan Am 103 au-dessus de Lockerbie fait 270 morts et ouvrira, douze ans plus tard, un procès écossais tenu… aux Pays-Bas",
+      "summary": "Faute d'accord sur l'extradition des deux suspects libyens, l'attentat sera jugé à partir de mai 2000 par une cour écossaise siégeant sans jury sur l'ancienne base de Camp Zeist, près d'Utrecht, en vertu d'un accord entre le Royaume-Uni et les Pays-Bas — expérience inédite d'une juridiction nationale délocalisée, qui condamnera Abdelbaset al-Megrahi et acquittera Lamin Fhimah le 31 janvier 2001.",
+      "source": "Wikipédia — Attentat de Lockerbie",
+      "url": "https://fr.wikipedia.org/wiki/Attentat_de_Lockerbie",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Assurance de responsabilité du sous-traitant : la garantie des dommages immatériels définie comme un « préjudice pécuniaire » ne couvre que les pertes financières (Cass. 3e civ., 26 nov. 2026, n° 25-11.337)",
+      "summary": "Dans un litige de construction opposant une SCI à l'assureur d'un sous-traitant en chauffage, la troisième chambre civile exclut le préjudice moral et le préjudice de jouissance, faute de traduire une perte financière, mais retient les frais de déplacement — d'où l'intérêt, avant d'assigner l'assureur, de confronter chaque poste de préjudice à la définition contractuelle des immatériels.",
+      "source": "Cass. 3e civ., 26 nov. 2026, n° 25-11.337 · Eurojuris",
+      "url": "https://www.eurojuris.fr/articles/prejudice-immateriel-contractuellement-circonscrit-perte-financiere-43858.htm",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Ebola en RDC : en visite à Mabalako, au Nord-Kivu, le directeur général de l'OMS renouvelle son appel à des trêves d'au moins six mois dans l'est du pays",
+      "summary": "Pour sa troisième visite depuis la déclaration de l'épidémie de virus Bundibugyo en mai, Tedros Adhanom Ghebreyesus a rappelé que les violences armées et les attaques contre les centres de soins entravent la riposte à l'épidémie d'Ebola la plus meurtrière qu'ait connue le pays, qui compte selon l'OMS plus de 13 500 cas confirmés et 6 800 décès au 18 décembre.",
+      "source": "Actualite.cd · ONU Info, 21 déc. 2026",
+      "url": "https://actualite.cd/2026/12/21/nord-kivu-face-ebola-et-aux-violences-armees-loms-demande-un-acces-humanitaire-sans",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Entreprise individuelle terroriste",
+    "subtitle": "Droit pénal spécial · Art. 421-2-6 du code pénal",
+    "defShort": "Délit-obstacle créé par la loi n° 2014-1353 du 13 novembre 2014 pour réprimer la préparation, par une personne agissant seule, d'un acte de terrorisme, lorsque cette préparation se manifeste par des actes matériels cumulatifs définis par la loi.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "L'association de malfaiteurs terroriste (art. 421-2-1 C. pén.) suppose un « groupement formé ou une entente établie » : elle ne permet pas d'appréhender l'individu isolé qui se prépare à frapper. L'article 421-2-6 comble ce vide en incriminant la préparation solitaire d'une infraction terroriste d'atteinte aux personnes ou de destruction dangereuse, dès lors qu'elle est intentionnellement en relation avec une entreprise individuelle ayant pour but de troubler gravement l'ordre public par l'intimidation ou la terreur. Peine encourue : dix ans d'emprisonnement et 150 000 € d'amende."
+      },
+      {
+        "h": "Éléments constitutifs",
+        "body": "Pour éviter de punir une simple intention, le texte exige une double matérialité. D'une part, un premier fait obligatoire : détenir, se procurer, tenter de se procurer ou fabriquer des objets ou substances de nature à créer un danger pour autrui. D'autre part, au moins un second fait parmi une liste limitative — notamment recueillir des renseignements sur des lieux ou des personnes permettant de mener une action, ou s'entraîner au maniement des armes, à la fabrication d'explosifs ou au pilotage. C'est ce cumul qui distingue le délit de la seule radicalisation."
+      },
+      {
+        "h": "Délit-obstacle",
+        "body": "Comme l'association de malfaiteurs, l'infraction se situe en amont de la tentative : il n'est pas requis que l'exécution ait commencé, ni même qu'une cible soit arrêtée. Elle constitue ainsi une exception notable au principe selon lequel les actes préparatoires ne sont pas punissables. Le Conseil constitutionnel a été saisi de sa conformité au principe de nécessité des délits et peines ; le contentieux porte essentiellement sur la caractérisation de l'intention terroriste à partir d'éléments matériels équivoques."
+      },
+      {
+        "h": "En pratique",
+        "body": "Le choix de qualification entre entreprise individuelle et association de malfaiteurs n'est pas neutre : dès que deux personnes au moins se sont concertées, c'est l'association de malfaiteurs qui s'impose, avec la possibilité d'une qualification criminelle lorsque le groupement prépare des atteintes aux personnes (art. 421-6 C. pén.). Le dossier des deux jeunes mis en examen pour un projet visant des responsables politiques et des médias en offre l'illustration : la pluralité d'auteurs exclut l'article 421-2-6."
+      }
+    ],
+    "seeAlso": "Voir aussi — association de malfaiteurs terroriste (art. 421-2-1 C. pén.) · délit-obstacle · actes préparatoires · commencement d'exécution · apologie du terrorisme (art. 421-2-5)"
+  },
+  "date": "2026-12-21",
+  "dateShort": "21 déc.",
+  "slot": "midi"
+}
