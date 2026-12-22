@@ -1,95 +1,95 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Explosion du port de Beyrouth : le juge Tarek Bitar rend son acte d'accusation, plus de six ans après le drame, et vise d'anciens hauts responsables politiques et militaires libanais",
-    "dek": "Rendu lundi 21 décembre, le document, long de plus de mille pages, écarte la thèse d'une explosion délibérée au profit d'une accumulation de fautes, selon les premiers extraits rapportés. Des mandats d'arrêt visent au moins dix hauts responsables de l'époque, dont l'ancien Premier ministre Hassan Diab ; l'ancien commandant de l'armée Jean Kahwaji a été arrêté. Le dossier revient désormais au Conseil de justice ; ni le texte intégral, ni la date d'une première audience n'étaient connus lundi.",
-    "source": "Reuters · Boursorama, 21 déc. 2026",
-    "url": "https://www.boursorama.com/actualite-economique/actualites/liban-un-acte-d-accusation-fleuve-et-des-arrestations-plus-de-six-ans-apres-l-explosion-du-port-de-beyrouth-160598684b9f3b99f765b96ffadcb257"
+    "title": "Mort de Diego Maradona : le tribunal de San Isidro rend cet après-midi son jugement contre six soignants, dont trois poursuivis pour homicide avec dol éventuel",
+    "dek": "La décision est attendue à midi en Argentine, 16 heures à Paris, au terme d'un second procès ouvert en avril, le premier ayant avorté en 2025. Le parquet a requis douze ans de prison contre le neurochirurgien Leopoldo Luque, dix ans contre la coordinatrice médicale Nancy Forlini et huit ans contre la psychiatre Agustina Cosachov, et de quatre à cinq ans contre les trois autres prévenus, poursuivis pour homicide involontaire. Tous contestent leur responsabilité ; un appel est possible et aucune incarcération immédiate n'est attendue.",
+    "source": "Boursorama · Le Quotidien, 22 déc. 2026",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/argentine-verdict-dans-le-proces-sur-les-circonstances-de-la-mort-de-maradona-en-2020-404e736dba8d6b8f8f4aef9a60d55b10"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Avoirs criminels : la loi n° 2026-1185 du 16 décembre 2026, publiée au Journal officiel du 17 décembre, renforce les moyens de l'AGRASC et permet de vendre avant jugement des crypto-actifs saisis",
-      "summary": "Issue d'une proposition du sénateur Antoine Lefèvre, la loi rend, selon les premiers commentaires, la décision de vente ou de remise à l'agence exécutoire malgré le recours, sauf demande de suspension formée en même temps que lui, crée un fichier des peines de confiscation et facilite l'exercice des missions d'expert judiciaire — certaines dispositions attendant un décret, au plus tard six mois après la promulgation.",
-      "source": "Loi n° 2026-1185 du 16 déc. 2026, JORF n° 0294 du 17 déc. 2026",
-      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/17/0294",
+      "title": "Fin de contrat : le décret n° 2026-1214 du 21 décembre 2026, publié ce mardi au Journal officiel, confie à France Travail la mise à disposition de l'attestation employeur à compter du 1er juillet 2027",
+      "summary": "Rebaptisée « document d'assurance chômage », l'attestation sera, selon les premiers commentaires, mise en ligne par France Travail à partir des données transmises par l'employeur, qui en reste responsable ; jusqu'au 30 juin 2027, et au-delà en cas de données incomplètes ou de dispense de déclaration de fin de contrat, il lui revient toujours de la remettre au salarié.",
+      "source": "Décret n° 2026-1214 du 21 déc. 2026, JORF n° 0298 du 22 déc. 2026 · Démarches administratives",
+      "url": "https://demarchesadministratives.fr/actualites/attestation-employeur-france-travail-la-transmettra-directement-aux-salaries-en-2027",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Legs d'actions : le légataire ne devient actionnaire de la société anonyme qu'à la date où celle-ci inscrit les titres à son nom (Cass. com., 16 déc. 2026, n° 25-19.918, publié)",
-      "summary": "Combinant l'article 1014 du code civil et l'article L. 228-1, alinéa 9, du code de commerce, la chambre commerciale distingue le droit sur la chose léguée, né du décès, de la qualité d'actionnaire, qui dépend de l'inscription en compte ; elle casse partiellement l'arrêt de la cour d'appel de Paris du 19 juin 2025, dans un litige portant sur 27 323 actions et sur une assemblée générale de 2017.",
-      "source": "Cass. com., 16 déc. 2026, n° 25-19.918 · Kohen Avocats",
-      "url": "https://kohenavocats.com/jurisprudence/cour-de-cassation/2026-12-16-25-19-918/",
+      "title": "Préjudice écologique : le juge pénal choisit souverainement sa méthode d'évaluation et n'a pas à désigner les projets que financeront les dommages et intérêts (Cass. crim., 15 déc. 2026, n° 25-82.752, publié)",
+      "summary": "Dans une affaire de pollution d'un ruisseau qui avait depuis recouvré ses fonctions écologiques, rendant sans objet la réparation en nature, la chambre criminelle rejette le pourvoi : elle approuve une méthode fondée sur des paramètres objectifs et scientifiques, et juge que les magistrats n'ont pas à rappeler l'affectation légale des sommes prévue à l'article 1249 du code civil.",
+      "source": "Cass. crim., 15 déc. 2026, n° 25-82.752 · Actu-Environnement",
+      "url": "https://www.actu-environnement.com/ae/news/prejudice-ecologique-evaluation-affectation-cassation-48954.php4",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Élection présidentielle : quand le juge et le politique se disputent le dernier mot » : Bertrand Mathieu analyse pour Actu-Juridique les projets de contournement des décisions du Conseil constitutionnel",
-      "summary": "Plusieurs candidats proposent d'inscrire dans la Constitution un mécanisme permettant, sous conditions, de surmonter une décision des Sages : sans prendre parti sur ces réformes, le constitutionnaliste cherche à expliquer les raisons qui les motivent et pose la question de savoir qui, dans une démocratie libérale, doit avoir le dernier mot.",
-      "source": "Actu-Juridique, 18 déc. 2026",
-      "url": "https://www.actu-juridique.fr/constitutionnel/election-presidentielle-quand-le-juge-et-le-politique-se-disputent-le-dernier-mot/",
+      "title": "« Les poursuites françaises contre Bassam Al Hassan pour les crimes internationaux commis en Syrie » : le Club des juristes explique pourquoi la compétence de Paris ne repose pas sur la compétence universelle",
+      "summary": "Faute de résidence habituelle en France de l'ancien général, remis par le Liban et mis en examen début décembre pour complicité de crimes contre l'humanité et de crimes de guerre, l'article 689-11 du code de procédure pénale était inapplicable ; c'est la nationalité d'une victime franco-syrienne qui fonde les poursuites, au titre de la compétence personnelle passive de l'article 113-7 du code pénal.",
+      "source": "Le Club des juristes, déc. 2026",
+      "url": "https://www.leclubdesjuristes.com/international/les-poursuites-francaises-contre-bassam-al-hassan-pour-les-crimes-internationaux-commis-en-syrie-19205/",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "22 décembre 1894 : le conseil de guerre de Paris condamne le capitaine Alfred Dreyfus à la déportation perpétuelle, au vu d'un « dossier secret » que la défense n'a jamais vu",
-      "summary": "Transmises aux juges militaires sous pli scellé par la Section de statistique, à l'insu de l'accusé et de son avocat Edgar Demange, ces pièces font du procès un cas d'école de violation du contradictoire ; il faudra attendre l'arrêt des chambres réunies de la Cour de cassation du 12 juillet 1906, rendu sans renvoi, pour que l'innocence du capitaine soit reconnue.",
-      "source": "Ministère de la Justice — L'affaire Dreyfus",
-      "url": "https://www.justice.gouv.fr/actualites/actualite/laffaire-dreyfus",
+      "title": "22 décembre 1789 : en créant les administrations de département, l'Assemblée constituante interdit au pouvoir judiciaire de troubler leurs fonctions",
+      "summary": "Sanctionné par le roi en janvier 1790, le décret relatif aux assemblées primaires et administratives pose le cadre des départements, dont le nombre sera ensuite fixé à 83 ; quelques mois avant la loi des 16 et 24 août 1790, il énonce déjà la règle qui nourrira la séparation des autorités administratives et judiciaires.",
+      "source": "Légifrance — Loi du 22 décembre 1789",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000331915/2026-10-20",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "TVA et aviation d'affaires : réserver ses vols aux sociétés du groupe n'exclut pas, à soi seul, la qualification de transport de voyageurs (CE, 14 déc. 2026, n° 503203)",
-      "summary": "Au nom de la neutralité de la TVA, le Conseil d'État censure la cour d'appel qui s'était arrêtée à ce circuit fermé ; mais, selon les premiers commentaires, prétendre au taux de 10 % ou à l'exonération des vols internationaux suppose une véritable offre de transport maîtrisée par le prestataire — d'où l'intérêt de détailler les trajets dans les contrats et factures, la simple mise à disposition d'un appareil avec équipage restant taxée à 20 %.",
-      "source": "CE, 9e et 10e ch., 14 déc. 2026, n° 503203 · JurisMétiers",
-      "url": "https://jurismetiers.fr/aviation-daffaires-intragroupe-quel-taux-de-tva/",
+      "title": "Audiences sur intérêts civils : au plus tard le 1er janvier 2027, le renvoi devant le juge pénal emprunte à la procédure civile orale ses échanges d'écritures et sa radiation",
+      "summary": "Issue de l'article 7 de la loi n° 2026-651 du 23 juillet 2026, la réforme permettra, selon les commentaires d'avocats, de fixer un calendrier d'échanges, d'écarter des pièces tardives et de radier l'affaire en cas de défaut de diligence — d'où l'intérêt, côté partie civile, de chiffrer et de documenter ses demandes dès le renvoi, qui reste de droit lorsqu'elle le sollicite.",
+      "source": "Loi n° 2026-651 du 23 juill. 2026, art. 7 · Village de la justice",
+      "url": "https://www.village-justice.com/articles/procedure-sur-interets-civils-legislateur-civilise-procedure-juge-reparation,59399.html",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "ONU : faute d'accord sur le successeur d'António Guterres, le Conseil de sécurité recommande Catherine Pollard pour un intérim de deux mois",
-      "summary": "Après onze tours de consultations infructueux, le Conseil a adopté lundi la résolution 2846, qui confierait la direction de l'organisation à la Guyanienne, actuelle secrétaire générale adjointe chargée de la gestion, du 1er janvier au 28 février 2027, sans possibilité d'être retenue pour le poste définitif ; l'Assemblée générale doit encore se prononcer.",
-      "source": "ONU Info, 21 déc. 2026",
-      "url": "https://news.un.org/fr/story/2026/12/1160050",
+      "title": "Liban : à Beyrouth, Emmanuel Macron vient soutenir le président Joseph Aoun et préparer l'après-Finul, dont le retrait progressif doit commencer le 31 décembre",
+      "summary": "Au second jour de sa visite, après un passage lundi auprès des Casques bleus français à Deir Kifa, le chef de l'État met en garde contre un « vide sécuritaire » et appelle de nouveau le Hezbollah à rendre les armes et Israël à se retirer ; un entretien avec son homologue libanais était prévu en milieu de journée.",
+      "source": "AFP · Boursorama, 22 déc. 2026",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Compensation des dettes connexes",
-    "subtitle": "Droit des obligations · Procédures collectives · Art. 1348-1 C. civ. · Art. L. 622-7 C. com.",
-    "defShort": "Extinction réciproque de deux dettes unies par un lien étroit, que le juge ne peut refuser au seul motif que l'une d'elles n'est pas liquide ou exigible, et qui survit à l'ouverture de la procédure collective de l'une des parties.",
+    "term": "Dol éventuel",
+    "subtitle": "Droit pénal général · Droit comparé · Art. 121-3 et 223-1 C. pén.",
+    "defShort": "État d'esprit de celui qui, sans rechercher le dommage, en envisage la réalisation comme possible et agit malgré tout en l'acceptant. Plusieurs droits étrangers l'assimilent à l'intention ; le droit français le rattache en principe à la faute non intentionnelle.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "La compensation légale suppose des obligations fongibles, certaines, liquides et exigibles (art. 1347-1 C. civ.). La connexité assouplit ces exigences : lorsque les dettes sont connexes, le juge ne peut écarter la compensation au seul motif que l'une d'elles ne serait pas liquide ou exigible. La créance invoquée doit en revanche rester certaine en son principe. La compensation est alors réputée s'être produite au jour de l'exigibilité de la première des deux dettes (art. 1348-1, al. 2)."
+        "body": "Le dol éventuel (dolus eventualis) occupe la frontière entre l'intention et l'imprudence. L'auteur ne veut pas le résultat, à la différence du dol direct ; mais il l'a prévu et s'en accommode, à la différence de la négligence consciente, où il compte sur le fait que le dommage ne se produira pas. Toute la difficulté est probatoire : l'acceptation du risque se déduit des circonstances, notamment de la probabilité du dommage et de la gravité du manquement."
       },
       {
-        "h": "Fondement",
-        "body": "D'origine prétorienne, le mécanisme a été consacré dans le code civil par l'ordonnance du 10 février 2016. La connexité est caractérisée d'abord lorsque les dettes réciproques naissent d'un même contrat : prix d'un marché et indemnité pour malfaçons, par exemple. La jurisprudence l'admet aussi entre créances issues de conventions distinctes, lorsqu'elles s'inscrivent dans un ensemble contractuel unique servant de cadre général aux relations d'affaires. Un simple courant d'affaires entre les parties n'y suffit pas."
+        "h": "À l'étranger",
+        "body": "Le code pénal suisse en donne une définition légale : agit déjà intentionnellement celui qui « tient pour possible la réalisation de l'infraction et l'accepte au cas où celle-ci se produirait » (art. 12, al. 2). Le droit allemand l'admet également, en jurisprudence. En Argentine, c'est sous cette qualification que trois soignants de Diego Maradona sont jugés : l'accusation soutient qu'ils avaient conscience du risque de décès et l'ont accepté, quand les trois autres répondent d'un homicide involontaire."
       },
       {
-        "h": "En procédure collective",
-        "body": "C'est là que la notion prend toute sa valeur. Le jugement d'ouverture interdit de payer les créances antérieures, « à l'exception du paiement par compensation de créances connexes » (art. L. 622-7 C. com.). Le créancier qui doit lui-même une somme au débiteur échappe ainsi, à due concurrence, au concours avec les autres : la connexité joue pour lui le rôle d'une garantie, sans avoir été stipulée comme telle."
+        "h": "En droit français",
+        "body": "Le meurtre suppose la volonté de donner la mort (art. 221-1 C. pén.) : avoir accepté le risque de tuer n'y suffit pas. Le code pénal de 1992 a cependant prévu un palier intermédiaire, la violation manifestement délibérée d'une obligation particulière de prudence ou de sécurité. Elle aggrave l'homicide involontaire, puni alors de cinq ans d'emprisonnement et 75 000 € d'amende au lieu de trois ans et 45 000 € (art. 221-6), et fonde, même sans dommage, le délit de risques causés à autrui (art. 223-1)."
       },
       {
         "h": "Le piège",
-        "body": "La connexité ne dispense pas de déclarer sa créance. La chambre commerciale juge que le créancier antérieur ne peut opposer la compensation que s'il a déclaré sa propre créance au passif : à défaut de déclaration ou de relevé de forclusion, celle-ci est inopposable à la procédure. Réflexe pratique : déclarer dans les délais, en mentionnant l'exception de compensation, même lorsque l'on s'estime débiteur net."
+        "body": "Ne pas confondre dol éventuel et dol indéterminé. Dans le second, l'auteur veut porter atteinte à autrui sans en avoir mesuré l'étendue : l'intention existe, et il répond en principe du résultat effectivement produit. Dans le premier, il ne veut aucune atteinte. La mise en danger délibérée n'est pas non plus un exact synonyme : elle exige la violation d'une obligation particulière prévue par la loi ou le règlement, condition étrangère au dol éventuel."
       }
     ],
-    "seeAlso": "Voir aussi — compensation légale (art. 1347 C. civ.) · compensation judiciaire (art. 1348) · opposabilité au cessionnaire (art. 1324) · exception d'inexécution (art. 1219) · relevé de forclusion (art. L. 622-26 C. com.)"
+    "seeAlso": "Voir aussi — dol général et dol spécial · dol indéterminé · dol dépassé ou praeterintentionnel (art. 222-7 C. pén.) · faute caractérisée (art. 121-3, al. 4) · risques causés à autrui (art. 223-1)"
   },
   "date": "2026-12-22",
   "dateShort": "22 déc.",
-  "slot": "matin",
+  "slot": "midi",
   "astro": {
     "n": 109,
     "title": "Combien d'objets faut-il compter ?",

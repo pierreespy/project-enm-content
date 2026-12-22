@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-22",
-  "updatedSlot": "matin",
-  "count": 23,
+  "updatedSlot": "midi",
+  "count": 24,
   "editions": [
+    {
+      "date": "2026-12-22",
+      "slot": "midi",
+      "file": "editions/2026-12-22-midi.json",
+      "essentiel": "Mort de Diego Maradona : le tribunal de San Isidro rend cet après-midi son jugement contre six soignants, dont trois poursuivis pour homicide avec dol éventuel",
+      "term": "Dol éventuel",
+      "rubriques": [
+        "Fin de contrat : le décret n° 2026-1214 du 21 décembre 2026, publié ce mardi au Journal officiel, confie à France Travail la mise à disposition de l'attestation employeur à compter du 1er juillet 2027",
+        "Préjudice écologique : le juge pénal choisit souverainement sa méthode d'évaluation et n'a pas à désigner les projets que financeront les dommages et intérêts (Cass. crim., 15 déc. 2026, n° 25-82.752, publié)",
+        "« Les poursuites françaises contre Bassam Al Hassan pour les crimes internationaux commis en Syrie » : le Club des juristes explique pourquoi la compétence de Paris ne repose pas sur la compétence universelle",
+        "22 décembre 1789 : en créant les administrations de département, l'Assemblée constituante interdit au pouvoir judiciaire de troubler leurs fonctions",
+        "Audiences sur intérêts civils : au plus tard le 1er janvier 2027, le renvoi devant le juge pénal emprunte à la procédure civile orale ses échanges d'écritures et sa radiation",
+        "Liban : à Beyrouth, Emmanuel Macron vient soutenir le président Joseph Aoun et préparer l'après-Finul, dont le retrait progressif doit commencer le 31 décembre"
+      ]
+    },
     {
       "date": "2026-12-22",
       "slot": "matin",
