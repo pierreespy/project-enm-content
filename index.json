@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-21",
-  "updatedSlot": "midi",
-  "count": 24,
+  "updated": "2026-12-22",
+  "updatedSlot": "matin",
+  "count": 23,
   "editions": [
+    {
+      "date": "2026-12-22",
+      "slot": "matin",
+      "file": "editions/2026-12-22-matin.json",
+      "essentiel": "Explosion du port de Beyrouth : le juge Tarek Bitar rend son acte d'accusation, plus de six ans après le drame, et vise d'anciens hauts responsables politiques et militaires libanais",
+      "term": "Compensation des dettes connexes",
+      "rubriques": [
+        "Avoirs criminels : la loi n° 2026-1185 du 16 décembre 2026, publiée au Journal officiel du 17 décembre, renforce les moyens de l'AGRASC et permet de vendre avant jugement des crypto-actifs saisis",
+        "Legs d'actions : le légataire ne devient actionnaire de la société anonyme qu'à la date où celle-ci inscrit les titres à son nom (Cass. com., 16 déc. 2026, n° 25-19.918, publié)",
+        "« Élection présidentielle : quand le juge et le politique se disputent le dernier mot » : Bertrand Mathieu analyse pour Actu-Juridique les projets de contournement des décisions du Conseil constitutionnel",
+        "22 décembre 1894 : le conseil de guerre de Paris condamne le capitaine Alfred Dreyfus à la déportation perpétuelle, au vu d'un « dossier secret » que la défense n'a jamais vu",
+        "TVA et aviation d'affaires : réserver ses vols aux sociétés du groupe n'exclut pas, à soi seul, la qualification de transport de voyageurs (CE, 14 déc. 2026, n° 503203)",
+        "ONU : faute d'accord sur le successeur d'António Guterres, le Conseil de sécurité recommande Catherine Pollard pour un intérim de deux mois"
+      ]
+    },
     {
       "date": "2026-12-21",
       "slot": "midi",
@@ -331,36 +346,6 @@
         "7 décembre 1815 : condamné à mort par la Chambre des pairs, le maréchal Ney est fusillé près de l'Observatoire, à Paris",
         "Mis en examen : depuis le 23 octobre 2026, la requête en nullité d'une garde à vue ou d'une perquisition doit être déposée dans un délai de quatre mois, et non plus six",
         "RDC : l'escalade de la violence dans l'Est rend « presque impossible » la lutte contre Ebola, alerte l'OMS"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "slot": "midi",
-      "file": "editions/2026-12-06-midi.json",
-      "essentiel": "Attentat de la basilique de Nice : Brahim Aouissaoui rejugé à partir de demain devant la cour d'assises d'appel spécialement composée de Paris, la perpétuité réelle au cœur des débats",
-      "term": "Peine justifiée",
-      "rubriques": [
-        "Intermittents du spectacle : un arrêté du 4 décembre 2026, publié au Journal officiel de ce dimanche, agrée l'avenant n° 3 du 8 octobre 2026 qui modifie la liste des fonctions relevant de l'annexe VIII",
-        "Japon : le tribunal de la famille de Kobe ordonne à la ville d'Amagasaki d'enregistrer le mariage de deux femmes, une Japonaise et une Française, célébré en France en 2018 (déc. du 1er déc. 2026)",
-        "« Le droit de vote à 16 ans ? Le comment et le pourquoi » : pour Michel Verpeaux, la revendication portée par les lycéens mobilisés cet automne passe nécessairement par une révision de la Constitution",
-        "6 décembre 1865 : la ratification par la Géorgie fait entrer en vigueur le XIIIe amendement, qui abolit l'esclavage aux États-Unis",
-        "Lettre de relance des finances publiques : profiter des trente jours avant la mise en demeure de payer pour régler, demander un échéancier ou contester",
-        "Ukraine : cinq morts et une quarantaine de blessés en vingt-quatre heures dans la région de Zaporijjia, après une attaque massive de drones et de missiles russes"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "slot": "matin",
-      "file": "editions/2026-12-06-matin.json",
-      "essentiel": "Frais de campagne du RN : Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, mis en examen pour détournement de fonds publics en bande organisée",
-      "term": "Responsabilité pour insuffisance d'actif",
-      "rubriques": [
-        "RSA et prime d'activité : le décret n° 2026-1129 du 2 décembre 2026 fait entrer la part patronale de la complémentaire santé et de la prévoyance dans les ressources prises en compte",
-        "Redressement URSSAF : la CEDH condamne la France pour « formalisme excessif », les juges ayant écarté des justificatifs au seul motif qu'ils n'avaient pas été produits pendant le contrôle (CEDH, 3 déc. 2026, req. n° 23645/23)",
-        "« Substitution de motifs en 1re instance : le motif initial n'est pas mort, pour autant, en appel… même s'il n'est plus défendu » : le blog Landot commente un arrêt de cour administrative d'appel",
-        "6 décembre 1921 : à Londres, la signature du traité anglo-irlandais crée l'État libre d'Irlande, dominion au sein du Commonwealth",
-        "Cessation des paiements : déclarer dans les 45 jours ou demander une conciliation à temps, faute de quoi le dirigeant s'expose personnellement",
-        "Économie : l'OCDE relève sa prévision de croissance mondiale à 3,2 % mais ramène celle de la France à 0,2 % pour 2026"
       ]
     }
   ]

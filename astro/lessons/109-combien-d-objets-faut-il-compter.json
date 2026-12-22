@@ -1,0 +1,32 @@
+{
+  "n": 109,
+  "title": "Combien d'objets faut-il compter ?",
+  "subtitle": "Pourquoi trancher entre deux scénarios se prépare avant d'observer, et pourquoi la précision coûte cher",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Partir de la question, non du télescope",
+      "body": "Une étoile-trou noir (jour 96) peut perdre son enveloppe de deux façons (jour 98) : par épuisement ou sous l'effet d'un vent. Supposons, pour fixer les idées, que le vent soit rapide et laisse un objet de transition (jour 99) pour cent petits points rouges (jour 88), et que l'épuisement, plus lent, en laisse trois. Avant d'observer, les astronomes se demandent combien d'objets il faudrait compter pour distinguer ces deux prédictions. Ils appellent taille d'échantillon le nombre d'objets sur lequel repose une mesure."
+    },
+    {
+      "h": "Trois cents, puis trois mille",
+      "body": "Avec trois cents petits points rouges, on attend trois objets de transition dans le premier scénario, neuf dans le second. L'écart semble net, mais le bruit de comptage (jour 107) est fort : trois peut devenir cinq par hasard, et neuf peut devenir six. Un relevé qui en trouverait cinq ou six ne trancherait rien. Avec trois mille petits points rouges, on attend trente objets contre quatre-vingt-dix. Le hasard fait encore varier ces nombres, mais de cinq à dix unités seulement : les deux fourchettes (jour 106) ne se touchent plus, même élargies. La question a une réponse."
+    },
+    {
+      "h": "Le prix de la précision",
+      "body": "Le gain, pourtant, ralentit. Pour diviser par deux l'incertitude statistique (jour 108), il ne suffit pas de doubler le nombre d'objets : il faut le quadrupler. Pour la diviser par dix, il en faut cent fois plus. Les premiers objets apprennent donc beaucoup, les suivants de moins en moins. Et l'effort finit par buter sur un plancher : l'erreur systématique (jour 64), que le nombre ne réduit pas. Une fois qu'elle domine, compter davantage ne sert plus ; il faut mieux mesurer la complétude (jour 103). Prévoir un relevé, c'est chercher le point où s'arrêter."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Taille d'échantillon",
+      "def": "Nombre d'objets sur lequel repose une mesure ; elle fixe la part de l'incertitude due au hasard."
+    },
+    {
+      "term": "Rendement décroissant de la précision",
+      "def": "Fait que chaque gain de précision coûte plus cher que le précédent : diviser par deux l'incertitude statistique demande quatre fois plus d'objets."
+    }
+  ],
+  "recap": "Le nombre d'objets nécessaire dépend de l'écart entre les scénarios à départager ; et comme il en faut quatre fois plus pour être deux fois plus précis, un relevé se dimensionne avant d'être lancé.",
+  "next": "Demain — élargir ou approfondir : deux façons de compter plus d'objets avec le même temps de télescope."
+}

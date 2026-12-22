@@ -1,125 +1,125 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Projet d'attentat visant notamment des personnalités de La France insoumise : deux jeunes de 17 et 18 ans mis en examen pour association de malfaiteurs terroriste criminelle",
-    "dek": "Interpellés le 18 novembre par la DGSI dans une enquête ouverte par le parquet national antiterroriste le 17 septembre, les deux suspects, rattachés selon les enquêteurs à la « mouvance du nihilisme violent », auraient notamment envisagé d'envoyer au siège parisien du parti des enveloppes contenant de la ricine. Le procureur Olivier Christen juge que le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », sans cible réellement arrêtée ; le plus jeune est également poursuivi pour violence avec usage d'une arme.",
-    "source": "Parquet national antiterroriste · franceinfo, 21 déc. 2026",
-    "url": "https://www.franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html"
+    "title": "Explosion du port de Beyrouth : le juge Tarek Bitar rend son acte d'accusation, plus de six ans après le drame, et vise d'anciens hauts responsables politiques et militaires libanais",
+    "dek": "Rendu lundi 21 décembre, le document, long de plus de mille pages, écarte la thèse d'une explosion délibérée au profit d'une accumulation de fautes, selon les premiers extraits rapportés. Des mandats d'arrêt visent au moins dix hauts responsables de l'époque, dont l'ancien Premier ministre Hassan Diab ; l'ancien commandant de l'armée Jean Kahwaji a été arrêté. Le dossier revient désormais au Conseil de justice ; ni le texte intégral, ni la date d'une première audience n'étaient connus lundi.",
+    "source": "Reuters · Boursorama, 21 déc. 2026",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/liban-un-acte-d-accusation-fleuve-et-des-arrestations-plus-de-six-ans-apres-l-explosion-du-port-de-beyrouth-160598684b9f3b99f765b96ffadcb257"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Micro-entrepreneurs : le décret n° 2026-1213 du 18 décembre 2026, publié au Journal officiel du 20 décembre, fixe les modalités du prélèvement direct des cotisations sociales par les plateformes numériques",
-      "summary": "Applicable au chiffre d'affaires réalisé à compter du 1er janvier 2027, le texte impose aux opérateurs de plateforme de calculer les cotisations au taux communiqué par l'Urssaf, de les retenir sur chaque versement et de les reverser mensuellement — le précompte valant paiement pour le micro-entrepreneur, qui reste tenu de déclarer ses recettes réalisées hors plateforme.",
-      "source": "Décret n° 2026-1213 du 18 déc. 2026, JORF n° 0297 du 20 déc. 2026",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054",
+      "title": "Avoirs criminels : la loi n° 2026-1185 du 16 décembre 2026, publiée au Journal officiel du 17 décembre, renforce les moyens de l'AGRASC et permet de vendre avant jugement des crypto-actifs saisis",
+      "summary": "Issue d'une proposition du sénateur Antoine Lefèvre, la loi rend, selon les premiers commentaires, la décision de vente ou de remise à l'agence exécutoire malgré le recours, sauf demande de suspension formée en même temps que lui, crée un fichier des peines de confiscation et facilite l'exercice des missions d'expert judiciaire — certaines dispositions attendant un décret, au plus tard six mois après la promulgation.",
+      "source": "Loi n° 2026-1185 du 16 déc. 2026, JORF n° 0294 du 17 déc. 2026",
+      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/17/0294",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Inéligibilité des « entrepreneurs de services municipaux » : le Conseil constitutionnel valide le 6° de l'article L. 231 du code électoral (déc. n° 2026-1239 QPC du 10 déc. 2026)",
-      "summary": "Saisi sur renvoi du Conseil d'État d'une question née d'une élection municipale à Val-d'Isère, le Conseil écarte notamment le grief tiré de la liberté d'entreprendre, la disposition ne privant ni ne restreignant la possibilité d'exercer l'activité, et refuse de requalifier cette cause d'inéligibilité en simple incompatibilité comme le soutenait l'élu.",
-      "source": "Cons. const., déc. n° 2026-1239 QPC du 10 déc. 2026 · Maire-info",
-      "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261239QPC.htm",
+      "title": "Legs d'actions : le légataire ne devient actionnaire de la société anonyme qu'à la date où celle-ci inscrit les titres à son nom (Cass. com., 16 déc. 2026, n° 25-19.918, publié)",
+      "summary": "Combinant l'article 1014 du code civil et l'article L. 228-1, alinéa 9, du code de commerce, la chambre commerciale distingue le droit sur la chose léguée, né du décès, de la qualité d'actionnaire, qui dépend de l'inscription en compte ; elle casse partiellement l'arrêt de la cour d'appel de Paris du 19 juin 2025, dans un litige portant sur 27 323 actions et sur une assemblée générale de 2017.",
+      "source": "Cass. com., 16 déc. 2026, n° 25-19.918 · Kohen Avocats",
+      "url": "https://kohenavocats.com/jurisprudence/cour-de-cassation/2026-12-16-25-19-918/",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Quand vient l'épreuve » : le Club des juristes recense l'ouvrage de Julien Jeanneney sur les juges constitutionnels face à l'érosion démocratique",
-      "summary": "Paru chez Dalloz, l'essai du professeur strasbourgeois examine, à partir des expériences sud-africaine, espagnole, indienne, israélienne, italienne et américaine, le dilemme du juge constitutionnel confronté à un pouvoir qui s'en prend aux contre-pouvoirs : résister au risque d'être contourné ou neutralisé, ou composer au risque de légitimer.",
-      "source": "Le Club des juristes, 18 déc. 2026",
-      "url": "https://www.leclubdesjuristes.com/en-bref/quand-vient-lepreuve-julien-jeanneney-19185/",
+      "title": "« Élection présidentielle : quand le juge et le politique se disputent le dernier mot » : Bertrand Mathieu analyse pour Actu-Juridique les projets de contournement des décisions du Conseil constitutionnel",
+      "summary": "Plusieurs candidats proposent d'inscrire dans la Constitution un mécanisme permettant, sous conditions, de surmonter une décision des Sages : sans prendre parti sur ces réformes, le constitutionnaliste cherche à expliquer les raisons qui les motivent et pose la question de savoir qui, dans une démocratie libérale, doit avoir le dernier mot.",
+      "source": "Actu-Juridique, 18 déc. 2026",
+      "url": "https://www.actu-juridique.fr/constitutionnel/election-presidentielle-quand-le-juge-et-le-politique-se-disputent-le-dernier-mot/",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "21 décembre 1988 : l'explosion du vol Pan Am 103 au-dessus de Lockerbie fait 270 morts et ouvrira, douze ans plus tard, un procès écossais tenu… aux Pays-Bas",
-      "summary": "Faute d'accord sur l'extradition des deux suspects libyens, l'attentat sera jugé à partir de mai 2000 par une cour écossaise siégeant sans jury sur l'ancienne base de Camp Zeist, près d'Utrecht, en vertu d'un accord entre le Royaume-Uni et les Pays-Bas — expérience inédite d'une juridiction nationale délocalisée, qui condamnera Abdelbaset al-Megrahi et acquittera Lamin Fhimah le 31 janvier 2001.",
-      "source": "Wikipédia — Attentat de Lockerbie",
-      "url": "https://fr.wikipedia.org/wiki/Attentat_de_Lockerbie",
+      "title": "22 décembre 1894 : le conseil de guerre de Paris condamne le capitaine Alfred Dreyfus à la déportation perpétuelle, au vu d'un « dossier secret » que la défense n'a jamais vu",
+      "summary": "Transmises aux juges militaires sous pli scellé par la Section de statistique, à l'insu de l'accusé et de son avocat Edgar Demange, ces pièces font du procès un cas d'école de violation du contradictoire ; il faudra attendre l'arrêt des chambres réunies de la Cour de cassation du 12 juillet 1906, rendu sans renvoi, pour que l'innocence du capitaine soit reconnue.",
+      "source": "Ministère de la Justice — L'affaire Dreyfus",
+      "url": "https://www.justice.gouv.fr/actualites/actualite/laffaire-dreyfus",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Assurance de responsabilité du sous-traitant : la garantie des dommages immatériels définie comme un « préjudice pécuniaire » ne couvre que les pertes financières (Cass. 3e civ., 26 nov. 2026, n° 25-11.337)",
-      "summary": "Dans un litige de construction opposant une SCI à l'assureur d'un sous-traitant en chauffage, la troisième chambre civile exclut le préjudice moral et le préjudice de jouissance, faute de traduire une perte financière, mais retient les frais de déplacement — d'où l'intérêt, avant d'assigner l'assureur, de confronter chaque poste de préjudice à la définition contractuelle des immatériels.",
-      "source": "Cass. 3e civ., 26 nov. 2026, n° 25-11.337 · Eurojuris",
-      "url": "https://www.eurojuris.fr/articles/prejudice-immateriel-contractuellement-circonscrit-perte-financiere-43858.htm",
+      "title": "TVA et aviation d'affaires : réserver ses vols aux sociétés du groupe n'exclut pas, à soi seul, la qualification de transport de voyageurs (CE, 14 déc. 2026, n° 503203)",
+      "summary": "Au nom de la neutralité de la TVA, le Conseil d'État censure la cour d'appel qui s'était arrêtée à ce circuit fermé ; mais, selon les premiers commentaires, prétendre au taux de 10 % ou à l'exonération des vols internationaux suppose une véritable offre de transport maîtrisée par le prestataire — d'où l'intérêt de détailler les trajets dans les contrats et factures, la simple mise à disposition d'un appareil avec équipage restant taxée à 20 %.",
+      "source": "CE, 9e et 10e ch., 14 déc. 2026, n° 503203 · JurisMétiers",
+      "url": "https://jurismetiers.fr/aviation-daffaires-intragroupe-quel-taux-de-tva/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Ebola en RDC : en visite à Mabalako, au Nord-Kivu, le directeur général de l'OMS renouvelle son appel à des trêves d'au moins six mois dans l'est du pays",
-      "summary": "Pour sa troisième visite depuis la déclaration de l'épidémie de virus Bundibugyo en mai, Tedros Adhanom Ghebreyesus a rappelé que les violences armées et les attaques contre les centres de soins entravent la riposte à l'épidémie d'Ebola la plus meurtrière qu'ait connue le pays, qui compte selon l'OMS plus de 13 500 cas confirmés et 6 800 décès au 18 décembre.",
-      "source": "Actualite.cd · ONU Info, 21 déc. 2026",
-      "url": "https://actualite.cd/2026/12/21/nord-kivu-face-ebola-et-aux-violences-armees-loms-demande-un-acces-humanitaire-sans",
+      "title": "ONU : faute d'accord sur le successeur d'António Guterres, le Conseil de sécurité recommande Catherine Pollard pour un intérim de deux mois",
+      "summary": "Après onze tours de consultations infructueux, le Conseil a adopté lundi la résolution 2846, qui confierait la direction de l'organisation à la Guyanienne, actuelle secrétaire générale adjointe chargée de la gestion, du 1er janvier au 28 février 2027, sans possibilité d'être retenue pour le poste définitif ; l'Assemblée générale doit encore se prononcer.",
+      "source": "ONU Info, 21 déc. 2026",
+      "url": "https://news.un.org/fr/story/2026/12/1160050",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Entreprise individuelle terroriste",
-    "subtitle": "Droit pénal spécial · Art. 421-2-6 du code pénal",
-    "defShort": "Délit-obstacle créé par la loi n° 2014-1353 du 13 novembre 2014 pour réprimer la préparation, par une personne agissant seule, d'un acte de terrorisme, lorsque cette préparation se manifeste par des actes matériels cumulatifs définis par la loi.",
+    "term": "Compensation des dettes connexes",
+    "subtitle": "Droit des obligations · Procédures collectives · Art. 1348-1 C. civ. · Art. L. 622-7 C. com.",
+    "defShort": "Extinction réciproque de deux dettes unies par un lien étroit, que le juge ne peut refuser au seul motif que l'une d'elles n'est pas liquide ou exigible, et qui survit à l'ouverture de la procédure collective de l'une des parties.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "L'association de malfaiteurs terroriste (art. 421-2-1 C. pén.) suppose un « groupement formé ou une entente établie » : elle ne permet pas d'appréhender l'individu isolé qui se prépare à frapper. L'article 421-2-6 comble ce vide en incriminant la préparation solitaire d'une infraction terroriste d'atteinte aux personnes ou de destruction dangereuse, dès lors qu'elle est intentionnellement en relation avec une entreprise individuelle ayant pour but de troubler gravement l'ordre public par l'intimidation ou la terreur. Peine encourue : dix ans d'emprisonnement et 150 000 € d'amende."
+        "body": "La compensation légale suppose des obligations fongibles, certaines, liquides et exigibles (art. 1347-1 C. civ.). La connexité assouplit ces exigences : lorsque les dettes sont connexes, le juge ne peut écarter la compensation au seul motif que l'une d'elles ne serait pas liquide ou exigible. La créance invoquée doit en revanche rester certaine en son principe. La compensation est alors réputée s'être produite au jour de l'exigibilité de la première des deux dettes (art. 1348-1, al. 2)."
       },
       {
-        "h": "Éléments constitutifs",
-        "body": "Pour éviter de punir une simple intention, le texte exige une double matérialité. D'une part, un premier fait obligatoire : détenir, se procurer, tenter de se procurer ou fabriquer des objets ou substances de nature à créer un danger pour autrui. D'autre part, au moins un second fait parmi une liste limitative — notamment recueillir des renseignements sur des lieux ou des personnes permettant de mener une action, ou s'entraîner au maniement des armes, à la fabrication d'explosifs ou au pilotage. C'est ce cumul qui distingue le délit de la seule radicalisation."
+        "h": "Fondement",
+        "body": "D'origine prétorienne, le mécanisme a été consacré dans le code civil par l'ordonnance du 10 février 2016. La connexité est caractérisée d'abord lorsque les dettes réciproques naissent d'un même contrat : prix d'un marché et indemnité pour malfaçons, par exemple. La jurisprudence l'admet aussi entre créances issues de conventions distinctes, lorsqu'elles s'inscrivent dans un ensemble contractuel unique servant de cadre général aux relations d'affaires. Un simple courant d'affaires entre les parties n'y suffit pas."
       },
       {
-        "h": "Délit-obstacle",
-        "body": "Comme l'association de malfaiteurs, l'infraction se situe en amont de la tentative : il n'est pas requis que l'exécution ait commencé, ni même qu'une cible soit arrêtée. Elle constitue ainsi une exception notable au principe selon lequel les actes préparatoires ne sont pas punissables. Le Conseil constitutionnel a été saisi de sa conformité au principe de nécessité des délits et peines ; le contentieux porte essentiellement sur la caractérisation de l'intention terroriste à partir d'éléments matériels équivoques."
+        "h": "En procédure collective",
+        "body": "C'est là que la notion prend toute sa valeur. Le jugement d'ouverture interdit de payer les créances antérieures, « à l'exception du paiement par compensation de créances connexes » (art. L. 622-7 C. com.). Le créancier qui doit lui-même une somme au débiteur échappe ainsi, à due concurrence, au concours avec les autres : la connexité joue pour lui le rôle d'une garantie, sans avoir été stipulée comme telle."
       },
       {
-        "h": "En pratique",
-        "body": "Le choix de qualification entre entreprise individuelle et association de malfaiteurs n'est pas neutre : dès que deux personnes au moins se sont concertées, c'est l'association de malfaiteurs qui s'impose, avec la possibilité d'une qualification criminelle lorsque le groupement prépare des atteintes aux personnes (art. 421-6 C. pén.). Le dossier des deux jeunes mis en examen pour un projet visant des responsables politiques et des médias en offre l'illustration : la pluralité d'auteurs exclut l'article 421-2-6."
+        "h": "Le piège",
+        "body": "La connexité ne dispense pas de déclarer sa créance. La chambre commerciale juge que le créancier antérieur ne peut opposer la compensation que s'il a déclaré sa propre créance au passif : à défaut de déclaration ou de relevé de forclusion, celle-ci est inopposable à la procédure. Réflexe pratique : déclarer dans les délais, en mentionnant l'exception de compensation, même lorsque l'on s'estime débiteur net."
       }
     ],
-    "seeAlso": "Voir aussi — association de malfaiteurs terroriste (art. 421-2-1 C. pén.) · délit-obstacle · actes préparatoires · commencement d'exécution · apologie du terrorisme (art. 421-2-5)"
+    "seeAlso": "Voir aussi — compensation légale (art. 1347 C. civ.) · compensation judiciaire (art. 1348) · opposabilité au cessionnaire (art. 1324) · exception d'inexécution (art. 1219) · relevé de forclusion (art. L. 622-26 C. com.)"
   },
-  "date": "2026-12-21",
-  "dateShort": "21 déc.",
-  "slot": "midi",
+  "date": "2026-12-22",
+  "dateShort": "22 déc.",
+  "slot": "matin",
   "astro": {
-    "n": 108,
-    "title": "Deux incertitudes qui ne s'additionnent pas",
-    "subtitle": "Le hasard et l'erreur systématique dans un même résultat, et pourquoi la plus grande commande tout",
+    "n": 109,
+    "title": "Combien d'objets faut-il compter ?",
+    "subtitle": "Pourquoi trancher entre deux scénarios se prépare avant d'observer, et pourquoi la précision coûte cher",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Deux familles d'incertitude",
-        "body": "Un résultat comme le cycle de service (jour 101) porte deux sortes d'incertitude. La première tient au hasard : c'est le bruit de comptage (jour 107), et plus généralement toute incertitude statistique, c'est-à-dire celle qui vient de la taille limitée de l'échantillon et diminue quand on accumule des données. La seconde est l'erreur systématique (jour 64) : un biais qui pousse toujours dans le même sens, comme une correction de complétude (jour 105) mal calibrée. Celle-là ne diminue pas quand on compte davantage ; elle se réduit seulement en améliorant la méthode."
+        "h": "Partir de la question, non du télescope",
+        "body": "Une étoile-trou noir (jour 96) peut perdre son enveloppe de deux façons (jour 98) : par épuisement ou sous l'effet d'un vent. Supposons, pour fixer les idées, que le vent soit rapide et laisse un objet de transition (jour 99) pour cent petits points rouges (jour 88), et que l'épuisement, plus lent, en laisse trois. Avant d'observer, les astronomes se demandent combien d'objets il faudrait compter pour distinguer ces deux prédictions. Ils appellent taille d'échantillon le nombre d'objets sur lequel repose une mesure."
       },
       {
-        "h": "Pourquoi le total est plus petit que la somme",
-        "body": "Quand ces deux incertitudes sont indépendantes, l'une ne dit rien de l'autre. Il est donc peu probable qu'elles jouent toutes deux à plein et dans le même sens : le plus souvent, l'une compense en partie l'autre. Les astronomes les combinent par une règle qui en tient compte, et l'incertitude totale est inférieure à leur simple somme. Pour fixer les idées : une incertitude de trois et une autre de quatre donnent ensemble cinq, et non sept. Additionner bout à bout reviendrait à supposer le pire à chaque fois, ce qui grossirait la barre d'erreur (jour 106) sans raison."
+        "h": "Trois cents, puis trois mille",
+        "body": "Avec trois cents petits points rouges, on attend trois objets de transition dans le premier scénario, neuf dans le second. L'écart semble net, mais le bruit de comptage (jour 107) est fort : trois peut devenir cinq par hasard, et neuf peut devenir six. Un relevé qui en trouverait cinq ou six ne trancherait rien. Avec trois mille petits points rouges, on attend trente objets contre quatre-vingt-dix. Le hasard fait encore varier ces nombres, mais de cinq à dix unités seulement : les deux fourchettes (jour 106) ne se touchent plus, même élargies. La question a une réponse."
       },
       {
-        "h": "La plus grande des deux décide",
-        "body": "Cette règle a une conséquence pratique. Si l'une des incertitudes est nettement plus grande que l'autre, la plus petite ne pèse presque rien dans le total : une incertitude de dix et une autre de deux donnent à peine plus de dix. Pour les petits points rouges (jour 88), c'est aujourd'hui le bruit de comptage qui domine. Affiner la correction de complétude ne resserrerait guère la fourchette ; compter davantage d'objets, si. Le jour où les relevés seront assez vastes, l'ordre s'inversera, et c'est la méthode qu'il faudra améliorer."
+        "h": "Le prix de la précision",
+        "body": "Le gain, pourtant, ralentit. Pour diviser par deux l'incertitude statistique (jour 108), il ne suffit pas de doubler le nombre d'objets : il faut le quadrupler. Pour la diviser par dix, il en faut cent fois plus. Les premiers objets apprennent donc beaucoup, les suivants de moins en moins. Et l'effort finit par buter sur un plancher : l'erreur systématique (jour 64), que le nombre ne réduit pas. Une fois qu'elle domine, compter davantage ne sert plus ; il faut mieux mesurer la complétude (jour 103). Prévoir un relevé, c'est chercher le point où s'arrêter."
       }
     ],
     "keyTerms": [
       {
-        "term": "Incertitude statistique",
-        "def": "Part de l'incertitude d'une mesure qui tient au hasard de l'échantillon ; elle diminue quand on accumule davantage de données, contrairement à l'erreur systématique."
+        "term": "Taille d'échantillon",
+        "def": "Nombre d'objets sur lequel repose une mesure ; elle fixe la part de l'incertitude due au hasard."
       },
       {
-        "term": "Combinaison des incertitudes",
-        "def": "Règle par laquelle des incertitudes indépendantes se cumulent en un total inférieur à leur somme, dominé par la plus grande d'entre elles."
+        "term": "Rendement décroissant de la précision",
+        "def": "Fait que chaque gain de précision coûte plus cher que le précédent : diviser par deux l'incertitude statistique demande quatre fois plus d'objets."
       }
     ],
-    "recap": "Le hasard et l'erreur systématique se combinent en un total moindre que leur somme, et c'est la plus grande des deux qui fixe la largeur de la fourchette — donc l'effort qui vaut la peine.",
-    "next": "Demain — combien d'objets de transition faudrait-il compter pour trancher entre les scénarios de l'étoile-trou noir ?"
+    "recap": "Le nombre d'objets nécessaire dépend de l'écart entre les scénarios à départager ; et comme il en faut quatre fois plus pour être deux fois plus précis, un relevé se dimensionne avant d'être lancé.",
+    "next": "Demain — élargir ou approfondir : deux façons de compter plus d'objets avec le même temps de télescope."
   }
 }
