@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "count": 109,
+  "updated": "2026-12-23",
+  "count": 110,
   "lessons": [
     {
       "n": 1,
@@ -937,6 +937,15 @@
       "terms": [
         "Taille d'échantillon",
         "Rendement décroissant de la précision"
+      ]
+    },
+    {
+      "n": 110,
+      "file": "astro/lessons/110-elargir-ou-approfondir.json",
+      "title": "Élargir ou approfondir ?",
+      "terms": [
+        "Temps de pose",
+        "Profondeur (d'un relevé)"
       ]
     }
   ]

@@ -1,125 +1,125 @@
 {
   "essentiel": {
     "label": "L'essentiel du jour",
-    "title": "Mort de Diego Maradona : le tribunal de San Isidro rend cet après-midi son jugement contre six soignants, dont trois poursuivis pour homicide avec dol éventuel",
-    "dek": "La décision est attendue à midi en Argentine, 16 heures à Paris, au terme d'un second procès ouvert en avril, le premier ayant avorté en 2025. Le parquet a requis douze ans de prison contre le neurochirurgien Leopoldo Luque, dix ans contre la coordinatrice médicale Nancy Forlini et huit ans contre la psychiatre Agustina Cosachov, et de quatre à cinq ans contre les trois autres prévenus, poursuivis pour homicide involontaire. Tous contestent leur responsabilité ; un appel est possible et aucune incarcération immédiate n'est attendue.",
-    "source": "Boursorama · Le Quotidien, 22 déc. 2026",
-    "url": "https://www.boursorama.com/actualite-economique/actualites/argentine-verdict-dans-le-proces-sur-les-circonstances-de-la-mort-de-maradona-en-2020-404e736dba8d6b8f8f4aef9a60d55b10"
+    "title": "Temps de travail des magistrats : le Conseil d'État juge que l'absence de décompte horaire en juridiction entre dans les dérogations permises par le droit de l'Union (CE, 14 déc. 2026, n° 495159, publié au Recueil)",
+    "dek": "L'Union syndicale des magistrats soutenait que le régime forfaitaire, dépourvu de mesure du temps de travail, méconnaissait la directive 2003/88/CE, notamment ses périodes minimales de repos. La requête est rejetée : eu égard aux responsabilités attachées à leur statut, à la nécessité de garantir leur indépendance et aux conditions particulières de leur activité, les magistrats exerçant en juridiction relèvent de la dérogation de l'article 17, paragraphe 1. Selon les premiers commentaires, le juge a également refusé de saisir la Cour de justice d'une question préjudicielle.",
+    "source": "CE, 14 déc. 2026, USM, n° 495159 · Analyses du Conseil d'État du 1er au 15 déc. 2026",
+    "url": "https://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-1er-au-15-decembre-2026"
   },
   "rubriques": [
     {
       "chip": "Législation & réglementation",
-      "title": "Fin de contrat : le décret n° 2026-1214 du 21 décembre 2026, publié ce mardi au Journal officiel, confie à France Travail la mise à disposition de l'attestation employeur à compter du 1er juillet 2027",
-      "summary": "Rebaptisée « document d'assurance chômage », l'attestation sera, selon les premiers commentaires, mise en ligne par France Travail à partir des données transmises par l'employeur, qui en reste responsable ; jusqu'au 30 juin 2027, et au-delà en cas de données incomplètes ou de dispense de déclaration de fin de contrat, il lui revient toujours de la remettre au salarié.",
-      "source": "Décret n° 2026-1214 du 21 déc. 2026, JORF n° 0298 du 22 déc. 2026 · Démarches administratives",
-      "url": "https://demarchesadministratives.fr/actualites/attestation-employeur-france-travail-la-transmettra-directement-aux-salaries-en-2027",
+      "title": "« Tests entreprises » : le décret n° 2026-1217 du 21 décembre 2026 fixe la composition du conseil de la simplification pour les entreprises, opérationnel au 1er janvier 2027",
+      "summary": "Pris pour l'application de l'article 78 de la loi n° 2026-403 du 26 mai 2026, il place auprès du Premier ministre une instance de six représentants d'entreprises et deux personnalités qualifiées, nommés pour trois ans et tenus à un devoir de discrétion, qui rendra des avis sur l'impact des textes pour les entreprises.",
+      "source": "Décret n° 2026-1217 du 21 déc. 2026, JORF n° 0298 du 22 déc. 2026",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309397",
       "ink": "#2a4a6b",
       "tint": "#eaf0f6"
     },
     {
       "chip": "Jurisprudence",
-      "title": "Préjudice écologique : le juge pénal choisit souverainement sa méthode d'évaluation et n'a pas à désigner les projets que financeront les dommages et intérêts (Cass. crim., 15 déc. 2026, n° 25-82.752, publié)",
-      "summary": "Dans une affaire de pollution d'un ruisseau qui avait depuis recouvré ses fonctions écologiques, rendant sans objet la réparation en nature, la chambre criminelle rejette le pourvoi : elle approuve une méthode fondée sur des paramètres objectifs et scientifiques, et juge que les magistrats n'ont pas à rappeler l'affectation légale des sommes prévue à l'article 1249 du code civil.",
-      "source": "Cass. crim., 15 déc. 2026, n° 25-82.752 · Actu-Environnement",
-      "url": "https://www.actu-environnement.com/ae/news/prejudice-ecologique-evaluation-affectation-cassation-48954.php4",
+      "title": "Mineurs non accompagnés : la présomption de minorité s'applique devant le juge des enfants, mais sans dispenser de réunir un faisceau d'indices (Cass. 1re civ., 9 déc. 2026, n° 25-20.218 et 26-11.471, publiés)",
+      "summary": "La première chambre civile reprend le principe dégagé par la CEDH mais n'y voit qu'une exigence de garanties procédurales, déjà prévues en droit français ; le juge ne peut toutefois se borner à relever que l'intéressé ne prouve pas son âge et doit examiner l'ensemble des éléments recueillis. Les pourvois sont rejetés.",
+      "source": "Cass. 1re civ., 9 déc. 2026, n° 25-20.218 et 26-11.471 · InfoMIE",
+      "url": "https://www.infomie.net/article7559.html",
       "ink": "#7a2230",
       "tint": "#f6ecec"
     },
     {
       "chip": "Doctrine & études",
-      "title": "« Les poursuites françaises contre Bassam Al Hassan pour les crimes internationaux commis en Syrie » : le Club des juristes explique pourquoi la compétence de Paris ne repose pas sur la compétence universelle",
-      "summary": "Faute de résidence habituelle en France de l'ancien général, remis par le Liban et mis en examen début décembre pour complicité de crimes contre l'humanité et de crimes de guerre, l'article 689-11 du code de procédure pénale était inapplicable ; c'est la nationalité d'une victime franco-syrienne qui fonde les poursuites, au titre de la compétence personnelle passive de l'article 113-7 du code pénal.",
-      "source": "Le Club des juristes, déc. 2026",
-      "url": "https://www.leclubdesjuristes.com/international/les-poursuites-francaises-contre-bassam-al-hassan-pour-les-crimes-internationaux-commis-en-syrie-19205/",
+      "title": "« Négationnisme et liberté d'expression : on ne badine pas avec l'histoire de la Shoah » : Dalloz actualité commente le rejet du pourvoi d'Éric Zemmour (Cass. crim., 24 nov. 2026, n° 25-83.105)",
+      "summary": "Le commentaire relève que la chambre criminelle voit dans l'affirmation selon laquelle Pétain aurait sauvé les Juifs français une minoration outrancière relevant de l'article 24 bis de la loi du 29 juillet 1881, et qu'elle soumet la condamnation à un contrôle de proportionnalité in concreto au regard de l'article 10 de la Convention européenne.",
+      "source": "Dalloz actualité, 18 déc. 2026",
+      "url": "https://www.dalloz-actualite.fr/flash/negationnisme-et-liberte-d-expression-ne-badine-pas-avec-l-histoire-de-shoah",
       "ink": "#2f5741",
       "tint": "#eaf2ed"
     },
     {
       "chip": "Culture générale",
-      "title": "22 décembre 1789 : en créant les administrations de département, l'Assemblée constituante interdit au pouvoir judiciaire de troubler leurs fonctions",
-      "summary": "Sanctionné par le roi en janvier 1790, le décret relatif aux assemblées primaires et administratives pose le cadre des départements, dont le nombre sera ensuite fixé à 83 ; quelques mois avant la loi des 16 et 24 août 1790, il énonce déjà la règle qui nourrira la séparation des autorités administratives et judiciaires.",
-      "source": "Légifrance — Loi du 22 décembre 1789",
-      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000331915/2026-10-20",
+      "title": "23 décembre 1948 : à la prison de Sugamo, à Tokyo, l'ancien Premier ministre Hideki Tojo et six autres condamnés du Tribunal militaire international pour l'Extrême-Orient sont pendus",
+      "summary": "Prononcées le 12 novembre au terme du « Nuremberg asiatique », les peines avaient été maintenues par le général MacArthur ; trois jours avant l'exécution, la Cour suprême des États-Unis s'était déclarée sans pouvoir pour contrôler les jugements de ce tribunal, qu'elle tenait pour international (Hirota v. MacArthur).",
+      "source": "ABA Journal",
+      "url": "https://abajournal.com/magazine/article/tojo_military_tribunal_1948",
       "ink": "#7d5a1c",
       "tint": "#f6f0e2"
     },
     {
       "chip": "Pratique & procédure",
-      "title": "Audiences sur intérêts civils : au plus tard le 1er janvier 2027, le renvoi devant le juge pénal emprunte à la procédure civile orale ses échanges d'écritures et sa radiation",
-      "summary": "Issue de l'article 7 de la loi n° 2026-651 du 23 juillet 2026, la réforme permettra, selon les commentaires d'avocats, de fixer un calendrier d'échanges, d'écarter des pièces tardives et de radier l'affaire en cas de défaut de diligence — d'où l'intérêt, côté partie civile, de chiffrer et de documenter ses demandes dès le renvoi, qui reste de droit lorsqu'elle le sollicite.",
-      "source": "Loi n° 2026-651 du 23 juill. 2026, art. 7 · Village de la justice",
-      "url": "https://www.village-justice.com/articles/procedure-sur-interets-civils-legislateur-civilise-procedure-juge-reparation,59399.html",
+      "title": "Crédit à la consommation : le contrat doit expliquer comment rembourser par anticipation, et le juge vérifier d'office les manquements que l'emprunteur n'invoque pas (CJUE, 17 déc. 2026, Machski, C-831/24)",
+      "summary": "Selon les premiers commentaires de cet arrêt rendu sur renvoi polonais, la simple mention du droit au remboursement anticipé ne suffit pas : la démarche à suivre doit être compréhensible, sans que chaque étape soit détaillée. Prêteurs et conseils ont intérêt à relire leurs clauses, l'examen d'office n'entraînant pas pour autant une sanction automatique.",
+      "source": "CJUE, 17 déc. 2026, C-831/24 · Juriguide, 18 déc. 2026",
+      "url": "https://www.juriguide.com/2026/12/18/credit-consommation-cjue-machski-remboursement-anticipe/",
       "ink": "#2f5566",
       "tint": "#eaf2f4"
     },
     {
       "chip": "Actualité classique",
-      "title": "Liban : à Beyrouth, Emmanuel Macron vient soutenir le président Joseph Aoun et préparer l'après-Finul, dont le retrait progressif doit commencer le 31 décembre",
-      "summary": "Au second jour de sa visite, après un passage lundi auprès des Casques bleus français à Deir Kifa, le chef de l'État met en garde contre un « vide sécuritaire » et appelle de nouveau le Hezbollah à rendre les armes et Israël à se retirer ; un entretien avec son homologue libanais était prévu en milieu de journée.",
-      "source": "AFP · Boursorama, 22 déc. 2026",
-      "url": "https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa",
+      "title": "Proche-Orient : Donald Trump reçoit pour la première fois le nouveau Premier ministre israélien, Gadi Eisenkot, à Mar-a-Lago",
+      "summary": "L'Iran et Gaza dominaient l'ordre du jour de cet entretien tenu mardi en Floride, à l'occasion duquel le président américain a accusé Benjamin Nétanyahou de chercher à saboter le nouveau gouvernement israélien.",
+      "source": "Le Devoir, 22 déc. 2026",
+      "url": "https://ledevoir.com/monde/etats-unis/1034339/nouveau-premier-ministre-israelien-etats-unis-gagner-confiance-trump",
       "ink": "#5a3f66",
       "tint": "#f1ecf4"
     }
   ],
   "mot": {
     "label": "Le mot du jour",
-    "term": "Dol éventuel",
-    "subtitle": "Droit pénal général · Droit comparé · Art. 121-3 et 223-1 C. pén.",
-    "defShort": "État d'esprit de celui qui, sans rechercher le dommage, en envisage la réalisation comme possible et agit malgré tout en l'acceptant. Plusieurs droits étrangers l'assimilent à l'intention ; le droit français le rattache en principe à la faute non intentionnelle.",
+    "term": "Acte clair",
+    "subtitle": "Droit de l'Union européenne · Contentieux · Art. 267 TFUE",
+    "defShort": "Exception à l'obligation de renvoi préjudiciel : la juridiction suprême nationale peut interpréter elle-même le droit de l'Union, sans saisir la Cour de justice, lorsque son sens s'impose avec une évidence telle qu'il ne laisse place à aucun doute raisonnable.",
     "fiche": [
       {
         "h": "En bref",
-        "body": "Le dol éventuel (dolus eventualis) occupe la frontière entre l'intention et l'imprudence. L'auteur ne veut pas le résultat, à la différence du dol direct ; mais il l'a prévu et s'en accommode, à la différence de la négligence consciente, où il compte sur le fait que le dommage ne se produira pas. Toute la difficulté est probatoire : l'acceptation du risque se déduit des circonstances, notamment de la probabilité du dommage et de la gravité du manquement."
+        "body": "L'article 267 TFUE laisse aux juges du fond la faculté d'interroger la Cour de justice, mais y oblige les juridictions dont les décisions ne sont pas susceptibles de recours. La théorie de l'acte clair tempère cette obligation. Issue de la jurisprudence administrative française (CE, 19 juin 1964, Société des pétroles Shell-Berre), elle a été reçue, mais encadrée, par la Cour de justice dans l'arrêt CILFIT du 6 octobre 1982 (aff. 283/81)."
       },
       {
-        "h": "À l'étranger",
-        "body": "Le code pénal suisse en donne une définition légale : agit déjà intentionnellement celui qui « tient pour possible la réalisation de l'infraction et l'accepte au cas où celle-ci se produirait » (art. 12, al. 2). Le droit allemand l'admet également, en jurisprudence. En Argentine, c'est sous cette qualification que trois soignants de Diego Maradona sont jugés : l'accusation soutient qu'ils avaient conscience du risque de décès et l'ont accepté, quand les trois autres répondent d'un homicide involontaire."
+        "h": "Les conditions",
+        "body": "Le juge doit être convaincu que la même évidence s'imposerait aux autres juridictions suprêmes des États membres et à la Cour de justice. Il tient compte des versions linguistiques, de la terminologie propre au droit de l'Union, du contexte et des objectifs du texte. L'arrêt Consorzio Italian Management du 6 octobre 2021 (C-561/19) maintient ces critères et exige que le refus de renvoyer soit motivé : question non pertinente, point déjà jugé ou évidence de l'interprétation."
       },
       {
-        "h": "En droit français",
-        "body": "Le meurtre suppose la volonté de donner la mort (art. 221-1 C. pén.) : avoir accepté le risque de tuer n'y suffit pas. Le code pénal de 1992 a cependant prévu un palier intermédiaire, la violation manifestement délibérée d'une obligation particulière de prudence ou de sécurité. Elle aggrave l'homicide involontaire, puni alors de cinq ans d'emprisonnement et 75 000 € d'amende au lieu de trois ans et 45 000 € (art. 221-6), et fonde, même sans dommage, le délit de risques causés à autrui (art. 223-1)."
+        "h": "La sanction",
+        "body": "Le risque n'est pas théorique. Le 4 octobre 2018 (Commission c/ France, C-416/17), la Cour a constaté le manquement de la France parce que le Conseil d'État, dans le contentieux du précompte mobilier, avait statué sans renvoi alors que l'interprétation retenue ne s'imposait pas avec évidence. De son côté, la CEDH voit dans le refus non motivé de renvoyer une violation du droit au procès équitable (8 avril 2014, Dhahbi c/ Italie)."
       },
       {
         "h": "Le piège",
-        "body": "Ne pas confondre dol éventuel et dol indéterminé. Dans le second, l'auteur veut porter atteinte à autrui sans en avoir mesuré l'étendue : l'intention existe, et il répond en principe du résultat effectivement produit. Dans le premier, il ne veut aucune atteinte. La mise en danger délibérée n'est pas non plus un exact synonyme : elle exige la violation d'une obligation particulière prévue par la loi ou le règlement, condition étrangère au dol éventuel."
+        "body": "Ne pas confondre acte clair et acte éclairé. Dans le second, le texte pouvait prêter à discussion, mais la Cour de justice a déjà tranché le point de droit (27 mars 1963, Da Costa). Autre limite : l'acte clair ne vaut que pour l'interprétation. Aucune juridiction nationale ne peut déclarer elle-même invalide un acte de l'Union, même si l'invalidité lui paraît évidente (22 octobre 1987, Foto-Frost, aff. 314/85)."
       }
     ],
-    "seeAlso": "Voir aussi — dol général et dol spécial · dol indéterminé · dol dépassé ou praeterintentionnel (art. 222-7 C. pén.) · faute caractérisée (art. 121-3, al. 4) · risques causés à autrui (art. 223-1)"
+    "seeAlso": "Voir aussi — renvoi préjudiciel (art. 267 TFUE) · acte éclairé · appréciation de validité · recours en manquement (art. 258 TFUE) · interprétation conforme"
   },
-  "date": "2026-12-22",
-  "dateShort": "22 déc.",
-  "slot": "midi",
+  "date": "2026-12-23",
+  "dateShort": "23 déc.",
+  "slot": "matin",
   "astro": {
-    "n": 109,
-    "title": "Combien d'objets faut-il compter ?",
-    "subtitle": "Pourquoi trancher entre deux scénarios se prépare avant d'observer, et pourquoi la précision coûte cher",
+    "n": 110,
+    "title": "Élargir ou approfondir ?",
+    "subtitle": "Deux façons de compter plus d'objets avec le même temps de télescope, et ce que chacune laisse échapper",
     "duration": "2 min",
     "sections": [
       {
-        "h": "Partir de la question, non du télescope",
-        "body": "Une étoile-trou noir (jour 96) peut perdre son enveloppe de deux façons (jour 98) : par épuisement ou sous l'effet d'un vent. Supposons, pour fixer les idées, que le vent soit rapide et laisse un objet de transition (jour 99) pour cent petits points rouges (jour 88), et que l'épuisement, plus lent, en laisse trois. Avant d'observer, les astronomes se demandent combien d'objets il faudrait compter pour distinguer ces deux prédictions. Ils appellent taille d'échantillon le nombre d'objets sur lequel repose une mesure."
+        "h": "Un budget à répartir",
+        "body": "Hier, il fallait compter davantage d'objets pour départager deux scénarios (jour 109). Or le temps d'un télescope (jour 31) est limité et très demandé. Les astronomes le dépensent en temps de pose : la durée pendant laquelle l'instrument recueille la lumière d'une même portion du ciel. Deux stratégies s'offrent à eux. Élargir : photographier beaucoup de portions, brièvement chacune. Approfondir : rester longtemps sur une seule, pour y faire apparaître des objets plus pâles. On appelle profondeur d'un relevé (jour 65) l'éclat (jour 41) le plus faible qu'il parvient à détecter."
       },
       {
-        "h": "Trois cents, puis trois mille",
-        "body": "Avec trois cents petits points rouges, on attend trois objets de transition dans le premier scénario, neuf dans le second. L'écart semble net, mais le bruit de comptage (jour 107) est fort : trois peut devenir cinq par hasard, et neuf peut devenir six. Un relevé qui en trouverait cinq ou six ne trancherait rien. Avec trois mille petits points rouges, on attend trente objets contre quatre-vingt-dix. Le hasard fait encore varier ces nombres, mais de cinq à dix unités seulement : les deux fourchettes (jour 106) ne se touchent plus, même élargies. La question a une réponse."
+        "h": "Pourquoi élargir rapporte souvent plus",
+        "body": "Quadrupler la surface observée donne en moyenne quatre fois plus d'objets, pour quatre fois plus de temps. L'approfondissement est moins généreux : le fond du ciel n'étant jamais tout à fait noir, il faut environ quatre fois plus de temps pour détecter un objet deux fois plus pâle. Si les objets sont répartis de façon à peu près régulière, ce gain en éclat n'en ajoute pas autant que l'élargissement. Pour des objets rares et assez brillants, la réponse est donc claire : mieux vaut ratisser large, car une petite portion de ciel risque de n'en contenir aucun."
       },
       {
-        "h": "Le prix de la précision",
-        "body": "Le gain, pourtant, ralentit. Pour diviser par deux l'incertitude statistique (jour 108), il ne suffit pas de doubler le nombre d'objets : il faut le quadrupler. Pour la diviser par dix, il en faut cent fois plus. Les premiers objets apprennent donc beaucoup, les suivants de moins en moins. Et l'effort finit par buter sur un plancher : l'erreur systématique (jour 64), que le nombre ne réduit pas. Une fois qu'elle domine, compter davantage ne sert plus ; il faut mieux mesurer la complétude (jour 103). Prévoir un relevé, c'est chercher le point où s'arrêter."
+        "h": "Ce que seule la profondeur montre",
+        "body": "Mais un relevé large ne voit que les objets les plus éclatants, et retombe dans le biais de sélection (jour 102). Si les objets de transition (jour 99) sont surtout pâles, multiplier les poses brèves n'en révélera guère : aucune surface ne compense un éclat situé sous le seuil. D'où une solution courante, l'emboîtement : un relevé large et peu profond, un autre plus étroit et plus profond, parfois un troisième, minuscule et très profond. Le premier compte les objets rares et brillants, le dernier les objets pâles et nombreux. Là où ils se recouvrent, on vérifie que leurs décomptes concordent."
       }
     ],
     "keyTerms": [
       {
-        "term": "Taille d'échantillon",
-        "def": "Nombre d'objets sur lequel repose une mesure ; elle fixe la part de l'incertitude due au hasard."
+        "term": "Temps de pose",
+        "def": "Durée pendant laquelle un télescope recueille la lumière d'une même portion du ciel ; plus elle est longue, plus les objets détectés peuvent être pâles."
       },
       {
-        "term": "Rendement décroissant de la précision",
-        "def": "Fait que chaque gain de précision coûte plus cher que le précédent : diviser par deux l'incertitude statistique demande quatre fois plus d'objets."
+        "term": "Profondeur (d'un relevé)",
+        "def": "Éclat le plus faible qu'un relevé parvient à détecter ; un relevé est dit profond lorsqu'il atteint des objets très pâles."
       }
     ],
-    "recap": "Le nombre d'objets nécessaire dépend de l'écart entre les scénarios à départager ; et comme il en faut quatre fois plus pour être deux fois plus précis, un relevé se dimensionne avant d'être lancé.",
-    "next": "Demain — élargir ou approfondir : deux façons de compter plus d'objets avec le même temps de télescope."
+    "recap": "À temps égal, élargir un relevé multiplie les objets rares et brillants, l'approfondir révèle les objets pâles ; comme aucun des deux ne remplace l'autre, on les emboîte.",
+    "next": "Demain — le hasard du lieu : pourquoi deux portions de ciel de même taille ne contiennent pas le même nombre de galaxies."
   }
 }

@@ -1,0 +1,32 @@
+{
+  "n": 110,
+  "title": "Élargir ou approfondir ?",
+  "subtitle": "Deux façons de compter plus d'objets avec le même temps de télescope, et ce que chacune laisse échapper",
+  "duration": "2 min",
+  "sections": [
+    {
+      "h": "Un budget à répartir",
+      "body": "Hier, il fallait compter davantage d'objets pour départager deux scénarios (jour 109). Or le temps d'un télescope (jour 31) est limité et très demandé. Les astronomes le dépensent en temps de pose : la durée pendant laquelle l'instrument recueille la lumière d'une même portion du ciel. Deux stratégies s'offrent à eux. Élargir : photographier beaucoup de portions, brièvement chacune. Approfondir : rester longtemps sur une seule, pour y faire apparaître des objets plus pâles. On appelle profondeur d'un relevé (jour 65) l'éclat (jour 41) le plus faible qu'il parvient à détecter."
+    },
+    {
+      "h": "Pourquoi élargir rapporte souvent plus",
+      "body": "Quadrupler la surface observée donne en moyenne quatre fois plus d'objets, pour quatre fois plus de temps. L'approfondissement est moins généreux : le fond du ciel n'étant jamais tout à fait noir, il faut environ quatre fois plus de temps pour détecter un objet deux fois plus pâle. Si les objets sont répartis de façon à peu près régulière, ce gain en éclat n'en ajoute pas autant que l'élargissement. Pour des objets rares et assez brillants, la réponse est donc claire : mieux vaut ratisser large, car une petite portion de ciel risque de n'en contenir aucun."
+    },
+    {
+      "h": "Ce que seule la profondeur montre",
+      "body": "Mais un relevé large ne voit que les objets les plus éclatants, et retombe dans le biais de sélection (jour 102). Si les objets de transition (jour 99) sont surtout pâles, multiplier les poses brèves n'en révélera guère : aucune surface ne compense un éclat situé sous le seuil. D'où une solution courante, l'emboîtement : un relevé large et peu profond, un autre plus étroit et plus profond, parfois un troisième, minuscule et très profond. Le premier compte les objets rares et brillants, le dernier les objets pâles et nombreux. Là où ils se recouvrent, on vérifie que leurs décomptes concordent."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Temps de pose",
+      "def": "Durée pendant laquelle un télescope recueille la lumière d'une même portion du ciel ; plus elle est longue, plus les objets détectés peuvent être pâles."
+    },
+    {
+      "term": "Profondeur (d'un relevé)",
+      "def": "Éclat le plus faible qu'un relevé parvient à détecter ; un relevé est dit profond lorsqu'il atteint des objets très pâles."
+    }
+  ],
+  "recap": "À temps égal, élargir un relevé multiplie les objets rares et brillants, l'approfondir révèle les objets pâles ; comme aucun des deux ne remplace l'autre, on les emboîte.",
+  "next": "Demain — le hasard du lieu : pourquoi deux portions de ciel de même taille ne contiennent pas le même nombre de galaxies."
+}

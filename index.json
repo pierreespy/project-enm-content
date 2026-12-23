@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-22",
-  "updatedSlot": "midi",
-  "count": 24,
+  "updated": "2026-12-23",
+  "updatedSlot": "matin",
+  "count": 23,
   "editions": [
+    {
+      "date": "2026-12-23",
+      "slot": "matin",
+      "file": "editions/2026-12-23-matin.json",
+      "essentiel": "Temps de travail des magistrats : le Conseil d'État juge que l'absence de décompte horaire en juridiction entre dans les dérogations permises par le droit de l'Union (CE, 14 déc. 2026, n° 495159, publié au Recueil)",
+      "term": "Acte clair",
+      "rubriques": [
+        "« Tests entreprises » : le décret n° 2026-1217 du 21 décembre 2026 fixe la composition du conseil de la simplification pour les entreprises, opérationnel au 1er janvier 2027",
+        "Mineurs non accompagnés : la présomption de minorité s'applique devant le juge des enfants, mais sans dispenser de réunir un faisceau d'indices (Cass. 1re civ., 9 déc. 2026, n° 25-20.218 et 26-11.471, publiés)",
+        "« Négationnisme et liberté d'expression : on ne badine pas avec l'histoire de la Shoah » : Dalloz actualité commente le rejet du pourvoi d'Éric Zemmour (Cass. crim., 24 nov. 2026, n° 25-83.105)",
+        "23 décembre 1948 : à la prison de Sugamo, à Tokyo, l'ancien Premier ministre Hideki Tojo et six autres condamnés du Tribunal militaire international pour l'Extrême-Orient sont pendus",
+        "Crédit à la consommation : le contrat doit expliquer comment rembourser par anticipation, et le juge vérifier d'office les manquements que l'emprunteur n'invoque pas (CJUE, 17 déc. 2026, Machski, C-831/24)",
+        "Proche-Orient : Donald Trump reçoit pour la première fois le nouveau Premier ministre israélien, Gadi Eisenkot, à Mar-a-Lago"
+      ]
+    },
     {
       "date": "2026-12-22",
       "slot": "midi",
@@ -331,36 +346,6 @@
         "8 décembre 1991 : dans la forêt de Belovej, la Russie, l'Ukraine et la Biélorussie constatent que « l'URSS, en tant que sujet de droit international, cesse d'exister » et fondent la CEI",
         "Partage judiciaire : pour toute instance introduite à compter du 1er janvier 2027, avocat obligatoire jusque devant le notaire commis et délais de contestation à peine d'irrecevabilité",
         "Fête des Lumières : le réseau de bus TCL encore perturbé ce mardi à Lyon, dernier jour de la grève lancée par l'intersyndicale de Keolis"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "midi",
-      "file": "editions/2026-12-07-midi.json",
-      "essentiel": "Apologie du terrorisme et refus de livrer une clé de déchiffrement : Omar Alsoumi, porte-parole d'Urgence Palestine, jugé ce lundi par le tribunal correctionnel de Paris",
-      "term": "Convention secrète de déchiffrement",
-      "rubriques": [
-        "AAH et ASS : une instruction de la CNAF confirme la fin, au 1er janvier 2027, du cumul transitoire ouvert par la loi de finances pour 2017",
-        "Casinos : la décision du directeur des finances publiques fixant l'abattement supplémentaire sur le produit brut des jeux n'est pas détachable de la procédure d'imposition (CE, 2 déc. 2026, n° 503859)",
-        "« Charte IA de la Cour de cassation : la méthode des trois cases » : Yassine Bouaïcha lit dans le texte de la haute juridiction un modèle de gouvernance transposable aux entreprises",
-        "7 décembre 1944 : à Chicago, 52 États signent la convention relative à l'aviation civile internationale, acte de naissance de l'OACI",
-        "Salarié de retour d'arrêt maladie : tant que la visite de reprise n'a pas eu lieu, le contrat reste suspendu et l'absence ne peut pas fonder un licenciement",
-        "Mobilisation de la jeunesse : Sébastien Lecornu présente cet après-midi à Matignon de nouvelles mesures pour les lycéens et les étudiants"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "matin",
-      "file": "editions/2026-12-07-matin.json",
-      "essentiel": "Cagnottes pour les enfants de Madagascar : l'influenceur Dylan Thiry jugé ce lundi à Paris pour abus de confiance, 255 021 € en cause",
-      "term": "Interversion de titre",
-      "rubriques": [
-        "Budget de la Sécurité sociale 2027 : après l'échec de la CMP, le PLFSS revient ce lundi en nouvelle lecture devant l'Assemblée, sur la base du texte du Sénat",
-        "Publicités télévisées pour de l'électroménager : statuant sur renvoi, la cour d'appel condamne Lidl à verser 23,05 millions d'euros à Carrefour pour concurrence déloyale et pratiques commerciales trompeuses",
-        "« La rémunération de la presse par les plateformes numériques » : l'IREDIC décrypte le texte devenu la loi n° 2026-1086 du 26 novembre 2026 sur l'effectivité des droits voisins",
-        "7 décembre 1815 : condamné à mort par la Chambre des pairs, le maréchal Ney est fusillé près de l'Observatoire, à Paris",
-        "Mis en examen : depuis le 23 octobre 2026, la requête en nullité d'une garde à vue ou d'une perquisition doit être déposée dans un délai de quatre mois, et non plus six",
-        "RDC : l'escalade de la violence dans l'Est rend « presque impossible » la lutte contre Ebola, alerte l'OMS"
       ]
     }
   ]
