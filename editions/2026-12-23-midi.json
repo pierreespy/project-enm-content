@@ -1,0 +1,93 @@
+{
+  "essentiel": {
+    "label": "L'essentiel du jour",
+    "title": "Tweet contre la Marche des fiertés : la cour d'appel de Paris écarte l'immunité parlementaire de Nadine Morano et relance l'instruction",
+    "dek": "Par un arrêt du 16 décembre, rendu public par l'association Stop homophobie, la cour d'appel infirme le non-lieu prononcé le 1er octobre 2025 et renvoie le dossier au juge d'instruction : le message publié le 1er juillet 2018, qui visait la décoration arc-en-ciel de l'Assemblée nationale, est jugé sans lien avec les fonctions de députée européenne de son auteure. Ouverte en 2019, notamment pour injure publique, l'information reprend sans que l'arrêt préjuge de son issue.",
+    "source": "CA Paris, 16 déc. 2026 · franceinfo",
+    "url": "https://www.franceinfo.fr/politique/ump/nadine-morano/la-cour-d-appel-ecarte-l-immunite-parlementaire-de-nadine-morano-et-relance-l-instruction-dans-l-affaire-d-un-tweet-contre-la-marche-des-fiertes_8341178.html"
+  },
+  "rubriques": [
+    {
+      "chip": "Législation & réglementation",
+      "title": "Contrats de vente de produits agricoles : le décret n° 2026-1223 du 21 décembre 2026, publié ce mercredi au Journal officiel, confie au préfet de région le prononcé des amendes administratives",
+      "summary": "Selon la presse spécialisée, le texte rend applicable dès le 24 décembre le régime de sanctions de l'article L. 631-25 du code rural issu de la loi d'urgence agricole du 18 août 2026 : information écrite de l'intéressé, un mois pour présenter ses observations et encadrement de la publication des sanctions.",
+      "source": "Décret n° 2026-1223 du 21 déc. 2026, JORF n° 0299 du 23 déc. 2026 · Transformation laitière",
+      "url": "https://www.transformation-laitiere.fr/contrat-laitier-sanctions-24-decembre-2026/",
+      "ink": "#2a4a6b",
+      "tint": "#eaf0f6"
+    },
+    {
+      "chip": "Jurisprudence",
+      "title": "Hébergement des données de santé : le Conseil d'État annule l'exemption de certification dont bénéficiaient les groupements hospitaliers de territoire (CE, 15 déc. 2026, n° 498542, mentionné aux tables)",
+      "summary": "Saisi par la Fédération de l'hospitalisation privée, il annule la rubrique de la foire aux questions de l'Agence du numérique en santé qui prévoyait cette dispense ; selon les premiers commentaires, l'article L. 1111-8 du code de la santé publique n'ouvre aucune dérogation à l'hébergeur agissant pour le compte d'autrui.",
+      "source": "CE, 10e et 9e ch. réunies, 15 déc. 2026, n° 498542 · Légifrance",
+      "url": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055271232",
+      "ink": "#7a2230",
+      "tint": "#f6ecec"
+    },
+    {
+      "chip": "Doctrine & études",
+      "title": "« Permis de construire et photovoltaïque : combien de mégawatts faut-il pour changer un bâtiment en centrale électrique ? » : le blog Landot décrypte une récente décision du Conseil d'État",
+      "summary": "Le billet montre que, pour des serres et un hangar à toiture solaire, le juge s'attache à l'objet du permis plutôt qu'à la puissance cumulée des installations pour écarter le régime contentieux propre aux énergies renouvelables, et relève l'incertitude qui demeure pour les projets hybrides d'au moins 5 MW.",
+      "source": "Blog juridique du monde public, Landot & associés, 22 déc. 2026",
+      "url": "https://blog.landot-avocats.net/2026/12/22/permis-de-construire-et-photovoltaique-combien-de-megawatts-faut-il-pour-changer-un-batiment-en-centrale-electrique/",
+      "ink": "#2f5741",
+      "tint": "#eaf2ed"
+    },
+    {
+      "chip": "Culture générale",
+      "title": "23 décembre 1980 : la loi n° 80-1041 donne au viol sa première définition légale en France",
+      "summary": "Déjà puni comme crime mais laissé sans définition par le code pénal, le viol devient « tout acte de pénétration sexuelle, de quelque nature qu'il soit, commis sur la personne d'autrui, par violence, contrainte ou surprise » : une réforme engagée au Sénat dès juin 1978, dans le sillage du procès d'Aix-en-Provence où plaidait Gisèle Halimi.",
+      "source": "Sénat, dossier législatif de la loi n° 80-1041 du 23 déc. 1980",
+      "url": "https://www.senat.fr/dossier-legislatif/s77780324.html",
+      "ink": "#7d5a1c",
+      "tint": "#f6f0e2"
+    },
+    {
+      "chip": "Pratique & procédure",
+      "title": "Accident causé par un conducteur inconnu : les délais de forclusion opposables par le FGAO valent aussi pour l'aggravation, mais ne courent que du jour où la victime en a connaissance (Cass. 2e civ., 17 déc. 2026, n° 25-14.182, publié)",
+      "summary": "La deuxième chambre civile applique à la demande fondée sur le dommage aggravé les délais du code des assurances, en principe trois ans pour saisir le Fonds et cinq ans pour transiger ou agir : le conseil de la victime doit donc dater précisément la révélation de l'aggravation, sans se fier à la seule prescription décennale de l'article 2226 du code civil.",
+      "source": "Cass. 2e civ., 17 déc. 2026, n° 25-14.182, FS-B · Cour de cassation",
+      "url": "https://www.courdecassation.fr/decision/6b23b78b6c2e17781235737e",
+      "ink": "#2f5566",
+      "tint": "#eaf2f4"
+    },
+    {
+      "chip": "Actualité classique",
+      "title": "Dette : l'Agence France Trésor confirme un programme d'emprunt record de 340 milliards d'euros pour 2027",
+      "summary": "Ce montant d'émissions à moyen et long terme, net des rachats et inchangé depuis l'annonce de septembre, dépasse d'environ 30 milliards celui de 2026, principalement en raison de la hausse des remboursements d'emprunts arrivant à échéance.",
+      "source": "Agence France Trésor, communiqué du 22 déc. 2026",
+      "url": "https://www.aft.gouv.fr/fr/publications/communiques-presse/22-decembre-2026-programme-indicatif-financement-letat-pour-2027",
+      "ink": "#5a3f66",
+      "tint": "#f1ecf4"
+    }
+  ],
+  "mot": {
+    "label": "Le mot du jour",
+    "term": "Retrait litigieux",
+    "subtitle": "Droit civil · Cession de créance · Art. 1699 à 1701 du code civil",
+    "defShort": "Faculté pour le défendeur dont l'adversaire a cédé à un tiers le droit débattu en justice de mettre fin au procès en remboursant au cessionnaire le prix réel de la cession, augmenté des frais et des intérêts, et non le montant nominal de la créance.",
+    "fiche": [
+      {
+        "h": "En bref",
+        "body": "Une banque cède pour 20 une créance de 100 que le débiteur conteste devant le juge. Celui-ci peut se libérer en versant au cessionnaire 20, les frais et loyaux coûts et les intérêts courus depuis le paiement du prix. L'institution, héritée du droit romain (constitution de l'empereur Anastase, 506), poursuit deux buts : décourager la spéculation sur les procès et éteindre le litige."
+      },
+      {
+        "h": "Les conditions",
+        "body": "L'article 1700 répute la chose litigieuse « dès qu'il y a procès et contestation sur le fond du droit ». Une simple mésentente ou un moyen de pure procédure ne suffisent pas, et la contestation doit précéder la cession. Le retrait est réservé à celui qui se défend contre le droit cédé. La cession doit enfin comporter un prix : en cas de vente en bloc d'un portefeuille, celui de la créance en cause doit être déterminable."
+      },
+      {
+        "h": "Le piège procédural",
+        "body": "Le retrait met fin au litige : il ne se plaide donc pas « à titre subsidiaire », pour le cas où la contestation principale échouerait (Cass. com., 20 nov. 2024, n° 23-15.735). Le plaideur doit choisir entre discuter la dette et la racheter. La caution poursuivie par le cessionnaire peut elle aussi l'exercer, dès lors qu'elle conteste le droit invoqué contre elle (Cass. com., 14 févr. 2024, n° 22-19.801)."
+      },
+      {
+        "h": "Les exclusions",
+        "body": "L'article 1701 écarte le retrait lorsque la cession a une cause légitime, étrangère à la spéculation : cession à un cohéritier ou copropriétaire du droit, à un créancier en paiement de ce qui lui est dû, ou au possesseur de l'héritage sujet au droit litigieux. À ne pas confondre avec l'article 1597, qui interdit, à peine de nullité, aux magistrats, avocats et autres professionnels de justice d'acquérir des droits litigieux relevant de leur ressort."
+      }
+    ],
+    "seeAlso": "Voir aussi — cession de créance (art. 1321) · cession de droits litigieux aux gens de justice (art. 1597) · droit de préemption des indivisaires (art. 815-14) · subrogation personnelle · fonds commun de titrisation"
+  },
+  "date": "2026-12-23",
+  "dateShort": "23 déc.",
+  "slot": "midi"
+}

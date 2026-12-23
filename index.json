@@ -1,8 +1,23 @@
 {
   "updated": "2026-12-23",
-  "updatedSlot": "matin",
-  "count": 23,
+  "updatedSlot": "midi",
+  "count": 24,
   "editions": [
+    {
+      "date": "2026-12-23",
+      "slot": "midi",
+      "file": "editions/2026-12-23-midi.json",
+      "essentiel": "Tweet contre la Marche des fiertés : la cour d'appel de Paris écarte l'immunité parlementaire de Nadine Morano et relance l'instruction",
+      "term": "Retrait litigieux",
+      "rubriques": [
+        "Contrats de vente de produits agricoles : le décret n° 2026-1223 du 21 décembre 2026, publié ce mercredi au Journal officiel, confie au préfet de région le prononcé des amendes administratives",
+        "Hébergement des données de santé : le Conseil d'État annule l'exemption de certification dont bénéficiaient les groupements hospitaliers de territoire (CE, 15 déc. 2026, n° 498542, mentionné aux tables)",
+        "« Permis de construire et photovoltaïque : combien de mégawatts faut-il pour changer un bâtiment en centrale électrique ? » : le blog Landot décrypte une récente décision du Conseil d'État",
+        "23 décembre 1980 : la loi n° 80-1041 donne au viol sa première définition légale en France",
+        "Accident causé par un conducteur inconnu : les délais de forclusion opposables par le FGAO valent aussi pour l'aggravation, mais ne courent que du jour où la victime en a connaissance (Cass. 2e civ., 17 déc. 2026, n° 25-14.182, publié)",
+        "Dette : l'Agence France Trésor confirme un programme d'emprunt record de 340 milliards d'euros pour 2027"
+      ]
+    },
     {
       "date": "2026-12-23",
       "slot": "matin",
